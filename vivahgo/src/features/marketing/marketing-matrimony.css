@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+.matrimony-marketing-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 197, 167, 0.55), transparent 28%),
+    radial-gradient(circle at 85% 0%, rgba(143, 47, 41, 0.12), transparent 22%),
+    linear-gradient(180deg, #fffaf7 0%, #f7eee8 100%);
+  color: #2f1816;
+  font-family: 'Manrope', sans-serif;
+}
+
+.matrimony-marketing-header,
+.matrimony-marketing-hero,
+.matrimony-marketing-band,
+.matrimony-marketing-section,
+.matrimony-marketing-preview-window,
+.matrimony-marketing-pricing-card,
+.matrimony-marketing-faq-item,
+.matrimony-marketing-feature-card,
+.matrimony-marketing-step-card {
+  background: rgba(255, 250, 247, 0.82);
+  border: 1px solid rgba(119, 54, 48, 0.1);
+  box-shadow: 0 24px 50px rgba(90, 44, 37, 0.08);
+  backdrop-filter: blur(16px);
+}
+
+.matrimony-marketing-header,
+.matrimony-marketing-main {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.matrimony-marketing-header {
+  margin-top: 18px;
+  border-radius: 26px;
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+}
+
+.matrimony-marketing-brand {
+  text-decoration: none;
+  color: inherit;
+  display: grid;
+  gap: 2px;
+}
+
+.matrimony-marketing-brand span,
+.matrimony-marketing-hero h1,
+.matrimony-marketing-section-heading h2,
+.matrimony-marketing-pricing-card h3,
+.matrimony-marketing-faq-item h3,
+.matrimony-marketing-feature-card h3,
+.matrimony-marketing-step-card h3,
+.matrimony-marketing-preview-card h3 {
+  margin: 0;
+  font-family: 'Fraunces', serif;
+}
+
+.matrimony-marketing-brand span {
+  font-size: 1.35rem;
+}
+
+.matrimony-marketing-brand small,
+.matrimony-marketing-nav a,
+.matrimony-marketing-nav button,
+.matrimony-marketing-section-heading p,
+.matrimony-marketing-pricing-card p,
+.matrimony-marketing-faq-item p,
+.matrimony-marketing-feature-card p,
+.matrimony-marketing-step-card p,
+.matrimony-marketing-preview-card p,
+.matrimony-marketing-preview-chat p {
+  color: #6e5048;
+}
+
+.matrimony-marketing-nav {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.matrimony-marketing-nav a,
+.matrimony-marketing-nav button,
+.matrimony-marketing-primary,
+.matrimony-marketing-secondary {
+  appearance: none;
+  border-radius: 999px;
+  border: 1px solid rgba(119, 54, 48, 0.12);
+  background: #fff7f1;
+  color: #6b352e;
+  font: inherit;
+  font-weight: 700;
+  padding: 11px 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.matrimony-marketing-primary {
+  background: linear-gradient(135deg, #8f2f29, #d36a40);
+  color: #fff8f5;
+  border: 0;
+}
+
+.matrimony-marketing-main {
+  padding: 22px 0 42px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.matrimony-marketing-hero {
+  border-radius: 34px;
+  padding: 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.matrimony-marketing-kicker {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 11px;
+  font-weight: 800;
+  color: #96463f;
+}
+
+.matrimony-marketing-hero h1 {
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  line-height: 0.98;
+  color: #311614;
+}
+
+.matrimony-marketing-hero p {
+  margin: 14px 0 0;
+  max-width: 640px;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: #6e5048;
+}
+
+.matrimony-marketing-actions,
+.matrimony-marketing-trust,
+.matrimony-marketing-preview-tags {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.matrimony-marketing-trust span,
+.matrimony-marketing-preview-tags span {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 9px 12px;
+  background: #fff2ea;
+  color: #724a42;
+  font-size: 0.88rem;
+}
+
+.matrimony-marketing-preview-window {
+  border-radius: 28px;
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.matrimony-marketing-preview-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.matrimony-marketing-preview-card,
+.matrimony-marketing-preview-chat {
+  border-radius: 22px;
+  background: #fff;
+  padding: 18px;
+}
+
+.matrimony-marketing-preview-chat small {
+  display: block;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #9a5b52;
+}
+
+.matrimony-marketing-band {
+  border-radius: 26px;
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.matrimony-marketing-band article {
+  padding: 10px 12px;
+  border-radius: 18px;
+  background: rgba(255, 244, 238, 0.88);
+}
+
+.matrimony-marketing-band strong {
+  color: #43201d;
+}
+
+.matrimony-marketing-section {
+  border-radius: 30px;
+  padding: 28px;
+}
+
+.matrimony-marketing-section-heading {
+  max-width: 760px;
+  margin-bottom: 20px;
+}
+
+.matrimony-marketing-section-heading h2 {
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  color: #321715;
+}
+
+.matrimony-marketing-feature-grid,
+.matrimony-marketing-step-grid,
+.matrimony-marketing-pricing-grid,
+.matrimony-marketing-faq {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.matrimony-marketing-feature-card,
+.matrimony-marketing-step-card,
+.matrimony-marketing-pricing-card,
+.matrimony-marketing-faq-item {
+  border-radius: 24px;
+  padding: 20px;
+}
+
+.matrimony-marketing-step-card span {
+  display: inline-flex;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #8f2f29;
+}
+
+.matrimony-marketing-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: #3c1c1a;
+}
+
+.matrimony-marketing-price strong {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.matrimony-marketing-pricing-card ul {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: #5d433d;
+  display: grid;
+  gap: 8px;
+}
+
+.matrimony-marketing-pricing-card.is-featured {
+  background: linear-gradient(180deg, rgba(143, 47, 41, 0.95), rgba(211, 106, 64, 0.95));
+}
+
+.matrimony-marketing-pricing-card.is-featured h3,
+.matrimony-marketing-pricing-card.is-featured p,
+.matrimony-marketing-pricing-card.is-featured li,
+.matrimony-marketing-pricing-card.is-featured .matrimony-marketing-kicker,
+.matrimony-marketing-pricing-card.is-featured .matrimony-marketing-price {
+  color: #fff8f4;
+}
+
+@media (max-width: 900px) {
+  .matrimony-marketing-hero,
+  .matrimony-marketing-band {
+    grid-template-columns: 1fr;
+  }
+
+  .matrimony-marketing-header,
+  .matrimony-marketing-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .matrimony-marketing-nav a,
+  .matrimony-marketing-nav button,
+  .matrimony-marketing-primary,
+  .matrimony-marketing-secondary {
+    text-align: center;
+  }
+}

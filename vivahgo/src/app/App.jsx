@@ -50,14 +50,14 @@ export default function App() {
   const queryPage = routeInfo.queryPageSlug ? QUERY_PAGE_BY_SLUG[routeInfo.queryPageSlug] : null;
   const fallbackSeo = routeInfo.isMarketingHomeRoute
     ? {
-      title: "VivahGo | Wedding Planner App for Indian Weddings",
-      description: "VivahGo is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.",
+      title: "VivahGo | Matrimony App for Profiles, Search, and Chat",
+      description: "VivahGo is a matrimony app for Indian families and individuals with profile management, verified discovery, shortlisting, and private chat.",
       canonicalUrl: getMarketingUrl("/"),
     }
     : routeInfo.isPricingRoute
       ? {
-        title: "VivahGo Pricing | Plans for Couples and Planners",
-        description: "Compare wedding planner app pricing for couples, families, planners, and studios managing guests, budgets, vendors, RSVPs, and wedding websites.",
+        title: "VivahGo Pricing | Matrimony Plans",
+        description: "Compare VivahGo matrimony plans for individuals and families managing profile discovery, shortlisting, and conversations.",
         canonicalUrl: getMarketingUrl("/pricing"),
       }
       : routeInfo.isTermsRoute
@@ -99,7 +99,7 @@ export default function App() {
       : routeInfo.isCareersRoute
         ? {
           title: "VivahGo Careers | Join the Team",
-          description: "Explore careers at VivahGo and help build better wedding planning tools for couples and planners.",
+          description: "Explore careers at VivahGo and help build better matrimony experiences for modern Indian families.",
           canonicalUrl: getMarketingUrl("/careers"),
         }
         : routeInfo.isWeddingWebsiteRoute
@@ -138,8 +138,8 @@ export default function App() {
                     noindex: true,
                   }
                   : {
-                    title: "VivahGo Planner | Shared Wedding Workspace",
-                    description: "Manage your wedding checklist, guests, budget, events, and vendors from one workspace.",
+                    title: "VivahGo Matrimony | Profile Discovery Workspace",
+                    description: "Manage your profile, discover prospects, shortlist strong matches, and chat from one matrimony workspace.",
                     canonicalUrl: getPlannerUrl("/"),
                     noindex: true,
                   };

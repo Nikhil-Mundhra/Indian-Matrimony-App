@@ -151,16 +151,16 @@ export function applySeoMetadata(config = {}, options = {}) {
   } = options;
 
   const siteUrl = resolveSiteUrl(env, win);
-  const title = String(config.title || "VivahGo | Wedding Planning Simplified").trim();
+  const title = String(config.title || "VivahGo | Matrimony for Modern Indian Families").trim();
   const description = String(
-    config.description || "VivahGo helps couples manage tasks, budgets, events, guests, and vendors in one place."
+    config.description || "VivahGo helps people manage profiles, discover compatible matches, and continue serious conversations in one place."
   ).trim();
   const type = String(config.type || "website").trim();
   const imagePath = config.image || DEFAULT_SEO_IMAGE_PATH;
   const imageUrl = buildAbsoluteUrl(imagePath, { siteUrl });
   const canonicalUrl = buildAbsoluteUrl(config.canonicalUrl || config.path || "/", { siteUrl });
   const robots = config.noindex ? "noindex, nofollow" : "index, follow";
-  const imageAlt = String(config.imageAlt || "VivahGo wedding planning preview").trim();
+  const imageAlt = String(config.imageAlt || "VivahGo matrimony app preview").trim();
   const locale = String(config.locale || "en_IN").trim();
   const themeColor = String(config.themeColor || "#6b0f0f").trim();
   const alternateLinks = Array.isArray(config.alternateLinks) ? config.alternateLinks : [];

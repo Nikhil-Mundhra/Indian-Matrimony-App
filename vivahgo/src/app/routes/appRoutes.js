@@ -36,9 +36,9 @@ export function getRouteInfo(pathname = "/", options = {}) {
     : "";
   const isCareersRoute = normalizedPathname === "/careers";
   const isWeddingWebsiteRoute = normalizedPathname === "/wedding";
+  const isLegacyVendorRoute = normalizedPathname === "/vendor";
   const rsvpMatch = normalizedPathname.match(/^\/rsvp\/([^/]+)$/);
   const rsvpToken = rsvpMatch ? decodeURIComponent(rsvpMatch[1]) : "";
-  const isVendorRoute = normalizedPathname === "/vendor";
   const isAdminRoute = normalizedPathname === "/admin" || normalizedPathname.startsWith("/admin/");
   const isClerkSsoCallbackRoute = normalizedPathname === "/auth/sso-callback";
   const publicWeddingSlugMatch = normalizedPathname.match(/^\/([^/.][^/]*)$/);
@@ -48,11 +48,10 @@ export function getRouteInfo(pathname = "/", options = {}) {
     ? decodeURIComponent(publicWeddingSlugMatch[1])
     : "";
 
-  const bodyRoute = isMarketingHomeRoute || isPricingRoute || isTermsRoute || isPrivacyRoute || isDataDeletionRoute || isGuidesRoute || guideSlug || queryPageSlug ? "home"
+  const bodyRoute = isMarketingHomeRoute || isPricingRoute || isTermsRoute || isPrivacyRoute || isDataDeletionRoute || isGuidesRoute || guideSlug || queryPageSlug || isLegacyVendorRoute ? "home"
     : rsvpToken ? "rsvp"
     : isWeddingWebsiteRoute ? "wedding"
     : isCareersRoute ? "careers"
-    : isVendorRoute ? "vendor"
     : isAdminRoute ? "admin"
     : isClerkSsoCallbackRoute ? "app"
     : publicWeddingSlug ? "wedding"
@@ -73,8 +72,8 @@ export function getRouteInfo(pathname = "/", options = {}) {
     queryPageSlug,
     isCareersRoute,
     isWeddingWebsiteRoute,
+    isLegacyVendorRoute,
     rsvpToken,
-    isVendorRoute,
     isAdminRoute,
     isClerkSsoCallbackRoute,
     publicWeddingSlug,

@@ -34,7 +34,8 @@ describe('VivahGo/src/appRoutes.js', function () {
     assert.equal(mod.getRouteInfo('/rsvp/test-token').bodyRoute, 'rsvp');
     assert.equal(mod.getRouteInfo('/careers').isCareersRoute, true);
     assert.equal(mod.getRouteInfo('/wedding').isWeddingWebsiteRoute, true);
-    assert.equal(mod.getRouteInfo('/vendor').isVendorRoute, true);
+    assert.equal(mod.getRouteInfo('/vendor').isLegacyVendorRoute, true);
+    assert.equal(mod.getRouteInfo('/vendor').bodyRoute, 'home');
     assert.equal(mod.getRouteInfo('/admin').isAdminRoute, true);
     assert.equal(mod.getRouteInfo('/admin/vendors/choice').isAdminRoute, true);
     assert.equal(mod.getRouteInfo('/admin/vendors/choice').bodyRoute, 'admin');

@@ -1,6 +1,6 @@
 # VivahGo
 
-VivahGo is a wedding planning platform built for Indian weddings. It combines a React + Vite frontend, a local Express API for development, and Vercel-style serverless API routes for deployment. The product now includes collaborative planning, public wedding websites, guest RSVP flows, vendor onboarding, subscriptions, careers, and admin operations.
+VivahGo is a wedding planning platform built for Indian weddings. It combines a React + Vite frontend, a local Express API for development, and Vercel-style serverless API routes for deployment. The product now includes collaborative planning, public wedding websites, guest RSVP flows, subscriptions, careers, and admin operations.
 
 ## Table of Contents
 
@@ -29,7 +29,6 @@ VivahGo is a wedding planning platform built for Indian weddings. It combines a 
 - Public wedding website generation with custom slug/theme/settings.
 - Guest RSVP links and RSVP submission flow for invited guests.
 - Marketing home and pricing pages.
-- Vendor portal with business registration, profile editing, portfolio/media management, and private verification document uploads.
 - Public vendor directory backed by approved vendor records.
 - Admin portal for vendor moderation, staff management, career applications, and paid subscriber visibility.
 - Careers page with application submission and private resume upload to Backblaze B2.
@@ -185,7 +184,6 @@ make run_local
 - `/home` - Marketing home page
 - `/pricing` - Pricing page
 - `/careers` - Careers page
-- `/vendor` - Vendor portal
 - `/admin` - Admin portal
 - `/wedding` - Local wedding website preview
 - `/:slug` - Public wedding website by slug

@@ -17,12 +17,10 @@ const GuideArticlePage = lazy(() => import("../features/guides/pages/GuideArticl
 const QueryCapturePage = lazy(() => import("../features/marketing/pages/QueryCapturePage.jsx"));
 const GuestRsvpPage = lazy(() => import("../features/guest-rsvp/pages/GuestRsvpPage.jsx"));
 const WeddingWebsitePage = lazy(() => import("../features/wedding-website/pages/WeddingWebsitePage.jsx"));
-const VendorPortalPage = lazy(() => import("../features/vendor/pages/VendorPortalPage.jsx"));
 const AdminPortalPage = lazy(() => import("../features/admin/pages/AdminPortalPage.jsx"));
 const ClerkSsoCallbackPage = lazy(() => import("../pages/ClerkSsoCallbackPage.jsx"));
 const QUERY_PAGE_BY_SLUG = Object.fromEntries(queryPages.map((page) => [page.slug, page]));
 const ROUTE_COMPONENTS = [
-  { when: (routeInfo) => routeInfo.isVendorRoute, render: () => <VendorPortalPage /> },
   { when: (routeInfo) => routeInfo.isAdminRoute, render: () => <AdminPortalPage /> },
   { when: (routeInfo) => routeInfo.isClerkSsoCallbackRoute, render: () => <ClerkSsoCallbackPage /> },
   { when: (routeInfo) => routeInfo.isCareersRoute, render: () => <CareersPage /> },
@@ -33,6 +31,7 @@ const ROUTE_COMPONENTS = [
   { when: (routeInfo) => routeInfo.guideSlug, render: (routeInfo) => <GuideArticlePage guideSlug={routeInfo.guideSlug} /> },
   { when: (routeInfo) => routeInfo.queryPageSlug, render: (routeInfo) => <QueryCapturePage pageSlug={routeInfo.queryPageSlug} /> },
   { when: (routeInfo) => routeInfo.isMarketingHomeRoute, render: () => <MarketingHomePage page="home" /> },
+  { when: (routeInfo) => routeInfo.isLegacyVendorRoute, render: () => <MarketingHomePage page="home" /> },
   { when: (routeInfo) => routeInfo.isPricingRoute, render: () => <MarketingHomePage page="pricing" /> },
   { when: (routeInfo) => routeInfo.isWeddingWebsiteRoute, render: () => <WeddingWebsitePage /> },
   { when: (routeInfo) => routeInfo.rsvpToken, render: (routeInfo) => <GuestRsvpPage rsvpToken={routeInfo.rsvpToken} /> },
@@ -117,14 +116,7 @@ export default function App() {
               path: `/rsvp/${routeInfo.rsvpToken}`,
               noindex: true,
             }
-            : routeInfo.isVendorRoute
-              ? {
-                title: "VivahGo | Vendor Portal",
-                description: "Manage your VivahGo vendor profile, portfolio, and approvals from one place.",
-                path: "/vendor",
-                noindex: true,
-              }
-              : routeInfo.isAdminRoute
+            : routeInfo.isAdminRoute
                 ? {
                   title: "VivahGo | Admin Portal",
                   description: "VivahGo internal administration tools.",

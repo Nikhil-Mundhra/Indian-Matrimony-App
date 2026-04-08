@@ -176,9 +176,6 @@ export default function MarketingSiteHeader({
         </nav>
 
         <div className="marketing-auth">
-          <a className="marketing-header-link-button" href="/vendor">
-            For Vendors
-          </a>
           <a className="marketing-auth-button" href={plannerUrl}>
             <span className="marketing-auth-button-label marketing-auth-button-label-desktop">{primaryCtaLabel}</span>
             <span className="marketing-auth-button-label marketing-auth-button-label-mobile">{mobileCtaLabel}</span>
@@ -229,7 +226,6 @@ export default function MarketingSiteHeader({
                 </div>
               ) : null}
             </div>
-            <a href="/vendor" onClick={closeNavigationMenus}>Vendor Login</a>
           </div>
         </>
       ) : null}

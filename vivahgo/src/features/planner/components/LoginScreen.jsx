@@ -88,15 +88,6 @@ function LoginScreen({ authOptions, onDemoLogin, onGoToHome, isLoggingIn, errorM
                   <button className="login-home-btn" type="button" onClick={onGoToHome} disabled={isLoggingIn}>
                     Back to Home
                   </button>
-                  <button
-                    className="login-home-btn"
-                    type="button"
-                    onClick={() => { window.location.href = '/vendor'; }}
-                    disabled={isLoggingIn}
-                    style={{ marginTop: 10 }}
-                  >
-                    Vendor Login
-                  </button>
                 </div>
 
                 {showOauthHelp && (

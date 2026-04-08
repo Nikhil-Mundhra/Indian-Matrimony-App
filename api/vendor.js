@@ -766,7 +766,7 @@ function resolveChoiceProfile(choiceProfile, vendorsForType) {
     name: choiceProfile?.name || choiceProfile?.businessName || buildChoiceProfileName(choiceProfile?.type),
     subType: choiceProfile?.subType || '',
     description: choiceProfile?.description || (sourceVendors.length > 0
-      ? `Curated by VivahGo from approved ${String(choiceProfile?.type || 'vendor').toLowerCase()} partners.`
+      ? `Curated by indian-matrimony-app.vercel.app from approved ${String(choiceProfile?.type || 'vendor').toLowerCase()} partners.`
       : ''),
     services: normalizedServices.length > 0 ? normalizedServices : derivedServices,
     bundledServices: Array.isArray(choiceProfile?.bundledServices) && choiceProfile.bundledServices.length > 0
@@ -825,7 +825,7 @@ function buildPublicChoiceDirectoryEntry(choiceProfile, vendorsForType) {
     media: visibleMedia,
     coverImageUrl: coverMedia?.type === 'IMAGE' ? coverMedia.url : '',
     tier: 'Choice',
-    featuredLabel: "VivahGo's Choice",
+    featuredLabel: "indian-matrimony-app.vercel.app's Choice",
     serviceMode: 'Curated from approved vendors',
     isChoiceProfile: true,
   };

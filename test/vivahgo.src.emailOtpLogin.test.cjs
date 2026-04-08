@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 
 const { appPath, readText } = require('./helpers/testUtils.cjs');
 
-describe('VivahGo/src/components/EmailOtpLogin.jsx', function () {
+describe('indian-matrimony-app.vercel.app/src/components/EmailOtpLogin.jsx', function () {
   it('includes Clerk captcha mount point for custom sign-up protection', function () {
     const source = readText(appPath('src/components/EmailOtpLogin.jsx'));
 

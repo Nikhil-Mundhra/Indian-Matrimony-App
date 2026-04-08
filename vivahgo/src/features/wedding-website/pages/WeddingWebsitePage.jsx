@@ -75,13 +75,13 @@ export default function WeddingWebsitePage({ websiteSlug = "" }) {
     ? `${brideName} & ${groomName}`
     : brideName || groomName || "Our Wedding";
   const seoTitle = !loaded
-    ? (isPublicWebsite ? "VivahGo Wedding Website" : "VivahGo Wedding Website Preview")
+    ? (isPublicWebsite ? "indian-matrimony-app.vercel.app Wedding Website" : "indian-matrimony-app.vercel.app Wedding Website Preview")
     : !plannerData
-      ? (isPublicWebsite ? "Wedding Website Not Found | VivahGo" : "VivahGo Wedding Website Preview")
+      ? (isPublicWebsite ? "Wedding Website Not Found | indian-matrimony-app.vercel.app" : "indian-matrimony-app.vercel.app Wedding Website Preview")
       : `${coupleDisplay} | Wedding Website`;
   const seoDescription = !plannerData
-    ? "A public wedding website powered by VivahGo."
-    : `${coupleDisplay}${weddingDate ? ` are celebrating on ${weddingDate}` : ""}${weddingVenue ? ` at ${weddingVenue}` : ""}. View the schedule and wedding details on VivahGo.`;
+    ? "A public wedding website powered by indian-matrimony-app.vercel.app."
+    : `${coupleDisplay}${weddingDate ? ` are celebrating on ${weddingDate}` : ""}${weddingVenue ? ` at ${weddingVenue}` : ""}. View the schedule and wedding details on indian-matrimony-app.vercel.app.`;
 
   usePageSeo({
     title: seoTitle,
@@ -140,9 +140,9 @@ export default function WeddingWebsitePage({ websiteSlug = "" }) {
           <p style={styles.emptyText}>
             {websiteSlug
               ? "This public wedding page could not be found. Please check the link or ask the couple for the latest website URL."
-              : "Open this page from the VivahGo app on your device to preview your wedding website with your events, venues, and schedule."}
+              : "Open this page from the indian-matrimony-app.vercel.app app on your device to preview your wedding website with your events, venues, and schedule."}
           </p>
-          <a href={PLANNER_HOME_URL} style={styles.appLink}>Open VivahGo →</a>
+          <a href={PLANNER_HOME_URL} style={styles.appLink}>Open indian-matrimony-app.vercel.app →</a>
         </div>
       </div>
     );
@@ -250,8 +250,8 @@ export default function WeddingWebsitePage({ websiteSlug = "" }) {
 
       {/* Footer */}
       <div style={styles.footer}>
-        <div style={{ ...styles.footerBrand, color: themeStyles.textMuted }}>Created with VivahGo 💍</div>
-        <a href={PLANNER_HOME_URL} style={styles.footerLink}>{isPublicWebsite ? "Create your own wedding workspace at VivahGo" : "Plan your wedding with VivahGo Planner"}</a>
+        <div style={{ ...styles.footerBrand, color: themeStyles.textMuted }}>Created with indian-matrimony-app.vercel.app 💍</div>
+        <a href={PLANNER_HOME_URL} style={styles.footerLink}>{isPublicWebsite ? "Create your own wedding workspace at indian-matrimony-app.vercel.app" : "Plan your wedding with indian-matrimony-app.vercel.app Planner"}</a>
       </div>
     </div>
   );

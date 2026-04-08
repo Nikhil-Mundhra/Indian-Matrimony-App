@@ -13,8 +13,8 @@ export default function DataDeletionInstructionsPage() {
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
 
   usePageSeo({
-    title: "VivahGo Data Deletion Instructions",
-    description: "Learn how to request deletion of your VivahGo account and associated personal data.",
+    title: "indian-matrimony-app.vercel.app Data Deletion Instructions",
+    description: "Learn how to request deletion of your indian-matrimony-app.vercel.app account and associated personal data.",
     canonicalUrl: getMarketingUrl("/data-deletion-instructions"),
   });
 
@@ -52,7 +52,7 @@ export default function DataDeletionInstructionsPage() {
             <div className="legal-section">
               <h2 className="legal-section-title">How to Request Deletion</h2>
               <p className="legal-text">
-                You can request deletion of your VivahGo account and related planner data by using the Delete Account
+                You can request deletion of your indian-matrimony-app.vercel.app account and related planner data by using the Delete Account
                 option inside account settings while signed in.
               </p>
             </div>
@@ -60,7 +60,7 @@ export default function DataDeletionInstructionsPage() {
             <div className="legal-section">
               <h2 className="legal-section-title">In-App Path</h2>
               <p className="legal-text">
-                Sign in to VivahGo, open account settings, and choose Delete Account. Confirm the action when prompted.
+                Sign in to indian-matrimony-app.vercel.app, open account settings, and choose Delete Account. Confirm the action when prompted.
               </p>
             </div>
 

@@ -96,14 +96,14 @@ const structuredData = {
   "@graph": [
     {
       "@type": "Organization",
-      name: "VivahGo",
+      name: "indian-matrimony-app.vercel.app",
       url: PLATFORM_URL,
       logo: `${DEFAULT_SITE_URL}/logo.svg`,
-      description: "VivahGo is a matrimony platform for profile management, verified discovery, shortlisting, and respectful chat.",
+      description: "indian-matrimony-app.vercel.app is a matrimony platform for profile management, verified discovery, shortlisting, and respectful chat.",
     },
     {
       "@type": "SoftwareApplication",
-      name: "VivahGo Matrimony",
+      name: "indian-matrimony-app.vercel.app Matrimony",
       applicationCategory: "LifestyleApplication",
       operatingSystem: "Web",
       url: PLATFORM_URL,
@@ -163,10 +163,10 @@ export default function MarketingHomePage({ page = "home" }) {
   const isPricingPage = page === "pricing";
 
   usePageSeo({
-    title: isPricingPage ? "VivahGo Pricing | Matrimony Plans" : "VivahGo | Matrimony App for Profiles, Search, and Chat",
+    title: isPricingPage ? "indian-matrimony-app.vercel.app Pricing | Matrimony Plans" : "indian-matrimony-app.vercel.app | Matrimony App for Profiles, Search, and Chat",
     description: isPricingPage
-      ? "Explore VivahGo matrimony pricing for individuals and families managing serious profile discovery and conversations."
-      : "VivahGo is a matrimony app built for profile management, verified profile search, shortlisting, and respectful chat.",
+      ? "Explore indian-matrimony-app.vercel.app matrimony pricing for individuals and families managing serious profile discovery and conversations."
+      : "indian-matrimony-app.vercel.app is a matrimony app built for profile management, verified profile search, shortlisting, and respectful chat.",
     canonicalUrl: getMarketingUrl(isPricingPage ? "/pricing" : "/"),
     structuredData,
     themeColor: "#8f2f29",
@@ -176,7 +176,7 @@ export default function MarketingHomePage({ page = "home" }) {
     <div className="matrimony-marketing-shell">
       <header className="matrimony-marketing-header">
         <a href={HOME_PAGE_URL} className="matrimony-marketing-brand">
-          <span>VivahGo</span>
+          <span>indian-matrimony-app.vercel.app</span>
           <small>Matrimony</small>
         </a>
 
@@ -198,7 +198,7 @@ export default function MarketingHomePage({ page = "home" }) {
                 <p className="matrimony-marketing-kicker">Product Rework</p>
                 <h1>From wedding planner to matrimony app.</h1>
                 <p>
-                  VivahGo now centers on what a serious matrimony product needs most: rich profile management, intentional search, shortlist review, and private chat.
+                  indian-matrimony-app.vercel.app now centers on what a serious matrimony product needs most: rich profile management, intentional search, shortlist review, and private chat.
                 </p>
 
                 <div className="matrimony-marketing-actions">
@@ -311,7 +311,7 @@ export default function MarketingHomePage({ page = "home" }) {
         </section>
       </main>
 
-      <LegalFooter hasBottomNav={false} onOpenFeedback={() => setShowFeedbackModal(true)} aboutLabel="About VivahGo" className="marketing-legal-footer" />
+      <LegalFooter hasBottomNav={false} onOpenFeedback={() => setShowFeedbackModal(true)} aboutLabel="About indian-matrimony-app.vercel.app" className="marketing-legal-footer" />
       {showFeedbackModal && <FeedbackModal onClose={() => setShowFeedbackModal(false)} />}
     </div>
   );

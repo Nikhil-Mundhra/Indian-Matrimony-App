@@ -57,7 +57,7 @@ export const vendorTutorialScenes: VendorTutorialScene[] = [
     headline: "Sign in to the vendor portal.",
     subtitle: "Access your business workspace in one place.",
     voiceoverText:
-      "Sign in to the VivahGo vendor portal and continue into your business workspace.",
+      "Sign in to the indian-matrimony-app.vercel.app vendor portal and continue into your business workspace.",
     hindiVoiceoverText:
       "Yahan se vendor portal sign in hota hai. Ek click mein apne business workspace mein aa jaiye.",
     screenshot: "tutorial/vendor/screens/login.png",
@@ -271,10 +271,10 @@ export const vendorTutorialScenes: VendorTutorialScene[] = [
   {
     id: "outro",
     eyebrow: "Vendor Network",
-    headline: "Build a stronger vendor presence on VivahGo.",
+    headline: "Build a stronger vendor presence on indian-matrimony-app.vercel.app.",
     subtitle: "Sign in, complete your profile, and stay market-ready.",
     voiceoverText:
-      "Join VivahGo Vendor Network, complete your profile, and stay ready for discovery and future enquiries.",
+      "Join indian-matrimony-app.vercel.app Vendor Network, complete your profile, and stay ready for discovery and future enquiries.",
     hindiVoiceoverText:
       "Portal simple hai, direct hai, aur vendor operations ko organized rakhta hai. Sign in kijiye, profile complete rakhiye, aur listing ready rakhiye.",
     screenshot: "tutorial/vendor/screens/dashboard.png",

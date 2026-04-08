@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-VivahGo is currently in an early release phase. Security updates are provided
+indian-matrimony-app.vercel.app is currently in an early release phase. Security updates are provided
 for the active pre-1.0 release line only.
 
 | Version | Supported          |
@@ -12,7 +12,7 @@ for the active pre-1.0 release line only.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in VivahGo, please report it by filling out this form:
+If you discover a security vulnerability in indian-matrimony-app.vercel.app, please report it by filling out this form:
 
 **[Report a Security Vulnerability](https://forms.gle/1dLhpXTeSVciThMr5)**
 

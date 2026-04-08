@@ -48,7 +48,7 @@ const guideStructuredData = [
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "VivahGo Guides",
+    name: "indian-matrimony-app.vercel.app Guides",
     url: `${DEFAULT_SITE_URL}/guides`,
     description: "Guides for Indian wedding planning, budgeting, guest lists, vendor coordination, cultural ceremonies, and destination wedding organization.",
   },
@@ -100,14 +100,14 @@ export default function GuidesPage() {
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
 
   usePageSeo({
-    title: "VivahGo Guides | Indian Wedding Planning Resources",
+    title: "indian-matrimony-app.vercel.app Guides | Indian Wedding Planning Resources",
     description: "Browse Indian wedding planning guides for checklists, budgets, guest lists, vendor coordination, cultural wedding timelines, and destination weddings.",
     canonicalUrl: getMarketingUrl("/guides"),
     alternateLinks: [
       {
         rel: "alternate",
         type: "application/rss+xml",
-        title: "VivahGo Guides RSS Feed",
+        title: "indian-matrimony-app.vercel.app Guides RSS Feed",
         href: GUIDES_FEED_URL,
       },
     ],

@@ -42,7 +42,7 @@ export default function GuestRsvpPage({ rsvpToken = "" }) {
     : "Confirm your wedding invitation and update your RSVP.";
 
   usePageSeo({
-    title: data ? `${coupleNames} | RSVP` : "VivahGo RSVP | Confirm Your Invitation",
+    title: data ? `${coupleNames} | RSVP` : "indian-matrimony-app.vercel.app RSVP | Confirm Your Invitation",
     description: seoDescription,
     path: rsvpToken ? `/rsvp/${rsvpToken}` : "/rsvp",
     noindex: true,
@@ -140,7 +140,7 @@ export default function GuestRsvpPage({ rsvpToken = "" }) {
       <div style={styles.page}>
         <div style={styles.shell}>
           <section style={styles.simpleCard}>
-            <p style={styles.brandPill}>VivahGo RSVP</p>
+            <p style={styles.brandPill}>indian-matrimony-app.vercel.app RSVP</p>
             <h1 style={styles.emptyTitle}>RSVP Unavailable</h1>
             <p style={styles.emptyText}>{error}</p>
           </section>
@@ -195,7 +195,7 @@ export default function GuestRsvpPage({ rsvpToken = "" }) {
       <div style={styles.shell}>
         <section style={styles.hero}>
           <div style={styles.heroInner}>
-            <p style={styles.brandPill}>Powered by VivahGo</p>
+            <p style={styles.brandPill}>Powered by indian-matrimony-app.vercel.app</p>
             <p style={styles.kicker}>Wedding RSVP</p>
             <h1 style={styles.heroTitle}>{coupleNames}</h1>
             <p style={styles.heroSummary}>
@@ -339,7 +339,7 @@ export default function GuestRsvpPage({ rsvpToken = "" }) {
         ) : null}
 
         <footer style={styles.footer}>
-          <div style={styles.footerBrand}>VivahGo</div>
+          <div style={styles.footerBrand}>indian-matrimony-app.vercel.app</div>
           <p style={styles.footerText}>Wedding planning, guest management, and event coordination in one clean workspace.</p>
         </footer>
       </div>

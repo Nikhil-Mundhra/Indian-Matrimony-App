@@ -292,7 +292,7 @@ async function buildKeywordLibrary() {
 
 function formatKeywordText(keywordLibrary) {
   return [
-    `# VivahGo SEO Keyword Library`,
+    `# indian-matrimony-app.vercel.app SEO Keyword Library`,
     `# Total keywords: ${keywordLibrary.summary.keywordCount}`,
     '',
     ...keywordLibrary.keywords,

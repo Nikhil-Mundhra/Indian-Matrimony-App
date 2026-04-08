@@ -35,7 +35,7 @@ function LegalFooter({
             Feedback
           </button>
         </div>
-        <div className="legal-footer-copy">Copyright © 2026 VivahGo - All Rights Reserved</div>
+        <div className="legal-footer-copy">Copyright © 2026 indian-matrimony-app.vercel.app - All Rights Reserved</div>
       </footer>
     </div>
   );

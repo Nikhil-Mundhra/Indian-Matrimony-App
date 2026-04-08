@@ -6,7 +6,7 @@ async function load() {
   return import(`${toFileUrl(appPath('src/utils.js'))}?t=${Date.now()}`);
 }
 
-describe('VivahGo/src/utils.js', function () {
+describe('indian-matrimony-app.vercel.app/src/utils.js', function () {
   it('daysUntil handles null, invalid, future, and past dates', async function () {
     const mod = await load();
 

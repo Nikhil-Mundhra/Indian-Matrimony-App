@@ -20,7 +20,7 @@ describe('guides RSS feed', function () {
   it('includes the main feed metadata and every guide URL', function () {
     const xml = readText(path.relative(ROOT, OUTPUT_PATH));
 
-    assert.match(xml, /<title>VivahGo Guides<\/title>/);
+    assert.match(xml, /<title>indian-matrimony-app.vercel.app Guides<\/title>/);
     assert.match(xml, /<atom:link href="https:\/\/vivahgo\.com\/guides\/feed\.xml" rel="self" type="application\/rss\+xml" \/>/);
 
     for (const guide of guides) {

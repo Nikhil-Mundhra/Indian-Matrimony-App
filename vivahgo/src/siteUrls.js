@@ -1,7 +1,7 @@
-export const MARKETING_SITE_URL = "https://vivahgo.com";
-export const PLANNER_SITE_URL = "https://planner.vivahgo.com";
-export const PLANNER_HOSTNAME = "planner.vivahgo.com";
-export const LOCAL_PLANNER_ROUTE = "/planner";
+export const MARKETING_SITE_URL = "https://indian-matrimony-app.vercel.app";
+export const PLANNER_SITE_URL = "https://indian-matrimony-app.vercel.app";
+export const PLANNER_HOSTNAME = "";
+export const LOCAL_PLANNER_ROUTE = "/matrimony";
 
 const LOCAL_HOST_PATTERN = /^(localhost|127(?:\.\d{1,3}){3}|::1|\[::1\])$/i;
 
@@ -14,7 +14,7 @@ export function isLocalHostname(hostname = "") {
 }
 
 export function isPlannerHostname(hostname = "") {
-  return normalizeHostname(hostname) === PLANNER_HOSTNAME;
+  return Boolean(PLANNER_HOSTNAME) && normalizeHostname(hostname) === PLANNER_HOSTNAME;
 }
 
 export function shouldRenderMarketingHomeAtRoot(hostname = "") {
@@ -95,5 +95,5 @@ export function getPlannerUrl(pathname = "/", options = {}) {
     return buildOriginUrl(getRuntimeLocation(options).origin, normalizePlannerPath(pathname));
   }
 
-  return buildSiteUrl(PLANNER_SITE_URL, pathname);
+  return buildSiteUrl(PLANNER_SITE_URL, normalizePlannerPath(pathname));
 }

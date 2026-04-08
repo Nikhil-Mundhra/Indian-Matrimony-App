@@ -21,7 +21,7 @@ function setupDom() {
   return dom;
 }
 
-describe('VivahGo/src/hooks/useBackButtonClose.js', function () {
+describe('indian-matrimony-app.vercel.app/src/hooks/useBackButtonClose.js', function () {
   let dom;
 
   before(function () {

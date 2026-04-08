@@ -171,7 +171,7 @@ const demoVendor = {
       filename: "thumbnail-showcase.png",
       type: "IMAGE",
       url: "/Thumbnail.png",
-      altText: "VivahGo wedding highlight",
+      altText: "indian-matrimony-app.vercel.app wedding highlight",
       caption: "Highlight cover artwork",
       sortOrder: 1,
       isVisible: true,

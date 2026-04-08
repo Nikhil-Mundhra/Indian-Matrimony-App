@@ -5,7 +5,7 @@ async function load() {
   return import(toFileUrl(appPath('src/constants.js')));
 }
 
-describe('VivahGo/src/constants.js', function () {
+describe('indian-matrimony-app.vercel.app/src/constants.js', function () {
   it('exports expected color keys and arrays', async function () {
     const mod = await load();
 

@@ -10,9 +10,9 @@ import { getMarketingUrl } from "../../../siteUrls.js";
 
 const termsSections = [
   {
-    title: "1. About VivahGo",
+    title: "1. About indian-matrimony-app.vercel.app",
     paragraphs: [
-      "VivahGo is a digital wedding planning and wedding services platform intended to assist users with planning and managing wedding-related activities. Depending on the features made available from time to time, VivahGo may offer tools and services including:",
+      "indian-matrimony-app.vercel.app is a digital wedding planning and wedding services platform intended to assist users with planning and managing wedding-related activities. Depending on the features made available from time to time, indian-matrimony-app.vercel.app may offer tools and services including:",
     ],
     bullets: [
       "wedding planning dashboards and workspaces",
@@ -25,13 +25,13 @@ const termsSections = [
       "feedback, customer support, and career application features",
     ],
     closing:
-      "VivahGo operates as a wedding planning and wedding services platform for Indian weddings. VivahGo may provide digital planning tools and may also offer, coordinate, curate, facilitate, or arrange access to wedding-related services, including venue, photography, catering, decoration, transport, makeup, and related services, either directly or through its vendor network, partner network, or other third-party service providers. The exact nature of VivahGo's role in any service, whether as platform provider, coordinator, aggregator, introducer, or contracting party, will depend on the specific service, package, and transaction.",
+      "indian-matrimony-app.vercel.app operates as a wedding planning and wedding services platform for Indian weddings. indian-matrimony-app.vercel.app may provide digital planning tools and may also offer, coordinate, curate, facilitate, or arrange access to wedding-related services, including venue, photography, catering, decoration, transport, makeup, and related services, either directly or through its vendor network, partner network, or other third-party service providers. The exact nature of indian-matrimony-app.vercel.app's role in any service, whether as platform provider, coordinator, aggregator, introducer, or contracting party, will depend on the specific service, package, and transaction.",
   },
   {
     title: "2. Eligibility",
     paragraphs: [
-      "You may use VivahGo only if you are legally capable of entering into a binding contract under applicable law. If you are using VivahGo on behalf of another person, family, business, or entity, you represent that you are authorised to do so.",
-      "If you are under the age required to enter into a binding contract under applicable law, you may use VivahGo only under the supervision and consent of a parent or legal guardian.",
+      "You may use indian-matrimony-app.vercel.app only if you are legally capable of entering into a binding contract under applicable law. If you are using indian-matrimony-app.vercel.app on behalf of another person, family, business, or entity, you represent that you are authorised to do so.",
+      "If you are under the age required to enter into a binding contract under applicable law, you may use indian-matrimony-app.vercel.app only under the supervision and consent of a parent or legal guardian.",
     ],
   },
   {
@@ -52,7 +52,7 @@ const termsSections = [
   {
     title: "4. Your Use of the Platform",
     paragraphs: [
-      "You may use VivahGo only for lawful purposes and in accordance with these Terms. You agree not to:",
+      "You may use indian-matrimony-app.vercel.app only for lawful purposes and in accordance with these Terms. You agree not to:",
     ],
     bullets: [
       "use the platform in any manner that violates applicable law",
@@ -61,7 +61,7 @@ const termsSections = [
       "interfere with or disrupt the platform, servers, or networks",
       "attempt unauthorized access to accounts, data, or systems",
       "scrape, copy, reverse engineer, or exploit the platform except as permitted by law",
-      "use VivahGo to spam guests, vendors, users, or third parties",
+      "use indian-matrimony-app.vercel.app to spam guests, vendors, users, or third parties",
       "upload malware, harmful code, or any material intended to damage or impair the platform",
     ],
     closing:
@@ -70,8 +70,8 @@ const termsSections = [
   {
     title: "5. Planner Data and User Content",
     paragraphs: [
-      "You may input, upload, store, or share information on VivahGo, including wedding details, event schedules, budgets, guest lists, task lists, notes, images, documents, RSVP responses, and vendor information (\"User Content\").",
-      "You retain ownership of your User Content. However, by uploading or using such content on VivahGo, you grant us a non-exclusive, limited, revocable, royalty-free license to host, store, process, reproduce, and display that content solely for the purpose of operating, maintaining, improving, securing, and providing the platform to you.",
+      "You may input, upload, store, or share information on indian-matrimony-app.vercel.app, including wedding details, event schedules, budgets, guest lists, task lists, notes, images, documents, RSVP responses, and vendor information (\"User Content\").",
+      "You retain ownership of your User Content. However, by uploading or using such content on indian-matrimony-app.vercel.app, you grant us a non-exclusive, limited, revocable, royalty-free license to host, store, process, reproduce, and display that content solely for the purpose of operating, maintaining, improving, securing, and providing the platform to you.",
       "You are solely responsible for:",
     ],
     bullets: [
@@ -84,7 +84,7 @@ const termsSections = [
   {
     title: "6. Guest Information, RSVP Tools, and Public Wedding Pages",
     paragraphs: [
-      "VivahGo may allow you to create public wedding pages, RSVP links, and guest-facing pages. You understand and agree that:",
+      "indian-matrimony-app.vercel.app may allow you to create public wedding pages, RSVP links, and guest-facing pages. You understand and agree that:",
     ],
     bullets: [
       "any content you intentionally publish through public links may be accessible to people who receive or discover those links",
@@ -93,30 +93,30 @@ const termsSections = [
       "guest responses submitted through RSVP tools depend on the accuracy of the information and settings maintained by you",
     ],
     closing:
-      "VivahGo is not responsible for guest non-response, late response, mistaken response, message delivery issues outside our control, or decisions taken by you based on guest-submitted information.",
+      "indian-matrimony-app.vercel.app is not responsible for guest non-response, late response, mistaken response, message delivery issues outside our control, or decisions taken by you based on guest-submitted information.",
   },
   {
     title: "7. Collaborators and Shared Access",
     paragraphs: [
-      "VivahGo may permit shared workspace access with roles such as owner, editor, or viewer. If you invite collaborators, you acknowledge that:",
+      "indian-matrimony-app.vercel.app may permit shared workspace access with roles such as owner, editor, or viewer. If you invite collaborators, you acknowledge that:",
     ],
     bullets: [
       "invited collaborators may view or modify information depending on the permissions granted",
       "you are responsible for selecting appropriate permissions and removing access when necessary",
-      "VivahGo is not liable for changes made by collaborators whom you or another authorized user invited into the workspace",
+      "indian-matrimony-app.vercel.app is not liable for changes made by collaborators whom you or another authorized user invited into the workspace",
     ],
   },
   {
     title: "8. Vendors, Listings, and Directory",
     paragraphs: [
-      "VivahGo may provide vendor-facing features including registration, profile management, media uploads, verification document uploads, and inclusion in a public or semi-public vendor directory.",
+      "indian-matrimony-app.vercel.app may provide vendor-facing features including registration, profile management, media uploads, verification document uploads, and inclusion in a public or semi-public vendor directory.",
     ],
     subSections: [
       {
         title: "For users browsing vendors",
         paragraphs: [
           "Vendor profiles, service descriptions, prices, quotes, availability, ratings, photographs, and claims may be provided by vendors or based on third-party inputs. Such information may change without notice and should be independently verified before making any booking, payment, or commitment.",
-          "Vendor listings on VivahGo may be:",
+          "Vendor listings on indian-matrimony-app.vercel.app may be:",
         ],
         bullets: [
           "paid or sponsored",
@@ -125,7 +125,7 @@ const termsSections = [
           "ranked or displayed based on a combination of relevance, user preferences, commercial arrangements, performance metrics, or internal algorithms",
         ],
         closing:
-          "While VivahGo may take reasonable steps to review or verify vendors, such review or verification does not constitute a guarantee, certification, or assurance of quality, legality, safety, or performance. VivahGo may enable users to engage vendors either through VivahGo-managed bookings or through direct vendor interactions. Where services are booked through VivahGo-managed flows, VivahGo may play an active role in coordinating, packaging, or facilitating the service. Where users engage vendors independently or outside VivahGo, VivahGo acts only as a discovery or introduction platform and is not responsible for the transaction. The level of VivahGo's involvement may vary depending on the specific service, and will be reflected in the booking flow, proposal, or communication at the time of engagement.",
+          "While indian-matrimony-app.vercel.app may take reasonable steps to review or verify vendors, such review or verification does not constitute a guarantee, certification, or assurance of quality, legality, safety, or performance. indian-matrimony-app.vercel.app may enable users to engage vendors either through indian-matrimony-app.vercel.app-managed bookings or through direct vendor interactions. Where services are booked through indian-matrimony-app.vercel.app-managed flows, indian-matrimony-app.vercel.app may play an active role in coordinating, packaging, or facilitating the service. Where users engage vendors independently or outside indian-matrimony-app.vercel.app, indian-matrimony-app.vercel.app acts only as a discovery or introduction platform and is not responsible for the transaction. The level of indian-matrimony-app.vercel.app's involvement may vary depending on the specific service, and will be reflected in the booking flow, proposal, or communication at the time of engagement.",
       },
       {
         title: "For vendors using the platform",
@@ -139,14 +139,14 @@ const termsSections = [
           "any verification documents uploaded by you are genuine and lawfully submitted",
         ],
         closing:
-          "VivahGo may review, reject, suspend, remove, or moderate vendor profiles, media, documents, or listings at its discretion, including where information appears false, incomplete, non-compliant, harmful, or inappropriate. VivahGo's review or approval of a vendor profile does not amount to a legal certification, guarantee, endorsement, or assurance of service quality.",
+          "indian-matrimony-app.vercel.app may review, reject, suspend, remove, or moderate vendor profiles, media, documents, or listings at its discretion, including where information appears false, incomplete, non-compliant, harmful, or inappropriate. indian-matrimony-app.vercel.app's review or approval of a vendor profile does not amount to a legal certification, guarantee, endorsement, or assurance of service quality.",
       },
     ],
   },
   {
     title: "9. Subscriptions, Pricing, and Payments",
     paragraphs: [
-      "Certain features of VivahGo may be offered on a paid subscription or paid-feature basis. Pricing, plan features, billing cycles, and payment terms may be displayed on the platform at the time of purchase.",
+      "Certain features of indian-matrimony-app.vercel.app may be offered on a paid subscription or paid-feature basis. Pricing, plan features, billing cycles, and payment terms may be displayed on the platform at the time of purchase.",
       "By purchasing a subscription or paid feature, you agree that:",
     ],
     bullets: [
@@ -156,34 +156,34 @@ const termsSections = [
       "promotional offers, coupon codes, or discounts may be subject to additional conditions and may be changed or withdrawn",
     ],
     closing:
-      "Unless otherwise expressly stated at the time of purchase or required by applicable law, fees paid are non-refundable. VivahGo may modify pricing, plans, or features prospectively. Any such change will not affect a current paid term already purchased unless clearly disclosed and permitted by applicable law. Payment processing is handled by third-party providers. VivahGo is not responsible for bank failures, payment gateway downtime, settlement delays, or errors caused by third-party payment systems.",
+      "Unless otherwise expressly stated at the time of purchase or required by applicable law, fees paid are non-refundable. indian-matrimony-app.vercel.app may modify pricing, plans, or features prospectively. Any such change will not affect a current paid term already purchased unless clearly disclosed and permitted by applicable law. Payment processing is handled by third-party providers. indian-matrimony-app.vercel.app is not responsible for bank failures, payment gateway downtime, settlement delays, or errors caused by third-party payment systems.",
   },
   {
     title: "10. Bookings, Payments, and Transactions",
     paragraphs: [
-      "VivahGo may enable users to discover, request, book, or obtain wedding-related services through the platform. Payments for such services may occur either: (a) on-platform, where payment is processed through VivahGo or its authorized payment partners, or (b) off-platform, where payment is made directly between the user and the vendor or service provider.",
+      "indian-matrimony-app.vercel.app may enable users to discover, request, book, or obtain wedding-related services through the platform. Payments for such services may occur either: (a) on-platform, where payment is processed through indian-matrimony-app.vercel.app or its authorized payment partners, or (b) off-platform, where payment is made directly between the user and the vendor or service provider.",
     ],
     subSections: [
       {
         title: "On-platform payments",
-        paragraphs: ["Where a payment is made through VivahGo:"],
+        paragraphs: ["Where a payment is made through indian-matrimony-app.vercel.app:"],
         bullets: [
-          "VivahGo may act as an intermediary, facilitator, or service provider depending on the nature of the transaction. The exact role of VivahGo will be reflected in the booking flow, invoice, or service confirmation.",
+          "indian-matrimony-app.vercel.app may act as an intermediary, facilitator, or service provider depending on the nature of the transaction. The exact role of indian-matrimony-app.vercel.app will be reflected in the booking flow, invoice, or service confirmation.",
           "payments are processed through third-party payment gateways",
-          "VivahGo may collect, hold, transfer, or settle payments to vendors in accordance with agreed terms",
+          "indian-matrimony-app.vercel.app may collect, hold, transfer, or settle payments to vendors in accordance with agreed terms",
           "applicable pricing, inclusions, timelines, and deliverables will be as specified at the time of booking or in the relevant proposal or confirmation",
         ],
       },
       {
         title: "Off-platform payments",
-        paragraphs: ["Where a user chooses to transact directly with a vendor outside VivahGo:"],
+        paragraphs: ["Where a user chooses to transact directly with a vendor outside indian-matrimony-app.vercel.app:"],
         bullets: [
           "the transaction is solely between the user and the vendor",
-          "VivahGo is not a party to such transaction",
-          "VivahGo does not control payment terms, refunds, cancellations, or service execution",
+          "indian-matrimony-app.vercel.app is not a party to such transaction",
+          "indian-matrimony-app.vercel.app does not control payment terms, refunds, cancellations, or service execution",
         ],
         closing:
-          "Users are advised to exercise due diligence before making any off-platform payments. Users are encouraged to keep all bookings and communications within the VivahGo platform where possible, as VivahGo may have limited visibility or ability to assist in disputes arising from off-platform interactions.",
+          "Users are advised to exercise due diligence before making any off-platform payments. Users are encouraged to keep all bookings and communications within the indian-matrimony-app.vercel.app platform where possible, as indian-matrimony-app.vercel.app may have limited visibility or ability to assist in disputes arising from off-platform interactions.",
       },
     ],
   },
@@ -199,32 +199,32 @@ const termsSections = [
       "timing of cancellation",
     ],
     closing:
-      "For on-platform bookings, applicable refund or cancellation terms will be communicated at the time of booking or in the service confirmation. For off-platform bookings, refund and cancellation policies are determined solely by the vendor, and VivahGo is not responsible for enforcing or guaranteeing such terms.",
+      "For on-platform bookings, applicable refund or cancellation terms will be communicated at the time of booking or in the service confirmation. For off-platform bookings, refund and cancellation policies are determined solely by the vendor, and indian-matrimony-app.vercel.app is not responsible for enforcing or guaranteeing such terms.",
   },
   {
     title: "12. Trial, Demo, and Beta Features",
     paragraphs: [
-      "VivahGo may offer demo mode, trial access, preview tools, or beta features. Such features are provided for testing, evaluation, or early access and may contain errors, limitations, or incomplete functionality. We may modify or remove such features at any time without liability.",
+      "indian-matrimony-app.vercel.app may offer demo mode, trial access, preview tools, or beta features. Such features are provided for testing, evaluation, or early access and may contain errors, limitations, or incomplete functionality. We may modify or remove such features at any time without liability.",
     ],
   },
   {
     title: "13. Third-Party Services",
     paragraphs: [
-      "VivahGo may integrate with or rely on third-party services, including authentication providers, cloud hosting, payment processors, analytics providers, storage providers, map providers, communications services, and other tools.",
-      "Your use of such third-party services may also be governed by their respective terms and privacy policies. VivahGo is not responsible for the acts, omissions, availability, security, or policies of third-party services.",
+      "indian-matrimony-app.vercel.app may integrate with or rely on third-party services, including authentication providers, cloud hosting, payment processors, analytics providers, storage providers, map providers, communications services, and other tools.",
+      "Your use of such third-party services may also be governed by their respective terms and privacy policies. indian-matrimony-app.vercel.app is not responsible for the acts, omissions, availability, security, or policies of third-party services.",
     ],
   },
   {
     title: "14. Intellectual Property",
     paragraphs: [
-      "All rights, title, and interest in and to VivahGo, including its software, interface, design, trademarks, logos, branding, text, graphics, workflows, and platform content, are owned by or licensed to VivahGo, except for User Content and third-party content.",
-      "You receive a limited, non-exclusive, non-transferable, revocable right to access and use the platform for its intended purpose in accordance with these Terms. You may not copy, distribute, modify, create derivative works from, commercially exploit, reverse engineer, or otherwise use VivahGo except as expressly permitted by law or by us in writing.",
+      "All rights, title, and interest in and to indian-matrimony-app.vercel.app, including its software, interface, design, trademarks, logos, branding, text, graphics, workflows, and platform content, are owned by or licensed to indian-matrimony-app.vercel.app, except for User Content and third-party content.",
+      "You receive a limited, non-exclusive, non-transferable, revocable right to access and use the platform for its intended purpose in accordance with these Terms. You may not copy, distribute, modify, create derivative works from, commercially exploit, reverse engineer, or otherwise use indian-matrimony-app.vercel.app except as expressly permitted by law or by us in writing.",
     ],
   },
   {
     title: "15. Privacy",
     paragraphs: [
-      "Your use of VivahGo is also subject to our Privacy Policy, which explains how we collect, use, store, and disclose personal information. By using the platform, you acknowledge that you have read and understood the Privacy Policy.",
+      "Your use of indian-matrimony-app.vercel.app is also subject to our Privacy Policy, which explains how we collect, use, store, and disclose personal information. By using the platform, you acknowledge that you have read and understood the Privacy Policy.",
       "Where you upload or input personal data relating to guests, collaborators, vendors, applicants, or other individuals, you are responsible for ensuring that you have the necessary authority, notice, or consent required under applicable law.",
     ],
   },
@@ -243,28 +243,28 @@ const termsSections = [
   {
     title: "17. Feedback and Suggestions",
     paragraphs: [
-      "If you submit suggestions, ideas, reviews, comments, or feedback regarding VivahGo, you grant us a non-exclusive, worldwide, perpetual, irrevocable, royalty-free right to use, modify, adapt, publish, and incorporate such feedback for improving our products and services, without compensation to you.",
+      "If you submit suggestions, ideas, reviews, comments, or feedback regarding indian-matrimony-app.vercel.app, you grant us a non-exclusive, worldwide, perpetual, irrevocable, royalty-free right to use, modify, adapt, publish, and incorporate such feedback for improving our products and services, without compensation to you.",
     ],
   },
   {
     title: "18. Career Applications and Uploaded Documents",
     paragraphs: [
-      "If you submit a job application, resume, portfolio, or related material through VivahGo, you confirm that the information submitted is accurate and lawfully provided. Submission of an application does not create any employment relationship, guarantee an interview, or guarantee employment.",
+      "If you submit a job application, resume, portfolio, or related material through indian-matrimony-app.vercel.app, you confirm that the information submitted is accurate and lawfully provided. Submission of an application does not create any employment relationship, guarantee an interview, or guarantee employment.",
       "We may retain and review application materials in accordance with our privacy practices and legal obligations.",
     ],
   },
   {
     title: "19. Suspension and Termination",
     paragraphs: [
-      "We may suspend or terminate your access to all or part of VivahGo, with or without notice, where reasonably necessary for security, maintenance, legal compliance, abuse prevention, fraud prevention, or breach of these Terms.",
+      "We may suspend or terminate your access to all or part of indian-matrimony-app.vercel.app, with or without notice, where reasonably necessary for security, maintenance, legal compliance, abuse prevention, fraud prevention, or breach of these Terms.",
       "You may stop using the platform at any time. Users may request deletion of their account and associated data in accordance with the data deletion process made available on the platform. Certain information may be retained as required for legal, regulatory, fraud prevention, dispute resolution, or operational purposes.",
-      "Details of the data deletion process are available at: https://vivahgo.com/data-deletion-instructions",
+      "Details of the data deletion process are available at: https://indian-matrimony-app.vercel.app/data-deletion-instructions",
     ],
   },
   {
     title: "20. Disclaimer of Warranties",
     paragraphs: [
-      "To the fullest extent permitted by law, VivahGo is provided on an \"as is\" and \"as available\" basis.",
+      "To the fullest extent permitted by law, indian-matrimony-app.vercel.app is provided on an \"as is\" and \"as available\" basis.",
       "We do not warrant that:",
     ],
     bullets: [
@@ -278,16 +278,16 @@ const termsSections = [
   {
     title: "21. Limitation of Liability",
     paragraphs: [
-      "To the fullest extent permitted by applicable law, VivahGo, its founders, officers, employees, affiliates, licensors, and service providers shall not be liable for any indirect, incidental, special, exemplary, punitive, or consequential damages, including loss of profits, loss of data, loss of goodwill, business interruption, wedding disruption, vendor non-performance, guest-related losses, or substitute service costs arising out of or relating to your use of, or inability to use, the platform.",
-      "VivahGo shall not be liable for disputes, losses, delays, or service failures arising from off-platform transactions or direct dealings between users and vendors.",
-      "To the extent permitted by law, VivahGo's aggregate liability for any claim arising out of or relating to the platform or these Terms shall not exceed the amount actually paid by you to VivahGo for the relevant paid service in the twelve months immediately preceding the event giving rise to the claim, or INR 5,000, whichever is lower.",
+      "To the fullest extent permitted by applicable law, indian-matrimony-app.vercel.app, its founders, officers, employees, affiliates, licensors, and service providers shall not be liable for any indirect, incidental, special, exemplary, punitive, or consequential damages, including loss of profits, loss of data, loss of goodwill, business interruption, wedding disruption, vendor non-performance, guest-related losses, or substitute service costs arising out of or relating to your use of, or inability to use, the platform.",
+      "indian-matrimony-app.vercel.app shall not be liable for disputes, losses, delays, or service failures arising from off-platform transactions or direct dealings between users and vendors.",
+      "To the extent permitted by law, indian-matrimony-app.vercel.app's aggregate liability for any claim arising out of or relating to the platform or these Terms shall not exceed the amount actually paid by you to indian-matrimony-app.vercel.app for the relevant paid service in the twelve months immediately preceding the event giving rise to the claim, or INR 5,000, whichever is lower.",
       "Nothing in these Terms shall exclude or limit liability that cannot be excluded under applicable law.",
     ],
   },
   {
     title: "22. Indemnity",
     paragraphs: [
-      "You agree to indemnify, defend, and hold harmless VivahGo and its affiliates, officers, employees, and service providers from and against claims, losses, liabilities, damages, costs, and expenses, including reasonable legal fees, arising out of or relating to:",
+      "You agree to indemnify, defend, and hold harmless indian-matrimony-app.vercel.app and its affiliates, officers, employees, and service providers from and against claims, losses, liabilities, damages, costs, and expenses, including reasonable legal fees, arising out of or relating to:",
     ],
     bullets: [
       "your misuse of the platform",
@@ -307,15 +307,15 @@ const termsSections = [
   {
     title: "24. Dispute Resolution",
     paragraphs: [
-      "In the event of any dispute, controversy, or claim arising out of or relating to these Terms or the use of VivahGo, the parties shall first attempt to resolve the matter amicably through good-faith discussions.",
-      "If the dispute is not resolved within 30 days of written notice, VivahGo may require the dispute to be referred to arbitration in accordance with the Arbitration and Conciliation Act, 1996. The seat and venue of arbitration shall be New Delhi, India. The arbitration shall be conducted by a sole arbitrator appointed in accordance with applicable law. The proceedings shall be conducted in English.",
+      "In the event of any dispute, controversy, or claim arising out of or relating to these Terms or the use of indian-matrimony-app.vercel.app, the parties shall first attempt to resolve the matter amicably through good-faith discussions.",
+      "If the dispute is not resolved within 30 days of written notice, indian-matrimony-app.vercel.app may require the dispute to be referred to arbitration in accordance with the Arbitration and Conciliation Act, 1996. The seat and venue of arbitration shall be New Delhi, India. The arbitration shall be conducted by a sole arbitrator appointed in accordance with applicable law. The proceedings shall be conducted in English.",
       "Nothing in this clause prevents either party from seeking interim or injunctive relief from a court of competent jurisdiction.",
     ],
   },
   {
     title: "25. Changes to These Terms",
     paragraphs: [
-      "We may update these Terms from time to time. Updated Terms will be posted on the platform with a revised effective date. Your continued use of VivahGo after such update constitutes your acceptance of the revised Terms, to the extent permitted by law.",
+      "We may update these Terms from time to time. Updated Terms will be posted on the platform with a revised effective date. Your continued use of indian-matrimony-app.vercel.app after such update constitutes your acceptance of the revised Terms, to the extent permitted by law.",
       "If a change materially affects your rights or obligations, we may provide additional notice where appropriate.",
     ],
   },
@@ -328,18 +328,18 @@ const termsSections = [
   {
     title: "27. Waiver",
     paragraphs: [
-      "Any failure or delay by VivahGo in enforcing any provision of these Terms shall not operate as a waiver of that provision or any other provision.",
+      "Any failure or delay by indian-matrimony-app.vercel.app in enforcing any provision of these Terms shall not operate as a waiver of that provision or any other provision.",
     ],
   },
   {
     title: "28. Contact and Grievance",
     paragraphs: [
       "For questions, concerns, legal notices, or grievances relating to these Terms or the platform, you may contact:",
-      "VivahGo Planners (operating as VivahGo)",
-      "Email: support@vivahgo.com",
+      "indian-matrimony-app.vercel.app Planners (operating as indian-matrimony-app.vercel.app)",
+      "Email: support@indian-matrimony-app.vercel.app",
       "Address: 79, West Mukherjee Nagar, Kingsway Camp, New Delhi - 110009",
       "Grievance Officer: Nikhil Mundhra",
-      "Email: grievance@vivahgo.com",
+      "Email: grievance@indian-matrimony-app.vercel.app",
     ],
   },
 ];
@@ -392,8 +392,8 @@ export default function TermsPage() {
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
 
   usePageSeo({
-    title: "VivahGo Terms and Conditions",
-    description: "Read the terms and conditions for using VivahGo.",
+    title: "indian-matrimony-app.vercel.app Terms and Conditions",
+    description: "Read the terms and conditions for using indian-matrimony-app.vercel.app.",
     canonicalUrl: getMarketingUrl("/terms"),
   });
 
@@ -430,11 +430,11 @@ export default function TermsPage() {
           <div className="legal-content" style={{ maxWidth: 860, margin: "0 auto" }}>
             <p className="legal-text">
               These Terms and Conditions ("Terms") govern your access to and use of the website, mobile application,
-              and related services made available by VivahGo Planners (operating under the brand name "VivahGo")
-              ("VivahGo", "we", "us", or "our").
+              and related services made available by indian-matrimony-app.vercel.app Planners (operating under the brand name "indian-matrimony-app.vercel.app")
+              ("indian-matrimony-app.vercel.app", "we", "us", or "our").
             </p>
             <p className="legal-text">
-              By accessing or using VivahGo, you agree to be bound by these Terms. If you do not agree, please do not
+              By accessing or using indian-matrimony-app.vercel.app, you agree to be bound by these Terms. If you do not agree, please do not
               use the platform.
             </p>
 

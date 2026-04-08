@@ -6,7 +6,7 @@ async function loadModule() {
   return import(`${toFileUrl(appPath('src/plannerDefaults.js'))}?t=${Date.now()}`);
 }
 
-describe('VivahGo/src/plannerDefaults.js', function () {
+describe('indian-matrimony-app.vercel.app/src/plannerDefaults.js', function () {
   it('createBlankPlanner returns empty planner shape with multi-marriage support', async function () {
     const mod = await loadModule();
     const planner = mod.createBlankPlanner();
@@ -49,7 +49,7 @@ describe('VivahGo/src/plannerDefaults.js', function () {
     assert.ok(demoA.marriages.length > 0, 'should have marriages');
     assert.ok(demoA.activePlanId, 'should have activePlanId');
     assert.equal(demoA.marriages[0].websiteSlug, 'aarohi-pranav-1');
-    assert.ok(demoA.vendors.some(vendor => vendor.name === "VivahGo's Choice Pandit"));
+    assert.ok(demoA.vendors.some(vendor => vendor.name === "indian-matrimony-app.vercel.app's Choice Pandit"));
 
     demoA.events[0].name = 'Mutated Event';
     assert.notEqual(demoB.events[0].name, 'Mutated Event');

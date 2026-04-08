@@ -12,7 +12,7 @@ const privacySections = [
   {
     title: "1. Scope",
     paragraphs: [
-      "This Privacy Policy applies to personal information collected through VivahGo's website, mobile application, wedding planning tools, public wedding website features, RSVP tools, vendor platform, subscriptions, customer support, feedback forms, and career application pages.",
+      "This Privacy Policy applies to personal information collected through indian-matrimony-app.vercel.app's website, mobile application, wedding planning tools, public wedding website features, RSVP tools, vendor platform, subscriptions, customer support, feedback forms, and career application pages.",
     ],
   },
   {
@@ -24,7 +24,7 @@ const privacySections = [
       {
         title: "a. Information you provide directly",
         paragraphs: [
-          "Information you submit when using VivahGo, including:",
+          "Information you submit when using indian-matrimony-app.vercel.app, including:",
         ],
         bullets: [
           "name, email address, phone number, and profile information",
@@ -46,7 +46,7 @@ const privacySections = [
       {
         title: "c. Information collected automatically",
         paragraphs: [
-          "When you use VivahGo, we may automatically collect certain technical and usage information, such as:",
+          "When you use indian-matrimony-app.vercel.app, we may automatically collect certain technical and usage information, such as:",
         ],
         bullets: [
           "IP address",
@@ -87,7 +87,7 @@ const privacySections = [
   {
     title: "4. Legal Basis and Permission to Process",
     paragraphs: [
-      "By using VivahGo and submitting information through the platform, you consent to the collection and processing of your information for the purposes described in this Privacy Policy, subject to applicable law.",
+      "By using indian-matrimony-app.vercel.app and submitting information through the platform, you consent to the collection and processing of your information for the purposes described in this Privacy Policy, subject to applicable law.",
       "Where relevant, we may also process information where necessary for:",
     ],
     bullets: [
@@ -143,13 +143,13 @@ const privacySections = [
   {
     title: "7. What Data Is Visible Publicly",
     paragraphs: [
-      "VivahGo may allow users to create public-facing wedding websites and vendor profiles. Information made available through these features may be visible to invited guests, platform users, search engines, or members of the public, depending on the feature settings and how the content is shared.",
+      "indian-matrimony-app.vercel.app may allow users to create public-facing wedding websites and vendor profiles. Information made available through these features may be visible to invited guests, platform users, search engines, or members of the public, depending on the feature settings and how the content is shared.",
     ],
     subSections: [
       {
         title: "Wedding Websites",
         paragraphs: [
-          "Wedding websites on VivahGo are customizable. Any information that a user chooses to publish or display on a wedding website is shared voluntarily by that user.",
+          "Wedding websites on indian-matrimony-app.vercel.app are customizable. Any information that a user chooses to publish or display on a wedding website is shared voluntarily by that user.",
           "This may include, depending on the user's choices:",
         ],
         bullets: [
@@ -168,7 +168,7 @@ const privacySections = [
       {
         title: "a. Vendor Profiles and Vendor Content",
         paragraphs: [
-          "Information and media uploaded by vendors for the purpose of creating or maintaining their public-facing vendor presence may be publicly visible on VivahGo.",
+          "Information and media uploaded by vendors for the purpose of creating or maintaining their public-facing vendor presence may be publicly visible on indian-matrimony-app.vercel.app.",
           "This may include:",
         ],
         bullets: [
@@ -187,7 +187,7 @@ const privacySections = [
       {
         title: "b. Non-Public Documents and Sensitive Materials",
         paragraphs: [
-          "Certain materials submitted to VivahGo are not intended for public display and will not be displayed publicly unless expressly stated otherwise.",
+          "Certain materials submitted to indian-matrimony-app.vercel.app are not intended for public display and will not be displayed publicly unless expressly stated otherwise.",
           "This may include:",
         ],
         bullets: [
@@ -203,7 +203,7 @@ const privacySections = [
       {
         title: "c. Vendors, partners, and service fulfilment",
         paragraphs: [
-          "Where you request, book, inquire about, or engage wedding-related services through VivahGo, we may share relevant information with vendors, partners, or service providers to facilitate communication, proposals, bookings, fulfilment, support, payment handling, or dispute assistance.",
+          "Where you request, book, inquire about, or engage wedding-related services through indian-matrimony-app.vercel.app, we may share relevant information with vendors, partners, or service providers to facilitate communication, proposals, bookings, fulfilment, support, payment handling, or dispute assistance.",
         ],
       },
       {
@@ -228,7 +228,7 @@ const privacySections = [
       {
         title: "f. Business transfers",
         paragraphs: [
-          "If VivahGo is involved in a merger, acquisition, investment transaction, reorganization, asset sale, or similar corporate transaction, personal information may be transferred as part of that process, subject to applicable law.",
+          "If indian-matrimony-app.vercel.app is involved in a merger, acquisition, investment transaction, reorganization, asset sale, or similar corporate transaction, personal information may be transferred as part of that process, subject to applicable law.",
         ],
       },
     ],
@@ -236,7 +236,7 @@ const privacySections = [
   {
     title: "8. Payments and Financial Data",
     paragraphs: [
-      "Payments on VivahGo may be processed through third-party payment gateways or payment service providers. We do not store full card details unless expressly stated otherwise.",
+      "Payments on indian-matrimony-app.vercel.app may be processed through third-party payment gateways or payment service providers. We do not store full card details unless expressly stated otherwise.",
       "We may receive and retain limited transaction information, such as:",
     ],
     bullets: [
@@ -248,7 +248,7 @@ const privacySections = [
       "subscription and invoice records",
     ],
     closing:
-      "Off-platform payments made directly to vendors are governed primarily by the arrangements between you and the relevant vendor, though VivahGo may retain limited records where such transactions are linked to platform activity, support, dispute resolution, compliance, or commission tracking.",
+      "Off-platform payments made directly to vendors are governed primarily by the arrangements between you and the relevant vendor, though indian-matrimony-app.vercel.app may retain limited records where such transactions are linked to platform activity, support, dispute resolution, compliance, or commission tracking.",
   },
   {
     title: "9. Vendor and Verification Information",
@@ -264,7 +264,7 @@ const privacySections = [
       "comply with legal, operational, and fraud-prevention requirements",
     ],
     closing:
-      "Verification or review by VivahGo does not guarantee vendor quality or future performance.",
+      "Verification or review by indian-matrimony-app.vercel.app does not guarantee vendor quality or future performance.",
   },
   {
     title: "10. Data Retention",
@@ -287,8 +287,8 @@ const privacySections = [
     title: "11. Account Deletion and Your Choices",
     paragraphs: [
       "You may access, update, or modify certain information through your account or platform settings.",
-      "You may also request deletion of your account and associated data in accordance with VivahGo's account deletion process. VivahGo provides account deletion instructions at:",
-      "https://vivahgo.com/data-deletion-instructions",
+      "You may also request deletion of your account and associated data in accordance with indian-matrimony-app.vercel.app's account deletion process. indian-matrimony-app.vercel.app provides account deletion instructions at:",
+      "https://indian-matrimony-app.vercel.app/data-deletion-instructions",
       "Please note that even after a deletion request, we may retain certain information where necessary for:",
     ],
     bullets: [
@@ -310,26 +310,26 @@ const privacySections = [
   {
     title: "13. Children's Privacy",
     paragraphs: [
-      "VivahGo is not intended for use by children who are not legally capable of entering into a binding arrangement under applicable law without parental or guardian supervision. We do not knowingly collect personal information from children in violation of applicable law.",
+      "indian-matrimony-app.vercel.app is not intended for use by children who are not legally capable of entering into a binding arrangement under applicable law without parental or guardian supervision. We do not knowingly collect personal information from children in violation of applicable law.",
       "If you believe that personal information of a child has been provided to us improperly, please contact us so that we can review and take appropriate action.",
     ],
   },
   {
     title: "14. Third-Party Links and Services",
     paragraphs: [
-      "VivahGo may contain links to third-party websites, services, social logins, payment systems, maps, or partner tools. Our Privacy Policy does not apply to the privacy practices of such third parties. We encourage you to review their privacy policies before sharing information with them.",
+      "indian-matrimony-app.vercel.app may contain links to third-party websites, services, social logins, payment systems, maps, or partner tools. Our Privacy Policy does not apply to the privacy practices of such third parties. We encourage you to review their privacy policies before sharing information with them.",
     ],
   },
   {
     title: "15. International and Cross-Service Processing",
     paragraphs: [
-      "Your information may be processed and stored using third-party service providers and infrastructure that may operate in different jurisdictions. By using VivahGo, you acknowledge that information may be transferred to and processed in locations where our service providers operate, subject to reasonable contractual and operational safeguards.",
+      "Your information may be processed and stored using third-party service providers and infrastructure that may operate in different jurisdictions. By using indian-matrimony-app.vercel.app, you acknowledge that information may be transferred to and processed in locations where our service providers operate, subject to reasonable contractual and operational safeguards.",
     ],
   },
   {
     title: "16. Changes to This Privacy Policy",
     paragraphs: [
-      "We may update this Privacy Policy from time to time. The updated version will be posted on the platform with a revised effective date. Your continued use of VivahGo after such update will constitute your acceptance of the revised Privacy Policy, to the extent permitted by law.",
+      "We may update this Privacy Policy from time to time. The updated version will be posted on the platform with a revised effective date. Your continued use of indian-matrimony-app.vercel.app after such update will constitute your acceptance of the revised Privacy Policy, to the extent permitted by law.",
       "Where required or appropriate, we may provide additional notice of material changes.",
     ],
   },
@@ -337,11 +337,11 @@ const privacySections = [
     title: "17. Contact and Grievance",
     paragraphs: [
       "If you have questions, concerns, requests, or grievances regarding this Privacy Policy or the way your information is handled, you may contact:",
-      "VivahGo Planners (operating as VivahGo)",
-      "Email: support@vivahgo.com",
+      "indian-matrimony-app.vercel.app Planners (operating as indian-matrimony-app.vercel.app)",
+      "Email: support@indian-matrimony-app.vercel.app",
       "Address: 79, West Mukherjee Nagar, Kingsway Camp, New Delhi - 110009",
       "Grievance Officer: Nikhil Mundhra",
-      "Email: grievance@vivahgo.com",
+      "Email: grievance@indian-matrimony-app.vercel.app",
       "The Grievance Officer shall acknowledge complaints within 48 hours and endeavour to resolve them within 30 days, in accordance with applicable law.",
     ],
   },
@@ -395,8 +395,8 @@ export default function PrivacyPolicyPage() {
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
 
   usePageSeo({
-    title: "VivahGo Privacy Policy",
-    description: "Read how VivahGo collects, uses, and protects your information.",
+    title: "indian-matrimony-app.vercel.app Privacy Policy",
+    description: "Read how indian-matrimony-app.vercel.app collects, uses, and protects your information.",
     canonicalUrl: getMarketingUrl("/privacy-policy"),
   });
 
@@ -432,12 +432,12 @@ export default function PrivacyPolicyPage() {
 
           <div className="legal-content" style={{ maxWidth: 860, margin: "0 auto" }}>
             <p className="legal-text">
-              This Privacy Policy explains how VivahGo Planners (operating under the brand name "VivahGo")
-              ("VivahGo", "we", "us", or "our") collects, uses, stores, shares, and protects your personal
+              This Privacy Policy explains how indian-matrimony-app.vercel.app Planners (operating under the brand name "indian-matrimony-app.vercel.app")
+              ("indian-matrimony-app.vercel.app", "we", "us", or "our") collects, uses, stores, shares, and protects your personal
               information when you access or use our website, mobile application, and related services.
             </p>
             <p className="legal-text">
-              By using VivahGo, you agree to the collection and use of information in accordance with this Privacy
+              By using indian-matrimony-app.vercel.app, you agree to the collection and use of information in accordance with this Privacy
               Policy.
             </p>
 

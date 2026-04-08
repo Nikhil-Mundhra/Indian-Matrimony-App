@@ -290,7 +290,7 @@ const BrowserShell: React.FC<{
                 fontWeight: 700,
               }}
             >
-              vivahgo.com/vendor
+              indian-matrimony-app.vercel.app/vendor
             </div>
           </div>
           <div

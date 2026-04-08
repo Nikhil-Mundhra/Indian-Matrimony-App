@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /rsvp/
 
-Sitemap: https://vivahgo.com/sitemap.xml
+Sitemap: https://indian-matrimony-app.vercel.app/sitemap.xml

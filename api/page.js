@@ -7,7 +7,7 @@ const keywordLibrary = require('../vivahgo/src/generated/seo-keywords.json');
 const guides = require('../vivahgo/src/shared/content/guides.json');
 const queryPages = require('../vivahgo/src/shared/content/query-pages.json');
 
-const DEFAULT_SITE_URL = 'https://vivahgo.com';
+const DEFAULT_SITE_URL = 'https://indian-matrimony-app.vercel.app';
 const DEFAULT_IMAGE_PATH = '/social-preview.jpg';
 const STRUCTURED_DATA_KEYWORDS = keywordLibrary.clusters.primary.slice(0, 24).join(', ');
 const COVERAGE_TOPICS = [
@@ -37,12 +37,12 @@ const PAGE_CONTENT_SECURITY_POLICY = [
 ].join('; ');
 const HOME_FAQS = [
   {
-    question: 'Is VivahGo for couples or planners?',
+    question: 'Is indian-matrimony-app.vercel.app for couples or planners?',
     answer: 'Both. Couples and families can run their own wedding here, and planners can use it to manage client coordination with more visibility.',
   },
   {
     question: 'Can family members be involved without creating more confusion?',
-    answer: 'Yes. VivahGo is built for shared visibility, so people can stay involved without relying on scattered chats and repeated updates.',
+    answer: 'Yes. indian-matrimony-app.vercel.app is built for shared visibility, so people can stay involved without relying on scattered chats and repeated updates.',
   },
   {
     question: 'When should we start using it?',
@@ -428,7 +428,7 @@ function readBuiltHtmlTemplate() {
   const rootDir = process.cwd();
   const candidates = [
     path.join(rootDir, 'vivahgo', 'dist', 'index.html'),
-    path.join(rootDir, 'VivahGo', 'dist', 'index.html'),
+    path.join(rootDir, 'Indian-Matrimony-App', 'dist', 'index.html'),
     path.join(rootDir, 'vivahgo', 'index.html'),
   ];
 
@@ -460,7 +460,7 @@ function buildSeoMarkup(meta, req) {
   const robots = escapeAttribute(meta.robots || 'index, follow');
   const canonicalUrl = escapeAttribute(buildAbsoluteUrl(req, meta.canonicalUrl || meta.canonicalPath || '/'));
   const imageUrl = escapeAttribute(buildAbsoluteUrl(req, meta.image || DEFAULT_IMAGE_PATH));
-  const imageAlt = escapeAttribute(meta.imageAlt || 'VivahGo wedding planning preview');
+  const imageAlt = escapeAttribute(meta.imageAlt || 'indian-matrimony-app.vercel.app wedding planning preview');
   const type = escapeAttribute(meta.type || 'website');
   const themeColor = escapeAttribute(meta.themeColor || '#6b0f0f');
   const locale = escapeAttribute(meta.locale || 'en_IN');
@@ -475,7 +475,7 @@ function buildSeoMarkup(meta, req) {
     `    <meta name="theme-color" content="${themeColor}" />`,
     `    <link rel="canonical" href="${canonicalUrl}" />`,
     `    <meta property="og:type" content="${type}" />`,
-    `    <meta property="og:site_name" content="VivahGo" />`,
+    `    <meta property="og:site_name" content="indian-matrimony-app.vercel.app" />`,
     `    <meta property="og:locale" content="${locale}" />`,
     `    <meta property="og:title" content="${escapeAttribute(meta.title)}" />`,
     `    <meta property="og:description" content="${description}" />`,
@@ -567,10 +567,10 @@ function buildHomeSnapshot() {
           <div class="marketing-hero-copy">
             <p class="marketing-kicker">Wedding planner app for Indian weddings</p>
             <h1>The wedding planner app that keeps your entire wedding in one place.</h1>
-            <p class="marketing-summary">VivahGo helps couples, families, and planners manage guests, budgets, vendors, RSVPs, timelines, and family coordination together in a single shared workspace.</p>
+            <p class="marketing-summary">indian-matrimony-app.vercel.app helps couples, families, and planners manage guests, budgets, vendors, RSVPs, timelines, and family coordination together in a single shared workspace.</p>
             <p class="marketing-summary">Use it as your wedding checklist app, budget planner, guest list manager, RSVP tracker, and vendor coordination system across every ceremony.</p>
             ${renderSnapshotActions([
-              { href: 'https://planner.vivahgo.com/', label: 'Start Planning Free', className: 'marketing-primary-action' },
+              { href: 'https://indian-matrimony-app.vercel.app/matrimony/', label: 'Start Planning Free', className: 'marketing-primary-action' },
               { href: '/pricing', label: 'See Pricing', className: 'marketing-secondary-action marketing-secondary-action-gold' },
               { href: '/guides', label: 'Read Guides', className: 'marketing-secondary-action' },
             ])}
@@ -581,7 +581,7 @@ function buildHomeSnapshot() {
           <div class="marketing-section-heading">
             <p class="marketing-section-kicker">Planner App Features</p>
             <h2 id="seo-home-capabilities-title">Everything a wedding planner app should actually help you manage.</h2>
-            <p>VivahGo keeps the core planning workflows clear enough to scan and strong enough to run a real wedding from.</p>
+            <p>indian-matrimony-app.vercel.app keeps the core planning workflows clear enough to scan and strong enough to run a real wedding from.</p>
           </div>
           <div class="marketing-feature-grid marketing-capability-bucket-grid">${capabilityMarkup}
           </div>
@@ -644,11 +644,11 @@ function buildPricingSnapshot() {
         <section class="marketing-section marketing-pricing-page-intro">
           <div class="marketing-section-heading">
             <p class="marketing-section-kicker">Wedding Planner App Pricing</p>
-            <h1>Choose the VivahGo plan that fits your wedding or planning business.</h1>
+            <h1>Choose the indian-matrimony-app.vercel.app plan that fits your wedding or planning business.</h1>
             <p>Compare plans for couples, families, and wedding planners who need one shared workspace for guests, budgets, vendors, RSVPs, and wedding websites.</p>
           </div>
           ${renderSnapshotActions([
-            { href: 'https://planner.vivahgo.com/', label: 'Start Planning Free', className: 'marketing-primary-action' },
+            { href: 'https://indian-matrimony-app.vercel.app/matrimony/', label: 'Start Planning Free', className: 'marketing-primary-action' },
             { href: '/guides', label: 'Read Guides', className: 'marketing-secondary-action' },
           ])}
         </section>
@@ -684,7 +684,7 @@ function buildGuidesSnapshot() {
             <h1>Find the guide you need for your next wedding planning decision.</h1>
             <p class="marketing-summary">Browse Indian wedding planning guides for checklists, budgets, guest lists, vendor coordination, cultural timelines, and destination wedding workflows.</p>
             ${renderSnapshotActions([
-              { href: 'https://planner.vivahgo.com/', label: 'Start Planning Free', className: 'marketing-primary-action' },
+              { href: 'https://indian-matrimony-app.vercel.app/matrimony/', label: 'Start Planning Free', className: 'marketing-primary-action' },
               { href: '/pricing', label: 'See Pricing', className: 'marketing-secondary-action marketing-secondary-action-gold' },
             ])}
           </div>
@@ -738,7 +738,7 @@ function buildGuideSnapshot(guide) {
             <p class="marketing-summary">${escapeHtml(guide.summary)}</p>
             <p>${escapeHtml(guide.seoDescription)}</p>
             ${renderSnapshotActions([
-              { href: 'https://planner.vivahgo.com/', label: 'Open VivahGo Planner', className: 'marketing-primary-action' },
+              { href: 'https://indian-matrimony-app.vercel.app/matrimony/', label: 'Open indian-matrimony-app.vercel.app Planner', className: 'marketing-primary-action' },
               { href: '/guides', label: 'Back to Guides', className: 'marketing-secondary-action' },
             ])}
           </div>
@@ -935,7 +935,7 @@ function buildBudgetTemplateQuerySnapshot(page) {
             <p class="marketing-budget-hero-summary">${escapeHtml(page.heroSummary)}</p>
             ${renderSnapshotActions([
               { href: page.heroPrimaryHref || '/templates/wedding-budget-template.csv', label: page.heroPrimaryLabel || 'Download free CSV', className: 'marketing-primary-action', download: page.heroPrimaryDownload },
-              { href: page.heroSecondaryHref || 'https://planner.vivahgo.com/', label: page.heroSecondaryLabel || 'Use it live in VivahGo', className: 'marketing-secondary-action', download: page.heroSecondaryDownload },
+              { href: page.heroSecondaryHref || 'https://indian-matrimony-app.vercel.app/matrimony/', label: page.heroSecondaryLabel || 'Use it live in indian-matrimony-app.vercel.app', className: 'marketing-secondary-action', download: page.heroSecondaryDownload },
             ])}
             <p class="marketing-budget-hero-note">${escapeHtml(page.heroBody || '')}</p>
           </div>
@@ -1054,7 +1054,7 @@ function buildBudgetTemplateQuerySnapshot(page) {
 
         ${seoStepMarkup ? `<section class="marketing-budget-section" aria-labelledby="budget-seo-steps-title"><div class="marketing-budget-section-heading"><p class="marketing-section-kicker">How To Build It</p><h2 id="budget-seo-steps-title">${escapeHtml(page.seoBudgetStepsTitle || 'How to Create a Wedding Budget in India')}</h2>${page.seoBudgetStepsIntro ? `<p>${escapeHtml(page.seoBudgetStepsIntro)}</p>` : ''}</div><div class="marketing-budget-step-grid marketing-budget-seo-step-grid">${seoStepMarkup}</div></section>` : ''}
 
-        ${stepMarkup ? `<section class="marketing-budget-section" aria-labelledby="budget-steps-title"><div class="marketing-budget-section-heading"><p class="marketing-section-kicker">Use It In VivahGo</p><h2 id="budget-steps-title">Start with a template. Move into a live budget system when more people need one current version.</h2></div><div class="marketing-budget-step-grid">${stepMarkup}</div></section>` : ''}
+        ${stepMarkup ? `<section class="marketing-budget-section" aria-labelledby="budget-steps-title"><div class="marketing-budget-section-heading"><p class="marketing-section-kicker">Use It In indian-matrimony-app.vercel.app</p><h2 id="budget-steps-title">Start with a template. Move into a live budget system when more people need one current version.</h2></div><div class="marketing-budget-step-grid">${stepMarkup}</div></section>` : ''}
 
         ${copyCardMarkup ? `<section class="marketing-budget-section" aria-labelledby="budget-practical-title"><div class="marketing-budget-section-heading"><p class="marketing-section-kicker">Practical Tips</p><h2 id="budget-practical-title">Use short action lists so the budget stays practical, not theoretical.</h2></div><div class="marketing-budget-copy-grid">${copyCardMarkup}</div></section>` : ''}
 
@@ -1069,7 +1069,7 @@ function buildBudgetTemplateQuerySnapshot(page) {
             <p>${escapeHtml(page.finalCtaBody || 'Start with a template. Move to a live system when things get real.')}</p>
           </div>
           ${renderSnapshotActions([
-            { href: page.finalPrimaryHref || 'https://planner.vivahgo.com/', label: page.finalPrimaryLabel || 'Start Budget in VivahGo', className: 'marketing-primary-action', download: page.finalPrimaryDownload },
+            { href: page.finalPrimaryHref || 'https://indian-matrimony-app.vercel.app/matrimony/', label: page.finalPrimaryLabel || 'Start Budget in indian-matrimony-app.vercel.app', className: 'marketing-primary-action', download: page.finalPrimaryDownload },
             { href: page.finalSecondaryHref || '/templates/wedding-budget-template.csv', label: page.finalSecondaryLabel || 'Download CSV', className: 'marketing-secondary-action', download: page.finalSecondaryDownload },
           ])}
         </section>
@@ -1156,7 +1156,7 @@ function buildQueryPageSnapshot(page) {
             <p class="marketing-summary">${escapeHtml(page.heroSummary)}</p>
             <p class="marketing-summary">${escapeHtml(page.heroBody)}</p>
             ${renderSnapshotActions([
-              { href: page.heroPrimaryHref || 'https://planner.vivahgo.com/', label: page.heroPrimaryLabel || 'Start Planning Free', className: 'marketing-primary-action', download: page.heroPrimaryDownload },
+              { href: page.heroPrimaryHref || 'https://indian-matrimony-app.vercel.app/matrimony/', label: page.heroPrimaryLabel || 'Start Planning Free', className: 'marketing-primary-action', download: page.heroPrimaryDownload },
               { href: page.heroSecondaryHref || '/pricing', label: page.heroSecondaryLabel || 'See Pricing', className: 'marketing-secondary-action marketing-secondary-action-gold', download: page.heroSecondaryDownload },
             ])}
           </div>
@@ -1220,10 +1220,10 @@ function buildQueryPageSnapshot(page) {
         <section class="marketing-section marketing-final-cta">
           <div class="marketing-section-heading">
             <h2 class="marketing-final-cta-title">${escapeHtml(page.finalCtaTitle || 'Turn this planning topic into a working wedding system.')}</h2>
-            <p>${escapeHtml(page.finalCtaBody || 'Move from reading about the workflow to running it inside a shared VivahGo workspace.')}</p>
+            <p>${escapeHtml(page.finalCtaBody || 'Move from reading about the workflow to running it inside a shared indian-matrimony-app.vercel.app workspace.')}</p>
           </div>
           ${renderSnapshotActions([
-            { href: page.finalPrimaryHref || 'https://planner.vivahgo.com/', label: page.finalPrimaryLabel || 'Start Planning Free', className: 'marketing-primary-action', download: page.finalPrimaryDownload },
+            { href: page.finalPrimaryHref || 'https://indian-matrimony-app.vercel.app/matrimony/', label: page.finalPrimaryLabel || 'Start Planning Free', className: 'marketing-primary-action', download: page.finalPrimaryDownload },
             { href: page.finalSecondaryHref || '/guides', label: page.finalSecondaryLabel || 'Read More Guides', className: 'marketing-secondary-action marketing-secondary-action-gold', download: page.finalSecondaryDownload },
           ])}
         </section>
@@ -1237,12 +1237,12 @@ function buildCareersSnapshot() {
       <main class="marketing-main">
         <section class="marketing-section marketing-pricing-page-intro">
           <div class="marketing-section-heading">
-            <p class="marketing-section-kicker">VivahGo Careers</p>
+            <p class="marketing-section-kicker">indian-matrimony-app.vercel.app Careers</p>
             <h1>Help build better wedding planning tools for couples, families, and planners.</h1>
             <p>Join a team focused on turning messy wedding coordination into a calmer, shared planning experience.</p>
           </div>
           ${renderSnapshotActions([
-            { href: '/', label: 'Explore VivahGo', className: 'marketing-primary-action' },
+            { href: '/', label: 'Explore indian-matrimony-app.vercel.app', className: 'marketing-primary-action' },
             { href: '/guides', label: 'Read Guides', className: 'marketing-secondary-action' },
           ])}
         </section>
@@ -1368,7 +1368,7 @@ async function getRouteData(req, plannerHandlers = plannerModule) {
 function buildMarketingMetadata(req, page) {
   if (page === 'pricing') {
     return {
-      title: 'VivahGo Pricing | Plans for Couples and Planners',
+      title: 'indian-matrimony-app.vercel.app Pricing | Plans for Couples and Planners',
       description: 'Compare wedding planner app pricing for couples, families, planners, and studios managing guests, budgets, vendors, RSVPs, and wedding websites.',
       canonicalUrl: buildMarketingUrl('/pricing'),
       robots: 'index, follow',
@@ -1376,15 +1376,15 @@ function buildMarketingMetadata(req, page) {
         {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'VivahGo Pricing',
+          name: 'indian-matrimony-app.vercel.app Pricing',
           url: buildMarketingUrl('/pricing'),
-          description: 'VivahGo pricing for couples, families, and wedding planners.',
+          description: 'indian-matrimony-app.vercel.app pricing for couples, families, and wedding planners.',
           keywords: STRUCTURED_DATA_KEYWORDS,
         },
         {
           '@context': 'https://schema.org',
           '@type': 'OfferCatalog',
-          name: 'VivahGo Plans',
+          name: 'indian-matrimony-app.vercel.app Plans',
           keywords: STRUCTURED_DATA_KEYWORDS,
           itemListElement: [
             { '@type': 'Offer', name: 'Starter', priceCurrency: 'INR', price: '0', availability: 'https://schema.org/InStock' },
@@ -1398,16 +1398,16 @@ function buildMarketingMetadata(req, page) {
 
   if (page === 'careers') {
     return {
-      title: 'VivahGo Careers | Join the Team',
-      description: 'Explore open roles at VivahGo and help us build better wedding planning tools for couples, families, and planners.',
+      title: 'indian-matrimony-app.vercel.app Careers | Join the Team',
+      description: 'Explore open roles at indian-matrimony-app.vercel.app and help us build better wedding planning tools for couples, families, and planners.',
       canonicalUrl: buildMarketingUrl('/careers'),
       robots: 'index, follow',
       structuredData: {
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'VivahGo Careers',
+        name: 'indian-matrimony-app.vercel.app Careers',
         url: buildMarketingUrl('/careers'),
-        description: 'Explore open roles at VivahGo.',
+        description: 'Explore open roles at indian-matrimony-app.vercel.app.',
         keywords: STRUCTURED_DATA_KEYWORDS,
       },
     };
@@ -1415,7 +1415,7 @@ function buildMarketingMetadata(req, page) {
 
   if (page === 'guides') {
     return {
-      title: 'VivahGo Guides | Indian Wedding Planning Resources',
+      title: 'indian-matrimony-app.vercel.app Guides | Indian Wedding Planning Resources',
       description: 'Read Indian wedding planning guides for checklists, budgets, guest list management, vendor coordination, cultural wedding timelines, and destination weddings.',
       canonicalUrl: buildMarketingUrl('/guides'),
       robots: 'index, follow',
@@ -1423,7 +1423,7 @@ function buildMarketingMetadata(req, page) {
         {
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
-          name: 'VivahGo Guides',
+          name: 'indian-matrimony-app.vercel.app Guides',
           url: buildMarketingUrl('/guides'),
           description: 'Guides for Indian wedding planning, budgeting, guest lists, vendor coordination, cultural ceremonies, and destination wedding organization.',
           keywords: STRUCTURED_DATA_KEYWORDS,
@@ -1453,30 +1453,30 @@ function buildMarketingMetadata(req, page) {
 
   if (page === 'wedding') {
     return {
-      title: 'VivahGo Wedding Website | Beautiful Public Wedding Pages',
+      title: 'indian-matrimony-app.vercel.app Wedding Website | Beautiful Public Wedding Pages',
       description: 'Create a wedding website with event details, venue information, and a polished guest-facing experience.',
       canonicalPath: '/wedding',
       robots: 'noindex, nofollow',
       structuredData: {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'VivahGo Wedding Website',
+        name: 'indian-matrimony-app.vercel.app Wedding Website',
         url: buildAbsoluteUrl(req, '/wedding'),
-        description: 'Create a public wedding website with VivahGo.',
+        description: 'Create a public wedding website with indian-matrimony-app.vercel.app.',
       },
     };
   }
 
   return {
-    title: 'VivahGo | Wedding Planner App for Indian Weddings',
-    description: 'VivahGo is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.',
+    title: 'indian-matrimony-app.vercel.app | Wedding Planner App for Indian Weddings',
+    description: 'indian-matrimony-app.vercel.app is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.',
     canonicalUrl: buildMarketingUrl('/'),
     robots: 'index, follow',
     structuredData: [
       {
         '@context': 'https://schema.org',
         '@type': 'Organization',
-        name: 'VivahGo',
+        name: 'indian-matrimony-app.vercel.app',
         url: buildMarketingUrl('/'),
         logo: buildMarketingUrl('/logo.svg'),
         description: 'Wedding planning software for Indian weddings with shared checklists, budgets, guest management, vendor coordination, RSVPs, timelines, and wedding websites.',
@@ -1486,7 +1486,7 @@ function buildMarketingMetadata(req, page) {
       {
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'VivahGo',
+        name: 'indian-matrimony-app.vercel.app',
         url: buildMarketingUrl('/'),
         description: 'Wedding planner app for Indian weddings with shared checklists, budgets, guests, vendors, timelines, and event management.',
         inLanguage: 'en-IN',
@@ -1495,7 +1495,7 @@ function buildMarketingMetadata(req, page) {
       {
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
-        name: 'VivahGo',
+        name: 'indian-matrimony-app.vercel.app',
         url: buildMarketingUrl('/'),
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Web',
@@ -1546,7 +1546,7 @@ function buildGuideMetadata(req, slug, payload, statusCode) {
   const guide = payload?.guide || GUIDE_BY_SLUG.get(slug) || null;
   if (statusCode !== 200 || !guide) {
     return {
-      title: 'Guide Not Found | VivahGo',
+      title: 'Guide Not Found | indian-matrimony-app.vercel.app',
       description: payload?.error || 'The requested guide could not be found.',
       canonicalPath: `/guides/${slug}`,
       robots: 'noindex, nofollow',
@@ -1554,7 +1554,7 @@ function buildGuideMetadata(req, slug, payload, statusCode) {
   }
 
   return {
-    title: `${guide.title} | VivahGo Guides`,
+    title: `${guide.title} | indian-matrimony-app.vercel.app Guides`,
     description: guide.seoDescription,
     canonicalPath: `/guides/${guide.slug}`,
     robots: 'index, follow',
@@ -1567,11 +1567,11 @@ function buildGuideMetadata(req, slug, payload, statusCode) {
         url: buildMarketingUrl(`/guides/${guide.slug}`),
         author: {
           '@type': 'Organization',
-          name: 'VivahGo',
+          name: 'indian-matrimony-app.vercel.app',
         },
         publisher: {
           '@type': 'Organization',
-          name: 'VivahGo',
+          name: 'indian-matrimony-app.vercel.app',
           logo: {
             '@type': 'ImageObject',
             url: buildMarketingUrl('/logo.svg'),
@@ -1613,7 +1613,7 @@ function buildQueryPageMetadata(req, slug, payload, statusCode) {
   ];
   if (statusCode !== 200 || !isRenderableQueryPage(page)) {
     return {
-      title: 'Page Not Found | VivahGo',
+      title: 'Page Not Found | indian-matrimony-app.vercel.app',
       description: payload?.error || 'The requested planning page could not be found.',
       canonicalPath: `/${canonicalSlug || slug}`,
       robots: 'noindex, nofollow',
@@ -1650,11 +1650,11 @@ function buildQueryPageMetadata(req, slug, payload, statusCode) {
       dateModified: page.schemaDateModified,
       author: {
         '@type': 'Organization',
-        name: 'VivahGo',
+        name: 'indian-matrimony-app.vercel.app',
       },
       publisher: {
         '@type': 'Organization',
-        name: 'VivahGo',
+        name: 'indian-matrimony-app.vercel.app',
         logo: {
           '@type': 'ImageObject',
           url: buildMarketingUrl('/logo.svg'),
@@ -1718,7 +1718,7 @@ function buildQueryPageMetadata(req, slug, payload, statusCode) {
 function buildWebsiteMetadata(req, slug, payload, statusCode) {
   if (statusCode !== 200 || !payload?.plan) {
     return {
-      title: 'Wedding Website Not Found | VivahGo',
+      title: 'Wedding Website Not Found | indian-matrimony-app.vercel.app',
       description: payload?.error || 'This public wedding page could not be found. Please check the link or ask the couple for the latest website URL.',
       canonicalPath: `/${slug}`,
       robots: 'noindex, nofollow',
@@ -1729,7 +1729,7 @@ function buildWebsiteMetadata(req, slug, payload, statusCode) {
   const plan = payload.plan || {};
   const coupleDisplay = [wedding.bride || plan.bride || '', wedding.groom || plan.groom || ''].filter(Boolean).join(' & ') || 'Our Wedding';
   const eventCount = Array.isArray(payload.events) ? payload.events.length : 0;
-  const scheduleText = eventCount > 0 ? ` View ${eventCount} shared event${eventCount === 1 ? '' : 's'} and wedding details on VivahGo.` : ' View wedding details on VivahGo.';
+  const scheduleText = eventCount > 0 ? ` View ${eventCount} shared event${eventCount === 1 ? '' : 's'} and wedding details on indian-matrimony-app.vercel.app.` : ' View wedding details on indian-matrimony-app.vercel.app.';
 
   return {
     title: `${coupleDisplay} | Wedding Website`,
@@ -1741,7 +1741,7 @@ function buildWebsiteMetadata(req, slug, payload, statusCode) {
       '@type': 'WebPage',
       name: `${coupleDisplay} Wedding Website`,
       url: buildAbsoluteUrl(req, `/${slug}`),
-      description: `${coupleDisplay} wedding website powered by VivahGo.`,
+      description: `${coupleDisplay} wedding website powered by indian-matrimony-app.vercel.app.`,
     },
   };
 }
@@ -1749,7 +1749,7 @@ function buildWebsiteMetadata(req, slug, payload, statusCode) {
 function buildRsvpMetadata(req, token, payload, statusCode) {
   if (statusCode !== 200 || !payload?.guest) {
     return {
-      title: 'RSVP Unavailable | VivahGo',
+      title: 'RSVP Unavailable | indian-matrimony-app.vercel.app',
       description: payload?.error || 'This RSVP page is unavailable.',
       canonicalPath: `/rsvp/${token}`,
       robots: 'noindex, nofollow',
@@ -1885,8 +1885,8 @@ function createPageHandler(options = {}) {
     } catch (error) {
       console.error('Page rendering failed:', error);
       const fallbackMeta = {
-        title: 'VivahGo | Wedding Planner App for Indian Weddings',
-        description: 'VivahGo is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.',
+        title: 'indian-matrimony-app.vercel.app | Wedding Planner App for Indian Weddings',
+        description: 'indian-matrimony-app.vercel.app is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.',
         canonicalUrl: buildMarketingUrl('/'),
         robots: 'index, follow',
       };

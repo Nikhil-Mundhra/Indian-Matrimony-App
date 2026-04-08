@@ -1,9 +1,9 @@
 # API and Architecture
 
-VivahGo uses one shared product backend exposed in two runtime shapes:
+indian-matrimony-app.vercel.app uses one shared product backend exposed in two runtime shapes:
 
-- Vercel serverless functions under [`api/`](/Users/nikhil/Documents/VivahGo-mobile/api)
-- A local Express server under [`vivahgo/server/index.js`](/Users/nikhil/Documents/VivahGo-mobile/vivahgo/server/index.js) for development
+- Vercel serverless functions under [`api/`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api)
+- A local Express server under [`vivahgo/server/index.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/vivahgo/server/index.js) for development
 
 The important design detail is that both runtimes serve the same product areas and mostly the same business logic. Vercel rewrites friendly URLs like `/api/planner/me` into route-dispatch handlers such as `/api/planner?route=me`, while local development mounts those same endpoints directly on Express.
 
@@ -69,16 +69,16 @@ This keeps optimistic UI responsive without letting background refetches reintro
 
 ## Route dispatch model
 
-Production rewrites are defined in [`vercel.json`](/Users/nikhil/Documents/VivahGo-mobile/vercel.json). The main grouped handlers are:
+Production rewrites are defined in [`vercel.json`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/vercel.json). The main grouped handlers are:
 
-- `/api/auth/*` -> [`api/auth.js`](/Users/nikhil/Documents/VivahGo-mobile/api/auth.js)
-- `/api/admin/*` -> [`api/admin.js`](/Users/nikhil/Documents/VivahGo-mobile/api/admin.js)
-- `/api/vendors`, `/api/vendor/*` -> [`api/vendor.js`](/Users/nikhil/Documents/VivahGo-mobile/api/vendor.js)
-- `/api/planner/*` -> [`api/planner.js`](/Users/nikhil/Documents/VivahGo-mobile/api/planner.js)
-- `/api/subscription/*` -> [`api/subscription.js`](/Users/nikhil/Documents/VivahGo-mobile/api/subscription.js)
-- `/api/careers` -> [`api/careers.js`](/Users/nikhil/Documents/VivahGo-mobile/api/careers.js)
-- `/api/media/*` -> dedicated handlers in [`api/media/`](/Users/nikhil/Documents/VivahGo-mobile/api/media)
-- Marketing and SEO pages -> [`api/page.js`](/Users/nikhil/Documents/VivahGo-mobile/api/page.js)
+- `/api/auth/*` -> [`api/auth.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/auth.js)
+- `/api/admin/*` -> [`api/admin.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/admin.js)
+- `/api/vendors`, `/api/vendor/*` -> [`api/vendor.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/vendor.js)
+- `/api/planner/*` -> [`api/planner.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/planner.js)
+- `/api/subscription/*` -> [`api/subscription.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/subscription.js)
+- `/api/careers` -> [`api/careers.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/careers.js)
+- `/api/media/*` -> dedicated handlers in [`api/media/`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/media)
+- Marketing and SEO pages -> [`api/page.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/page.js)
 
 ## Domain areas
 
@@ -86,8 +86,8 @@ Production rewrites are defined in [`vercel.json`](/Users/nikhil/Documents/Vivah
 
 Primary files:
 
-- [`api/auth.js`](/Users/nikhil/Documents/VivahGo-mobile/api/auth.js)
-- [`api/_lib/core.js`](/Users/nikhil/Documents/VivahGo-mobile/api/_lib/core.js)
+- [`api/auth.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/auth.js)
+- [`api/_lib/core.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/_lib/core.js)
 
 Responsibilities:
 
@@ -101,8 +101,8 @@ Responsibilities:
 
 Primary files:
 
-- [`api/planner.js`](/Users/nikhil/Documents/VivahGo-mobile/api/planner.js)
-- [`vivahgo/server/index.js`](/Users/nikhil/Documents/VivahGo-mobile/vivahgo/server/index.js)
+- [`api/planner.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/planner.js)
+- [`vivahgo/server/index.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/vivahgo/server/index.js)
 
 Responsibilities:
 
@@ -118,10 +118,10 @@ Responsibilities:
 
 Primary files:
 
-- [`api/vendor.js`](/Users/nikhil/Documents/VivahGo-mobile/api/vendor.js)
-- [`api/media.js`](/Users/nikhil/Documents/VivahGo-mobile/api/media.js)
-- [`api-handlers/media/presignedUrl.js`](/Users/nikhil/Documents/VivahGo-mobile/api-handlers/media/presignedUrl.js)
-- [`api-handlers/media/verificationPresignedUrl.js`](/Users/nikhil/Documents/VivahGo-mobile/api-handlers/media/verificationPresignedUrl.js)
+- [`api/vendor.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/vendor.js)
+- [`api/media.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/media.js)
+- [`api-handlers/media/presignedUrl.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api-handlers/media/presignedUrl.js)
+- [`api-handlers/media/verificationPresignedUrl.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api-handlers/media/verificationPresignedUrl.js)
 
 Responsibilities:
 
@@ -134,8 +134,8 @@ Responsibilities:
 
 Primary files:
 
-- [`api/admin.js`](/Users/nikhil/Documents/VivahGo-mobile/api/admin.js)
-- [`api/_lib/admin.js`](/Users/nikhil/Documents/VivahGo-mobile/api/_lib/admin.js)
+- [`api/admin.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/admin.js)
+- [`api/_lib/admin.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/_lib/admin.js)
 
 Responsibilities:
 
@@ -149,7 +149,7 @@ Responsibilities:
 
 Primary files:
 
-- [`api/subscription.js`](/Users/nikhil/Documents/VivahGo-mobile/api/subscription.js)
+- [`api/subscription.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/subscription.js)
 
 Responsibilities:
 
@@ -163,8 +163,8 @@ Responsibilities:
 
 Primary files:
 
-- [`api/careers.js`](/Users/nikhil/Documents/VivahGo-mobile/api/careers.js)
-- [`api/_lib/b2.js`](/Users/nikhil/Documents/VivahGo-mobile/api/_lib/b2.js)
+- [`api/careers.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/careers.js)
+- [`api/_lib/b2.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/_lib/b2.js)
 
 Responsibilities:
 
@@ -274,7 +274,7 @@ This is a lightweight route map for contributors. It is not a full OpenAPI contr
 
 ## Security model
 
-- Session verification and shared CORS/CSRF behavior live in [`api/_lib/core.js`](/Users/nikhil/Documents/VivahGo-mobile/api/_lib/core.js).
+- Session verification and shared CORS/CSRF behavior live in [`api/_lib/core.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/api/_lib/core.js).
 - Most mutating endpoints require both a valid session and CSRF protection.
 - Admin routes additionally enforce staff-role authorization.
 - Reminder dispatch uses internal authorization rather than a normal user session.
@@ -282,6 +282,6 @@ This is a lightweight route map for contributors. It is not a full OpenAPI contr
 
 ## Related docs
 
-- [`README.md`](/Users/nikhil/Documents/VivahGo-mobile/README.md)
-- [`docs/premium-reminders-setup.md`](/Users/nikhil/Documents/VivahGo-mobile/docs/premium-reminders-setup.md)
-- [`SECURITY.md`](/Users/nikhil/Documents/VivahGo-mobile/SECURITY.md)
+- [`README.md`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/README.md)
+- [`docs/premium-reminders-setup.md`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/docs/premium-reminders-setup.md)
+- [`SECURITY.md`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/SECURITY.md)

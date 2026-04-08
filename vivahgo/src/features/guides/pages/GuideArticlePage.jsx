@@ -42,7 +42,7 @@ export default function GuideArticlePage({ guideSlug = "" }) {
   usePageSeo(
     guide
       ? {
-        title: `${guide.title} | VivahGo Guides`,
+        title: `${guide.title} | indian-matrimony-app.vercel.app Guides`,
         description: guide.seoDescription,
         canonicalUrl: getMarketingUrl(`/guides/${guide.slug}`),
         structuredData: [
@@ -54,11 +54,11 @@ export default function GuideArticlePage({ guideSlug = "" }) {
             url: `${DEFAULT_SITE_URL}/guides/${guide.slug}`,
             author: {
               "@type": "Organization",
-              name: "VivahGo",
+              name: "indian-matrimony-app.vercel.app",
             },
             publisher: {
               "@type": "Organization",
-              name: "VivahGo",
+              name: "indian-matrimony-app.vercel.app",
               logo: {
                 "@type": "ImageObject",
                 url: `${DEFAULT_SITE_URL}/logo.svg`,
@@ -93,7 +93,7 @@ export default function GuideArticlePage({ guideSlug = "" }) {
         ],
       }
       : {
-        title: "Guide Not Found | VivahGo",
+        title: "Guide Not Found | indian-matrimony-app.vercel.app",
         description: "The requested guide could not be found.",
         path: `/guides/${guideSlug}`,
         noindex: true,
@@ -222,7 +222,7 @@ export default function GuideArticlePage({ guideSlug = "" }) {
 
           <div className="marketing-hero-actions marketing-guide-cta">
             <a className="marketing-primary-action" href={PLANNER_HOME_URL}>
-              Open VivahGo Planner
+              Open indian-matrimony-app.vercel.app Planner
             </a>
             <a className="marketing-secondary-action" href="/pricing">
               See Plans

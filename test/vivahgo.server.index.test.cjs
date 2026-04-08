@@ -24,7 +24,7 @@ const originalNetServerListen = net.Server.prototype.listen;
 const originalServerAddress = Test.prototype.serverAddress;
 const itWithHttpServer = process.env.ALLOW_HTTP_SERVER_TESTS === 'true' ? it : it.skip;
 
-describe('VivahGo/server/index.js', function () {
+describe('indian-matrimony-app.vercel.app/server/index.js', function () {
   before(function () {
     const patchedListen = function patchedListen(...args) {
       if (typeof args[0] === 'number' && args.length === 1) {

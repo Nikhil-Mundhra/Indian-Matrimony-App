@@ -141,10 +141,10 @@ export default function MarketingSiteHeader({
           <span />
         </button>
 
-        <a className="marketing-brand" href="/" aria-label="VivahGo home page">
+        <a className="marketing-brand" href="/" aria-label="indian-matrimony-app.vercel.app home page">
           <img
             src="/header-logo.png"
-            alt="VivahGo"
+            alt="indian-matrimony-app.vercel.app"
             className="marketing-brand-mark"
             decoding="async"
             fetchPriority="high"

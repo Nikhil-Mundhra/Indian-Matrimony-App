@@ -6,7 +6,7 @@ This repo now includes:
 - Browser push token registration from the planner account screen
 - Reminder job generation on planner save
 - An internal dispatch endpoint at `/api/planner/internal/reminder-dispatch`
-- A sample Cloudflare cron worker in [`cloudflare/reminder-dispatcher.js`](/Users/nikhil/Documents/VivahGo-mobile/cloudflare/reminder-dispatcher.js)
+- A sample Cloudflare cron worker in [`cloudflare/reminder-dispatcher.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/cloudflare/reminder-dispatcher.js)
 
 ## 1. Firebase setup
 
@@ -59,13 +59,13 @@ Deploy after setting the env vars.
 
 Create a Worker using:
 
-- [`cloudflare/reminder-dispatcher.js`](/Users/nikhil/Documents/VivahGo-mobile/cloudflare/reminder-dispatcher.js)
-- [`cloudflare/wrangler.example.toml`](/Users/nikhil/Documents/VivahGo-mobile/cloudflare/wrangler.example.toml)
+- [`cloudflare/reminder-dispatcher.js`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/cloudflare/reminder-dispatcher.js)
+- [`cloudflare/wrangler.example.toml`](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/cloudflare/wrangler.example.toml)
 
 Set the following worker vars/secrets:
 
 - `PLANNER_DISPATCH_URL`
-  Example: `https://planner.vivahgo.com/api/planner/internal/reminder-dispatch`
+  Example: `https://indian-matrimony-app.vercel.app/matrimony/api/planner/internal/reminder-dispatch`
 - `REMINDER_DISPATCH_LIMIT`
   Example: `25`
 - `REMINDER_DISPATCH_SECRET`
@@ -102,7 +102,7 @@ The current implementation assumes Indian Standard Time for reminder scheduling.
 8. Trigger the dispatch endpoint manually:
 
 ```bash
-curl -X POST "https://planner.vivahgo.com/api/planner/internal/reminder-dispatch" \
+curl -X POST "https://indian-matrimony-app.vercel.app/matrimony/api/planner/internal/reminder-dispatch" \
   -H "x-reminder-secret: YOUR_SECRET" \
   -H "content-type: application/json" \
   -d '{"limit":25}'

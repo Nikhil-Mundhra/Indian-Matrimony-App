@@ -6,7 +6,7 @@ import { FallbackImage, FallbackVideo } from '../../../components/MediaWithFallb
 
 const MAX_FILE_SIZE = 50 * 1024 * 1024;
 const MAX_CAPACITY = 99;
-const DEFAULT_CHOICE_NAME_PREFIX = "VivahGo's Choice";
+const DEFAULT_CHOICE_NAME_PREFIX = "indian-matrimony-app.vercel.app's Choice";
 const WEEKDAY_LABELS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const MONTH_FORMATTER = new Intl.DateTimeFormat('en-IN', { month: 'long', year: 'numeric' });
 const DATE_FORMATTER = new Intl.DateTimeFormat('en-IN', {
@@ -391,7 +391,7 @@ function MediaTile({ item, removable = false, onRemove }) {
       <div className="px-3 py-2 space-y-1">
         <p className="text-xs font-medium text-stone-800 truncate">{item.filename || item.vendorName || 'Media item'}</p>
         <p className="text-[11px] text-stone-500 truncate">
-          {item.sourceType === 'vendor' ? (item.vendorName || 'Vendor asset') : 'VivahGo upload'}
+          {item.sourceType === 'vendor' ? (item.vendorName || 'Vendor asset') : 'indian-matrimony-app.vercel.app upload'}
         </p>
         {removable && (
           <button type="button" className="text-xs text-rose-600 hover:underline" onClick={onRemove}>
@@ -978,7 +978,7 @@ export default function AdminChoiceProfilesPanel({ token, access, vendors }) {
       <div className="px-5 py-4 border-b border-stone-200 space-y-3">
         <div>
           <h2 className="text-lg font-semibold text-stone-900">Choice profiles</h2>
-          <p className="text-sm text-stone-500">Use the VCA dropdown to isolate one VivahGo&apos;s Choice account by name, then curate its vendors, media, aggregated values, and business details.</p>
+          <p className="text-sm text-stone-500">Use the VCA dropdown to isolate one indian-matrimony-app.vercel.app&apos;s Choice account by name, then curate its vendors, media, aggregated values, and business details.</p>
         </div>
         <div className="grid gap-3 xl:grid-cols-[minmax(0,180px)_minmax(0,1fr)_240px_auto] xl:items-end">
           <label className="block">
@@ -1050,7 +1050,7 @@ export default function AdminChoiceProfilesPanel({ token, access, vendors }) {
           <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
             <div>
               <h3 className="text-base font-semibold text-stone-900">Part 1: Resource pool and media manager</h3>
-              <p className="text-sm text-stone-500">Review the selected VCA&apos;s approved Free and Plus vendors, choose which vendors feed the aggregate, pick media from each vendor, or upload VivahGo-owned assets.</p>
+              <p className="text-sm text-stone-500">Review the selected VCA&apos;s approved Free and Plus vendors, choose which vendors feed the aggregate, pick media from each vendor, or upload indian-matrimony-app.vercel.app-owned assets.</p>
             </div>
             <div className="flex items-center gap-3">
               <input
@@ -1071,7 +1071,7 @@ export default function AdminChoiceProfilesPanel({ token, access, vendors }) {
                 onClick={() => uploadInputRef.current?.click()}
                 disabled={!access?.canManageVendors || uploading}
               >
-                {uploading ? 'Uploading...' : 'Upload VivahGo Media'}
+                {uploading ? 'Uploading...' : 'Upload indian-matrimony-app.vercel.app Media'}
               </button>
             </div>
           </div>

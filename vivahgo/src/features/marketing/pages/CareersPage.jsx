@@ -52,14 +52,14 @@ export default function CareersPage() {
   const careersStructuredData = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'VivahGo Careers',
+    name: 'indian-matrimony-app.vercel.app Careers',
     url: `${DEFAULT_SITE_URL}/careers`,
-    description: 'Explore open roles at VivahGo.',
+    description: 'Explore open roles at indian-matrimony-app.vercel.app.',
   };
 
   usePageSeo({
-    title: 'VivahGo Careers | Join the Team',
-    description: 'Explore open roles at VivahGo and help us build better wedding planning tools for couples, families, and planners.',
+    title: 'indian-matrimony-app.vercel.app Careers | Join the Team',
+    description: 'Explore open roles at indian-matrimony-app.vercel.app and help us build better wedding planning tools for couples, families, and planners.',
     path: '/careers',
     structuredData: careersStructuredData,
   });
@@ -213,7 +213,7 @@ export default function CareersPage() {
       <main>
         <section className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:py-20">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.28em] text-rose-500">Join VivahGo</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.28em] text-rose-500">Join indian-matrimony-app.vercel.app</p>
             <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight text-stone-900 sm:text-5xl">
               Build calmer wedding planning tools with a small team that ships.
             </h1>
@@ -257,7 +257,7 @@ export default function CareersPage() {
           <div className="flex items-end justify-between gap-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.24em] text-stone-500">Open Positions</p>
-              <h2 className="mt-2 text-3xl font-bold text-stone-900">Potential careers at VivahGo</h2>
+              <h2 className="mt-2 text-3xl font-bold text-stone-900">Potential careers at indian-matrimony-app.vercel.app</h2>
             </div>
           </div>
 

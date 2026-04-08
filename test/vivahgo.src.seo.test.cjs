@@ -7,18 +7,18 @@ async function loadSeoModule() {
   return import(`${toFileUrl(appPath('src/seo.js'))}?t=${Date.now()}`);
 }
 
-describe('VivahGo/src/seo.js', function () {
+describe('indian-matrimony-app.vercel.app/src/seo.js', function () {
   it('resolves site URLs from env, browser origin, and fallback defaults', async function () {
     const mod = await loadSeoModule();
 
     assert.equal(
-      mod.resolveSiteUrl({ VITE_SITE_URL: 'https://preview.vivahgo.com/' }, undefined),
-      'https://preview.vivahgo.com'
+      mod.resolveSiteUrl({ VITE_SITE_URL: 'https://preview.indian-matrimony-app.vercel.app/' }, undefined),
+      'https://preview.indian-matrimony-app.vercel.app'
     );
 
     assert.equal(
-      mod.resolveSiteUrl({}, { location: { hostname: 'app.vivahgo.com', origin: 'https://app.vivahgo.com' } }),
-      'https://app.vivahgo.com'
+      mod.resolveSiteUrl({}, { location: { hostname: 'app.indian-matrimony-app.vercel.app', origin: 'https://app.indian-matrimony-app.vercel.app' } }),
+      'https://app.indian-matrimony-app.vercel.app'
     );
 
     assert.equal(
@@ -31,11 +31,11 @@ describe('VivahGo/src/seo.js', function () {
     const mod = await loadSeoModule();
 
     assert.equal(
-      mod.buildAbsoluteUrl('/pricing', { siteUrl: 'https://vivahgo.com' }),
-      'https://vivahgo.com/pricing'
+      mod.buildAbsoluteUrl('/pricing', { siteUrl: 'https://indian-matrimony-app.vercel.app' }),
+      'https://indian-matrimony-app.vercel.app/pricing'
     );
     assert.equal(
-      mod.buildAbsoluteUrl('https://cdn.example.com/cover.png', { siteUrl: 'https://vivahgo.com' }),
+      mod.buildAbsoluteUrl('https://cdn.example.com/cover.png', { siteUrl: 'https://indian-matrimony-app.vercel.app' }),
       'https://cdn.example.com/cover.png'
     );
   });
@@ -43,11 +43,11 @@ describe('VivahGo/src/seo.js', function () {
   it('applies SEO tags, canonical links, and structured data', async function () {
     const mod = await loadSeoModule();
     const dom = new JSDOM('<!doctype html><html><head></head><body></body></html>', {
-      url: 'https://vivahgo.com/home',
+      url: 'https://indian-matrimony-app.vercel.app/home',
     });
 
     mod.applySeoMetadata({
-      title: 'VivahGo Pricing',
+      title: 'indian-matrimony-app.vercel.app Pricing',
       description: 'Compare plans.',
       path: '/pricing',
       image: '/social-preview.jpg',
@@ -58,14 +58,14 @@ describe('VivahGo/src/seo.js', function () {
       env: {},
     });
 
-    assert.equal(dom.window.document.title, 'VivahGo Pricing');
+    assert.equal(dom.window.document.title, 'indian-matrimony-app.vercel.app Pricing');
     assert.equal(
       dom.window.document.querySelector('meta[name="description"]').getAttribute('content'),
       'Compare plans.'
     );
     assert.equal(
       dom.window.document.querySelector('meta[property="og:url"]').getAttribute('content'),
-      'https://vivahgo.com/pricing'
+      'https://indian-matrimony-app.vercel.app/pricing'
     );
     assert.equal(
       dom.window.document.querySelector('meta[property="og:locale"]').getAttribute('content'),
@@ -73,11 +73,11 @@ describe('VivahGo/src/seo.js', function () {
     );
     assert.equal(
       dom.window.document.querySelector('meta[name="twitter:image"]').getAttribute('content'),
-      'https://vivahgo.com/social-preview.jpg'
+      'https://indian-matrimony-app.vercel.app/social-preview.jpg'
     );
     assert.equal(
       dom.window.document.querySelector('link[rel="canonical"]').getAttribute('href'),
-      'https://vivahgo.com/pricing'
+      'https://indian-matrimony-app.vercel.app/pricing'
     );
     assert.equal(
       dom.window.document.querySelectorAll('script[type="application/ld+json"]').length,
@@ -88,19 +88,19 @@ describe('VivahGo/src/seo.js', function () {
   it('manages alternate feed links alongside canonical metadata', async function () {
     const mod = await loadSeoModule();
     const dom = new JSDOM('<!doctype html><html><head></head><body></body></html>', {
-      url: 'https://vivahgo.com/guides',
+      url: 'https://indian-matrimony-app.vercel.app/guides',
     });
 
     mod.applySeoMetadata({
-      title: 'VivahGo Guides',
+      title: 'indian-matrimony-app.vercel.app Guides',
       description: 'Guide library.',
       path: '/guides',
       alternateLinks: [
         {
           rel: 'alternate',
           type: 'application/rss+xml',
-          title: 'VivahGo Guides RSS Feed',
-          href: 'https://vivahgo.com/guides/feed.xml',
+          title: 'indian-matrimony-app.vercel.app Guides RSS Feed',
+          href: 'https://indian-matrimony-app.vercel.app/guides/feed.xml',
         },
       ],
     }, {
@@ -111,10 +111,10 @@ describe('VivahGo/src/seo.js', function () {
 
     const alternateLink = dom.window.document.querySelector('link[rel="alternate"][type="application/rss+xml"]');
     assert.ok(alternateLink);
-    assert.equal(alternateLink.getAttribute('href'), 'https://vivahgo.com/guides/feed.xml');
+    assert.equal(alternateLink.getAttribute('href'), 'https://indian-matrimony-app.vercel.app/guides/feed.xml');
 
     mod.applySeoMetadata({
-      title: 'VivahGo Pricing',
+      title: 'indian-matrimony-app.vercel.app Pricing',
       description: 'Compare plans.',
       path: '/pricing',
     }, {
@@ -132,7 +132,7 @@ describe('VivahGo/src/seo.js', function () {
   it('switches robots directives and clears old structured data when needed', async function () {
     const mod = await loadSeoModule();
     const dom = new JSDOM('<!doctype html><html><head></head><body></body></html>', {
-      url: 'https://vivahgo.com/rsvp/test-token',
+      url: 'https://indian-matrimony-app.vercel.app/rsvp/test-token',
     });
 
     mod.applySeoMetadata({

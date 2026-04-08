@@ -5,7 +5,7 @@ async function load() {
   return import(toFileUrl(appPath('src/appRoutes.js')));
 }
 
-describe('VivahGo/src/appRoutes.js', function () {
+describe('indian-matrimony-app.vercel.app/src/appRoutes.js', function () {
   it('normalizes pathnames consistently', async function () {
     const mod = await load();
 
@@ -46,14 +46,14 @@ describe('VivahGo/src/appRoutes.js', function () {
   it('uses hostname-aware routing for main-site and planner root paths', async function () {
     const mod = await load();
 
-    assert.equal(mod.getRouteInfo('/', { hostname: 'vivahgo.com' }).bodyRoute, 'home');
-    assert.equal(mod.getRouteInfo('/', { hostname: 'vivahgo.com' }).isMarketingHomeRoute, true);
-    assert.equal(mod.getRouteInfo('/home', { hostname: 'vivahgo.com' }).isMarketingHomeRoute, true);
+    assert.equal(mod.getRouteInfo('/', { hostname: 'indian-matrimony-app.vercel.app' }).bodyRoute, 'home');
+    assert.equal(mod.getRouteInfo('/', { hostname: 'indian-matrimony-app.vercel.app' }).isMarketingHomeRoute, true);
+    assert.equal(mod.getRouteInfo('/home', { hostname: 'indian-matrimony-app.vercel.app' }).isMarketingHomeRoute, true);
 
-    assert.equal(mod.getRouteInfo('/', { hostname: 'planner.vivahgo.com' }).bodyRoute, 'app');
-    assert.equal(mod.getRouteInfo('/', { hostname: 'planner.vivahgo.com' }).isMarketingHomeRoute, false);
-    assert.equal(mod.getRouteInfo('/home', { hostname: 'planner.vivahgo.com' }).bodyRoute, 'app');
-    assert.equal(mod.getRouteInfo('/home', { hostname: 'planner.vivahgo.com' }).isMarketingHomeRoute, false);
+    assert.equal(mod.getRouteInfo('/', { hostname: 'indian-matrimony-app.vercel.app' }).bodyRoute, 'app');
+    assert.equal(mod.getRouteInfo('/', { hostname: 'indian-matrimony-app.vercel.app' }).isMarketingHomeRoute, false);
+    assert.equal(mod.getRouteInfo('/home', { hostname: 'indian-matrimony-app.vercel.app' }).bodyRoute, 'app');
+    assert.equal(mod.getRouteInfo('/home', { hostname: 'indian-matrimony-app.vercel.app' }).isMarketingHomeRoute, false);
 
     assert.equal(mod.getRouteInfo('/', { hostname: 'localhost' }).bodyRoute, 'home');
     assert.equal(mod.getRouteInfo('/', { hostname: 'localhost' }).isMarketingHomeRoute, true);

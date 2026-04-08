@@ -7,7 +7,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const GUIDES_PATH = path.join(ROOT_DIR, 'vivahgo', 'src', 'shared', 'content', 'guides.json');
 const PUBLIC_ASSET_MAP_PATH = path.join(ROOT_DIR, 'vivahgo', 'src', 'generated', 'public-asset-map.json');
 const OUTPUT_PATH = path.join(ROOT_DIR, 'vivahgo', 'public', 'guides', 'feed.xml');
-const SITE_URL = 'https://vivahgo.com';
+const SITE_URL = 'https://indian-matrimony-app.vercel.app';
 const FEED_URL = `${SITE_URL}/guides/feed.xml`;
 
 function escapeXml(value = '') {
@@ -87,7 +87,7 @@ function buildGuidesFeed(guides, options = {}) {
       `    <description>${escapeXml(buildGuideDescription(guide))}</description>`,
       `    <pubDate>${escapeXml(pubDate)}</pubDate>`,
       `    <category>${escapeXml('Guides')}</category>`,
-      `    <dc:creator>${escapeXml('VivahGo')}</dc:creator>`,
+      `    <dc:creator>${escapeXml('indian-matrimony-app.vercel.app')}</dc:creator>`,
       `    <content:encoded><![CDATA[<p>${escapeXml(guide.summary)}</p><p>${escapeXml(guide.seoDescription)}</p>${imageUrl ? `<p><img src="${escapeXml(imageUrl)}" alt="${escapeXml(guide.coverAlt || guide.title)}" /></p>` : ''}<p>Read the full guide at <a href="${escapeXml(guideUrl)}">${escapeXml(guideUrl)}</a>.</p>]]></content:encoded>`,
       `    <dc:date>${escapeXml(updatedDate)}</dc:date>`,
       '  </item>',
@@ -102,9 +102,9 @@ function buildGuidesFeed(guides, options = {}) {
     '  xmlns:dc="http://purl.org/dc/elements/1.1/"',
     '>',
     '  <channel>',
-    `    <title>${escapeXml('VivahGo Guides')}</title>`,
+    `    <title>${escapeXml('indian-matrimony-app.vercel.app Guides')}</title>`,
     `    <link>${escapeXml(`${siteUrl}/guides`)}</link>`,
-    `    <description>${escapeXml('Indian wedding planning guides from VivahGo, including checklists, timelines, budgets, guests, vendors, and destination planning.')}</description>`,
+    `    <description>${escapeXml('Indian wedding planning guides from indian-matrimony-app.vercel.app, including checklists, timelines, budgets, guests, vendors, and destination planning.')}</description>`,
     '    <language>en-IN</language>',
     `    <lastBuildDate>${escapeXml(lastBuildDate)}</lastBuildDate>`,
     `    <atom:link href="${escapeXml(feedUrl)}" rel="self" type="application/rss+xml" />`,

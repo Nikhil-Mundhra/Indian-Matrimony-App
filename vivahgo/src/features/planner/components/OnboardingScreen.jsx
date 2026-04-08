@@ -208,7 +208,7 @@ function OnboardingScreen({ onComplete }) {
           max_tokens: 150,
           messages: [{
             role: "user",
-            content: `You're VivahGo AI. Write a warm 2-sentence welcome for ${nameSummary}. Mention that the form details are saved and they can edit anything later. Keep under 45 words with 1-2 emojis.`,
+            content: `You're indian-matrimony-app.vercel.app AI. Write a warm 2-sentence welcome for ${nameSummary}. Mention that the form details are saved and they can edit anything later. Keep under 45 words with 1-2 emojis.`,
           }],
         }),
       });
@@ -234,7 +234,7 @@ function OnboardingScreen({ onComplete }) {
   return (
     <div className="onboard">
       <div className="onboard-header">
-        <img src="/Thumbnail.png" alt="VivahGo" className="login-logo-image" style={{ width: "50%", margin: "0 auto" }} />
+        <img src="/Thumbnail.png" alt="indian-matrimony-app.vercel.app" className="login-logo-image" style={{ width: "50%", margin: "0 auto" }} />
       </div>
 
       {/* Progress bar */}

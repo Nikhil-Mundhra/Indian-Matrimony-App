@@ -3,7 +3,7 @@ const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const APP_PATH_ALIAS = 'VivahGo';
+const APP_PATH_ALIAS = 'indian-matrimony-app.vercel.app';
 const APP_DIR = fs.existsSync(path.join(ROOT, APP_PATH_ALIAS)) ? APP_PATH_ALIAS : 'vivahgo';
 
 function appPath(relativePath) {

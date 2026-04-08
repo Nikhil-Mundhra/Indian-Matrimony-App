@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 
 const { appPath, toFileUrl } = require('./helpers/testUtils.cjs');
 
-describe('VivahGo/vite.config.js', function () {
+describe('indian-matrimony-app.vercel.app/vite.config.js', function () {
   it('exports a config object with plugins', async function () {
     const mod = await import(toFileUrl(appPath('vite.config.js')));
 

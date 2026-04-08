@@ -130,7 +130,7 @@ function getAcceptedPublicBaseUrls() {
   const acceptedBaseUrls = [primaryBaseUrl];
 
   if (
-    primaryBaseUrl.origin === 'https://media.vivahgo.com' &&
+    primaryBaseUrl.origin === 'https://media.indian-matrimony-app.vercel.app' &&
     primaryBaseUrl.pathname.replace(/\/+$/, '') === '/portfolio'
   ) {
     acceptedBaseUrls.push(new URL(MEDIA_VIVAHGO_FALLBACK_URL));

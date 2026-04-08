@@ -69,7 +69,7 @@ describe('api/media.js -> presigned-url route', function () {
   });
 
   it('returns an absolute publicUrl when R2_PUBLIC_URL is configured', async function () {
-    process.env.R2_PUBLIC_URL = 'https://cdn.vivahgo.com/media';
+    process.env.R2_PUBLIC_URL = 'https://cdn.indian-matrimony-app.vercel.app/media';
     let presignedCall = null;
 
     require.cache[corePath].exports = {
@@ -102,23 +102,23 @@ describe('api/media.js -> presigned-url route', function () {
     assert.equal(res.statusCode, 200);
     assert.equal(res.body.uploadUrl, 'https://upload.example.com/put');
     assert.match(res.body.key, /^vendors\/vendor-123\/.+\.jpg$/);
-    assert.equal(res.body.publicUrl, `https://cdn.vivahgo.com/media/${res.body.key}`);
+    assert.equal(res.body.publicUrl, `https://cdn.indian-matrimony-app.vercel.app/media/${res.body.key}`);
     assert.deepEqual(presignedCall[2], { contentLength: 1024 });
   });
 
   it('preserves path prefixes when the public base URL includes a folder', function () {
-    process.env.R2_PUBLIC_URL = 'https://media.vivahgo.com/portfolio';
+    process.env.R2_PUBLIC_URL = 'https://media.indian-matrimony-app.vercel.app/portfolio';
 
     const { createPublicObjectUrl, extractObjectKeyFromUrl } = require(r2Path);
     const key = 'vendors/Vendor-ABC/Photo.JPG';
     const publicUrl = createPublicObjectUrl(key);
 
-    assert.equal(publicUrl, 'https://media.vivahgo.com/portfolio/vendors/Vendor-ABC/Photo.JPG');
+    assert.equal(publicUrl, 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/Vendor-ABC/Photo.JPG');
     assert.equal(extractObjectKeyFromUrl(publicUrl), key);
   });
 
   it('accepts the public R2 fallback hostname for key extraction', function () {
-    process.env.R2_PUBLIC_URL = 'https://media.vivahgo.com/portfolio';
+    process.env.R2_PUBLIC_URL = 'https://media.indian-matrimony-app.vercel.app/portfolio';
 
     const { extractObjectKeyFromUrl } = require(r2Path);
     const fallbackUrl = 'https://pub-47c8cf1fe5da4a1b89c93045916376d7.r2.dev/vendors/Vendor-ABC/Photo.JPG';

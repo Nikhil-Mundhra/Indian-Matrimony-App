@@ -1,6 +1,6 @@
-# VivahGo
+# indian-matrimony-app.vercel.app
 
-VivahGo is a wedding planning platform built for Indian weddings. It combines a React + Vite frontend, a local Express API for development, and Vercel-style serverless API routes for deployment. The product now includes collaborative planning, public wedding websites, guest RSVP flows, subscriptions, careers, and admin operations.
+indian-matrimony-app.vercel.app is a wedding planning platform built for Indian weddings. It combines a React + Vite frontend, a local Express API for development, and Vercel-style serverless API routes for deployment. The product now includes collaborative planning, public wedding websites, guest RSVP flows, subscriptions, careers, and admin operations.
 
 ## Table of Contents
 
@@ -141,7 +141,7 @@ cp vivahgo/.env.example vivahgo/.env
   - `B2_ENDPOINT`
   - `B2_BUCKET_NAME`
 
-Use [vivahgo/.env.example](/Users/nikhil/Documents/VivahGo-mobile/vivahgo/.env.example) as the source of truth for local setup.
+Use [vivahgo/.env.example](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/vivahgo/.env.example) as the source of truth for local setup.
 
 ### Google OAuth Notes
 
@@ -191,7 +191,7 @@ make run_local
 
 ## API Overview
 
-For a fuller route map and backend architecture walkthrough, see [docs/api-architecture.md](/Users/nikhil/Documents/VivahGo-mobile/docs/api-architecture.md).
+For a fuller route map and backend architecture walkthrough, see [docs/api-architecture.md](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/docs/api-architecture.md).
 
 ### Auth and account
 
@@ -256,15 +256,15 @@ For a fuller route map and backend architecture walkthrough, see [docs/api-archi
 
 ## API and Architecture Doc
 
-The main backend architecture and route documentation lives in [docs/api-architecture.md](/Users/nikhil/Documents/VivahGo-mobile/docs/api-architecture.md).
+The main backend architecture and route documentation lives in [docs/api-architecture.md](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/docs/api-architecture.md).
 
 ## Automation and Security
 
 The repository includes baseline automation for dependency maintenance, static security analysis, and deployment workflows:
 
-- Dependabot config in [.github/dependabot.yml](/Users/nikhil/Documents/VivahGo-mobile/.github/dependabot.yml) for the root, `vivahgo`, and `my-video` npm workspaces
-- CodeQL SAST scanning in [.github/workflows/codeql.yml](/Users/nikhil/Documents/VivahGo-mobile/.github/workflows/codeql.yml)
-- Vercel deployment automation in [.github/workflows/vercel-deploy.yml](/Users/nikhil/Documents/VivahGo-mobile/.github/workflows/vercel-deploy.yml)
+- Dependabot config in [.github/dependabot.yml](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/.github/dependabot.yml) for the root, `vivahgo`, and `my-video` npm workspaces
+- CodeQL SAST scanning in [.github/workflows/codeql.yml](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/.github/workflows/codeql.yml)
+- Vercel deployment automation in [.github/workflows/vercel-deploy.yml](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/.github/workflows/vercel-deploy.yml)
 
 To use the Vercel deployment workflow, configure these GitHub repository secrets:
 
@@ -302,7 +302,7 @@ npm run lint
 ## Deployment Notes
 
 - The `api/` directory contains the serverless routes used for Vercel deployment.
-- The local Express server in [vivahgo/server/index.js](/Users/nikhil/Documents/VivahGo-mobile/vivahgo/server/index.js) mirrors the main API behavior for development.
+- The local Express server in [vivahgo/server/index.js](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/vivahgo/server/index.js) mirrors the main API behavior for development.
 - In local development, the frontend defaults to `http://localhost:4000/api` unless `VITE_USE_REMOTE_API=true`.
 - Production can usually use relative `/api` requests without setting `VITE_API_BASE_URL`.
 
@@ -311,13 +311,13 @@ npm run lint
 After deploying, run the smoke test against production:
 
 ```bash
-npm run verify:seo -- https://vivahgo.com
+npm run verify:seo -- https://indian-matrimony-app.vercel.app
 ```
 
 To verify public wedding or RSVP previews too, pass real routes:
 
 ```bash
-npm run verify:seo -- https://vivahgo.com /home /pricing /careers /asha-rohan-1 /rsvp/REAL_TOKEN
+npm run verify:seo -- https://indian-matrimony-app.vercel.app /home /pricing /careers /asha-rohan-1 /rsvp/REAL_TOKEN
 ```
 
 The script checks the initial HTML response for:
@@ -331,4 +331,4 @@ The script checks the initial HTML response for:
 
 ## Security
 
-See [SECURITY.md](/Users/nikhil/Documents/VivahGo-mobile/SECURITY.md) for supported versions and vulnerability reporting instructions.
+See [SECURITY.md](/Users/nikhil/Documents/GitHub/Indian-Matrimony-App/SECURITY.md) for supported versions and vulnerability reporting instructions.

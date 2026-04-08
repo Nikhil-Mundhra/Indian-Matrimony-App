@@ -47,7 +47,7 @@ describe('api/vendor.js -> list route', function () {
                   {
                     _id: 'media-plus-1',
                     key: 'vendors/plus-1/cover.jpg',
-                    url: 'https://media.vivahgo.com/portfolio/vendors/plus-1/cover.jpg',
+                    url: 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/plus-1/cover.jpg',
                     type: 'IMAGE',
                     filename: 'cover.jpg',
                     isVisible: true,
@@ -76,7 +76,7 @@ describe('api/vendor.js -> list route', function () {
                   {
                     _id: 'media-free-1',
                     key: 'vendors/free-1/sample.jpg',
-                    url: 'https://media.vivahgo.com/portfolio/vendors/free-1/sample.jpg',
+                    url: 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/free-1/sample.jpg',
                     type: 'IMAGE',
                     filename: 'sample.jpg',
                     isVisible: true,
@@ -122,11 +122,11 @@ describe('api/vendor.js -> list route', function () {
     assert.ok(choiceProfile);
     assert.equal(res.body.vendors.some(item => item.name === 'Open Lens'), false);
     assert.equal(plusVendor.whatsappNumber, '919876543210');
-    assert.equal(choiceProfile.name, "VivahGo's Choice Photography");
+    assert.equal(choiceProfile.name, "indian-matrimony-app.vercel.app's Choice Photography");
     assert.equal(choiceProfile.id, 'vca-photography');
     assert.deepEqual(choiceProfile.budgetRange, { min: 70000, max: 120000 });
     assert.equal(choiceProfile.media.length, 1);
-    assert.equal(choiceProfile.media[0].url, 'https://media.vivahgo.com/portfolio/vendors/free-1/sample.jpg');
+    assert.equal(choiceProfile.media[0].url, 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/free-1/sample.jpg');
     assert.equal(res.headers['Cache-Control'], 'public, s-maxage=300, stale-while-revalidate=3600');
 
     require.cache[corePath].exports = {

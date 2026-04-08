@@ -318,7 +318,7 @@ function VendorsScreen({ vendors }) {
       <div>
       <div className="section-head">
         <div className="section-title">Vendor Directory</div>
-        <div className="section-action" style={{cursor:"default"}}>Curated by VivahGo</div>
+        <div className="section-action" style={{cursor:"default"}}>Curated by indian-matrimony-app.vercel.app</div>
       </div>
       <div className="vendor-tabs">
         {VENDOR_TYPES.map(t=>(

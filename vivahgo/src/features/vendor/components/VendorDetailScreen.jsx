@@ -57,7 +57,7 @@ function VendorDetailScreen({ vendor, availabilityRange, onBack, onToggleWishlis
   function handleRequestService() {
     const whatsappNumber = String(vendor?.whatsappNumber || WHATSAPP_SUPPORT_NUMBER || "").replace(/[^0-9]/g, "");
     const message = encodeURIComponent(
-      `Hello! I found ${vendor.name} on VivahGo and would like to request their ${vendor.type} services. Could you please help me with availability and booking details?`
+      `Hello! I found ${vendor.name} on indian-matrimony-app.vercel.app and would like to request their ${vendor.type} services. Could you please help me with availability and booking details?`
     );
     window.open(`https://wa.me/${whatsappNumber || WHATSAPP_SUPPORT_NUMBER}?text=${message}`, "_blank", "noopener,noreferrer");
   }
@@ -313,7 +313,7 @@ function VendorDetailScreen({ vendor, availabilityRange, onBack, onToggleWishlis
         {visibleTestimonials.map((item, index) => (
           <div className="vendor-detail-testimonial" key={`${item.author}-${index}`}>
             <div className="vendor-detail-testimonial-head">
-              <strong>{item.author || "VivahGo Couple"}</strong>
+              <strong>{item.author || "indian-matrimony-app.vercel.app Couple"}</strong>
               <span>{`${"★".repeat(item.rating || vendor.rating || 5)}${"☆".repeat(5 - (item.rating || vendor.rating || 5))}`}</span>
             </div>
             <div>{item.text}</div>

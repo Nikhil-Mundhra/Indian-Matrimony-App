@@ -35,7 +35,7 @@ function dispatchTouchEvent(target, type, y) {
   return event;
 }
 
-describe('VivahGo/src/hooks/useSwipeDown.js', function () {
+describe('indian-matrimony-app.vercel.app/src/hooks/useSwipeDown.js', function () {
   let dom;
 
   before(function () {

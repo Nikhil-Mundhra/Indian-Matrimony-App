@@ -94,7 +94,7 @@ describe('api/subscription.js', function () {
     BillingReceipt.updateOne = async () => ({ acknowledged: true });
 
     process.env.RESEND_API_KEY = 'resend-key';
-    process.env.BILLING_FROM_EMAIL = 'billing@vivahgo.com';
+    process.env.BILLING_FROM_EMAIL = 'billing@indian-matrimony-app.vercel.app';
     global.fetch = async () => ({ ok: true, json: async () => ({ id: 'email_123' }) });
 
     const req = {

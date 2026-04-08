@@ -18,7 +18,7 @@ describe('api/admin.js -> subscribers route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'admin@vivahgo.com', staffRole: 'viewer' },
+        user: { email: 'admin@indian-matrimony-app.vercel.app', staffRole: 'viewer' },
         access: { role: 'viewer', canViewAdmin: true },
         User: {
           find: () => ({
@@ -95,7 +95,7 @@ describe('api/admin.js -> subscribers route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'admin@vivahgo.com', staffRole: 'viewer' },
+        user: { email: 'admin@indian-matrimony-app.vercel.app', staffRole: 'viewer' },
         access: { role: 'viewer', canViewAdmin: true },
         User: {
           find: () => ({

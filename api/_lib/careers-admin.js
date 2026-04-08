@@ -1,18 +1,18 @@
 const nodemailer = require('nodemailer');
 
 const DEFAULT_CAREER_REJECTION_TEMPLATE = {
-  subject: 'Update on your VivahGo application for {{jobTitle}}',
+  subject: 'Update on your indian-matrimony-app.vercel.app application for {{jobTitle}}',
   body: [
     'Hi {{firstName}},',
     '',
-    'Thank you for taking the time to apply for the {{jobTitle}} role at VivahGo.',
+    'Thank you for taking the time to apply for the {{jobTitle}} role at indian-matrimony-app.vercel.app.',
     '',
     'We appreciate the effort you put into your application. After reviewing your profile, we will not be moving forward with your application for this opening.',
     '',
-    'We are grateful for your interest in VivahGo and wish you the very best in your search.',
+    'We are grateful for your interest in indian-matrimony-app.vercel.app and wish you the very best in your search.',
     '',
     'Warm regards,',
-    'VivahGo Careers',
+    'indian-matrimony-app.vercel.app Careers',
   ].join('\n'),
 };
 

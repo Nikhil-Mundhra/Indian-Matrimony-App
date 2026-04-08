@@ -1,4 +1,4 @@
-const DEFAULT_CHOICE_NAME_PREFIX = "VivahGo's Choice";
+const DEFAULT_CHOICE_NAME_PREFIX = "indian-matrimony-app.vercel.app's Choice";
 
 function normalizeVendorTier(value) {
   return String(value || '').trim().toLowerCase() === 'plus' ? 'Plus' : 'Free';

@@ -18,7 +18,7 @@ function setupDom(url = 'http://localhost/') {
   return dom;
 }
 
-describe('VivahGo/src/chatbase.js', function () {
+describe('indian-matrimony-app.vercel.app/src/chatbase.js', function () {
   let dom;
 
   afterEach(function () {
@@ -34,19 +34,19 @@ describe('VivahGo/src/chatbase.js', function () {
     const routeMod = await loadRouteModule();
 
     assert.equal(
-      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/', { hostname: 'vivahgo.com' })),
+      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/', { hostname: 'indian-matrimony-app.vercel.app' })),
       true
     );
     assert.equal(
-      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/pricing', { hostname: 'vivahgo.com' })),
+      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/pricing', { hostname: 'indian-matrimony-app.vercel.app' })),
       true
     );
     assert.equal(
-      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/wedding-planner-app', { hostname: 'vivahgo.com' })),
+      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/wedding-planner-app', { hostname: 'indian-matrimony-app.vercel.app' })),
       true
     );
     assert.equal(
-      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/guides', { hostname: 'vivahgo.com' })),
+      appMod.shouldShowChatbaseForRoute(routeMod.getRouteInfo('/guides', { hostname: 'indian-matrimony-app.vercel.app' })),
       false
     );
     assert.equal(

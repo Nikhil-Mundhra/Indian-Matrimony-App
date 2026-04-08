@@ -45,7 +45,7 @@ const ADMIN_PORTAL_SECTIONS = [
     label: 'Choice',
     mobileLabel: 'Choice',
     icon: 'vendors',
-    description: "Curate VivahGo's Choice profiles from approved vendor assets, aggregated values, and lead details.",
+    description: "Curate indian-matrimony-app.vercel.app's Choice profiles from approved vendor assets, aggregated values, and lead details.",
   },
   {
     id: 'subscribers',
@@ -446,8 +446,8 @@ export default function AdminPortalPage() {
 
   useEffect(() => {
     document.title = currentSection?.label
-      ? `VivahGo | Admin | ${currentSection.label}`
-      : 'VivahGo | Admin';
+      ? `indian-matrimony-app.vercel.app | Admin | ${currentSection.label}`
+      : 'indian-matrimony-app.vercel.app | Admin';
   }, [currentSection?.label]);
 
   async function handleLoginSuccess(credentialResponse) {
@@ -1194,7 +1194,7 @@ export default function AdminPortalPage() {
                     onChange={event => handleRejectionTemplateChange('subject', event.target.value)}
                     disabled={!canManageApplications || savingRejectionTemplate || Boolean(rejectingApplicationId)}
                     className="w-full rounded-2xl border border-stone-200 px-4 py-3 text-sm text-stone-900 outline-none focus:border-rose-300 disabled:bg-stone-100 disabled:text-stone-500"
-                    placeholder="Update on your VivahGo application for {{jobTitle}}"
+                    placeholder="Update on your indian-matrimony-app.vercel.app application for {{jobTitle}}"
                   />
                 </label>
 
@@ -1237,7 +1237,7 @@ export default function AdminPortalPage() {
                   type="email"
                   value={staffEmail}
                   onChange={event => setStaffEmail(event.target.value)}
-                  placeholder="staff@vivahgo.com"
+                  placeholder="staff@indian-matrimony-app.vercel.app"
                   className="w-full rounded-2xl border border-stone-300 px-4 py-3 text-sm text-stone-900 outline-none focus:border-rose-400"
                 />
                 <select
@@ -1316,9 +1316,9 @@ export default function AdminPortalPage() {
         <div className="login-container">
           <div className="login-header">
             <div className="login-logo">
-              <img src="/Thumbnail.png" alt="VivahGo" className="login-logo-image" style={{ maxWidth: 140, margin: '0 auto' }} />
+              <img src="/Thumbnail.png" alt="indian-matrimony-app.vercel.app" className="login-logo-image" style={{ maxWidth: 140, margin: '0 auto' }} />
             </div>
-            <h1 className="login-title">VivahGo Staff Admin</h1>
+            <h1 className="login-title">indian-matrimony-app.vercel.app Staff Admin</h1>
             <p className="login-subtitle">
               Sign in with an approved staff account to review vendors and manage staff permissions.
             </p>
@@ -1387,7 +1387,7 @@ export default function AdminPortalPage() {
           <div className="login-header">
             <h1 className="login-title">Access denied</h1>
             <p className="login-subtitle">
-            {adminUser?.email || session.user?.email || 'This account'} is not approved for VivahGo staff admin.
+            {adminUser?.email || session.user?.email || 'This account'} is not approved for indian-matrimony-app.vercel.app staff admin.
             </p>
           </div>
 
@@ -1405,7 +1405,7 @@ export default function AdminPortalPage() {
       <header className="bg-white/90 backdrop-blur border-b border-stone-200 px-4 py-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="text-xs uppercase tracking-[0.24em] text-stone-500">VivahGo Staff</p>
+            <p className="text-xs uppercase tracking-[0.24em] text-stone-500">indian-matrimony-app.vercel.app Staff</p>
             <h1 className="text-2xl font-bold text-stone-900">Admin Console</h1>
           </div>
           <div className="flex flex-wrap items-center gap-3">

@@ -146,7 +146,7 @@ async function sendBillingReceiptEmail({ toEmail, userName, receipt }) {
 
   const html = `
     <div style="font-family: Arial, sans-serif; color: #1f2937; line-height: 1.6;">
-      <h2 style="margin-bottom: 8px;">VivahGo ${documentMeta.title}</h2>
+      <h2 style="margin-bottom: 8px;">indian-matrimony-app.vercel.app ${documentMeta.title}</h2>
       <p>Hello ${userName || 'there'},</p>
       <p>${documentMeta.intro}</p>
       <table style="border-collapse: collapse; width: 100%; max-width: 560px;">
@@ -159,7 +159,7 @@ async function sendBillingReceiptEmail({ toEmail, userName, receipt }) {
         <tr><td style="padding: 6px 0; font-weight: 600;">${documentMeta.totalLabel}</td><td style="padding: 6px 0;">INR ${amountInRupees}</td></tr>
         <tr><td style="padding: 6px 0; font-weight: 600;">Valid until</td><td style="padding: 6px 0;">${periodEnd}</td></tr>
       </table>
-      <p style="margin-top: 18px;">Thank you for choosing VivahGo.</p>
+      <p style="margin-top: 18px;">Thank you for choosing indian-matrimony-app.vercel.app.</p>
     </div>
   `;
 
@@ -172,7 +172,7 @@ async function sendBillingReceiptEmail({ toEmail, userName, receipt }) {
     body: JSON.stringify({
       from: billingFromEmail,
       to: [toEmail],
-      subject: `VivahGo ${documentMeta.subject} ${receipt.receiptNumber}`,
+      subject: `indian-matrimony-app.vercel.app ${documentMeta.subject} ${receipt.receiptNumber}`,
       html,
     }),
   });
@@ -436,7 +436,7 @@ module.exports = async function handler(req, res) {
           baseAmount,
           currency: 'INR',
           appliedCoupon: coupon,
-          name: 'VivahGo',
+          name: 'indian-matrimony-app.vercel.app',
           description: `${plan === 'studio' ? 'Studio' : 'Premium'} ${cycle === 'yearly' ? 'yearly' : 'monthly'} plan`,
           prefill: { name: user.name, email: user.email },
         });
@@ -468,7 +468,7 @@ module.exports = async function handler(req, res) {
         amount: order.amount,
         baseAmount,
         currency: order.currency,
-        name: 'VivahGo',
+        name: 'indian-matrimony-app.vercel.app',
         description: `${plan === 'studio' ? 'Studio' : 'Premium'} ${cycle === 'yearly' ? 'yearly' : 'monthly'} plan`,
         appliedCoupon: coupon,
         prefill: { name: user.name, email: user.email },

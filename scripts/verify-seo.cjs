@@ -18,9 +18,9 @@ function printUsage() {
   console.log('Usage: npm run verify:seo -- <base-url> [route ...]');
   console.log('');
   console.log('Examples:');
-  console.log('  npm run verify:seo -- https://vivahgo.com');
-  console.log('  npm run verify:seo -- https://vivahgo.com / /pricing /careers /asha-rohan-1');
-  console.log('  SEO_VERIFY_BASE_URL=https://vivahgo.com npm run verify:seo -- / /pricing');
+  console.log('  npm run verify:seo -- https://indian-matrimony-app.vercel.app');
+  console.log('  npm run verify:seo -- https://indian-matrimony-app.vercel.app / /pricing /careers /asha-rohan-1');
+  console.log('  SEO_VERIFY_BASE_URL=https://indian-matrimony-app.vercel.app npm run verify:seo -- / /pricing');
 }
 
 function normalizeBaseUrl(value) {
@@ -89,7 +89,7 @@ function extractMetaContent(html, key) {
 async function inspectUrl(targetUrl) {
   const response = await fetch(targetUrl, {
     headers: {
-      'user-agent': 'VivahGo SEO Smoke Test',
+      'user-agent': 'indian-matrimony-app.vercel.app SEO Smoke Test',
       accept: 'text/html,application/xhtml+xml',
     },
     redirect: 'follow',

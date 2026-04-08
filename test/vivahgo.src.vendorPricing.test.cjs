@@ -6,7 +6,7 @@ async function load() {
   return import(`${toFileUrl(appPath('src/vendorPricing.js'))}?t=${Date.now()}`);
 }
 
-describe('VivahGo/src/vendorPricing.js', function () {
+describe('indian-matrimony-app.vercel.app/src/vendorPricing.js', function () {
   it('normalizes missing, partial, and out-of-order budget ranges', async function () {
     const mod = await load();
 

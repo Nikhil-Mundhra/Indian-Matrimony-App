@@ -25,7 +25,7 @@ describe('api/admin.js -> vendors route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'editor@vivahgo.com', googleId: 'staff-1', staffRole: 'editor' },
+        user: { email: 'editor@indian-matrimony-app.vercel.app', googleId: 'staff-1', staffRole: 'editor' },
         access: { role: 'editor', canViewAdmin: true, canManageVendors: true },
       }),
     };
@@ -80,7 +80,7 @@ describe('api/admin.js -> vendors route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'editor@vivahgo.com', googleId: 'staff-1', staffRole: 'editor' },
+        user: { email: 'editor@indian-matrimony-app.vercel.app', googleId: 'staff-1', staffRole: 'editor' },
         access: { role: 'editor', canViewAdmin: true, canManageVendors: true },
       }),
     };
@@ -117,7 +117,7 @@ describe('api/admin.js -> vendors route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'viewer@vivahgo.com', googleId: 'staff-1', staffRole: 'viewer' },
+        user: { email: 'viewer@indian-matrimony-app.vercel.app', googleId: 'staff-1', staffRole: 'viewer' },
         access: { role: 'viewer', canViewAdmin: true, canManageVendors: false },
       }),
     };
@@ -216,7 +216,7 @@ describe('api/admin.js -> vendors route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'viewer@vivahgo.com', googleId: 'staff-1', staffRole: 'viewer' },
+        user: { email: 'viewer@indian-matrimony-app.vercel.app', googleId: 'staff-1', staffRole: 'viewer' },
         access: { role: 'viewer', canViewAdmin: true, canManageVendors: false },
       }),
     };

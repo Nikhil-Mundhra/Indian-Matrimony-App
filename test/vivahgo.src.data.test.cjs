@@ -5,7 +5,7 @@ async function load() {
   return import(toFileUrl(appPath('src/data.js')));
 }
 
-describe('VivahGo/src/data.js', function () {
+describe('indian-matrimony-app.vercel.app/src/data.js', function () {
   it('exports baseline collections with expected shape', async function () {
     const mod = await load();
 
@@ -35,6 +35,6 @@ describe('VivahGo/src/data.js', function () {
     assert.ok(vendorTypes.has('Wedding Planners'));
     assert.ok(vendorTypes.has('Bridal & Pre-Bridal'));
     assert.ok(vendorTypes.has('Groom Services'));
-    assert.ok(mod.DEFAULT_VENDORS.every(v => v.name.startsWith("VivahGo's Choice ")));
+    assert.ok(mod.DEFAULT_VENDORS.every(v => v.name.startsWith("indian-matrimony-app.vercel.app's Choice ")));
   });
 });

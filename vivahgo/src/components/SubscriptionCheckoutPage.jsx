@@ -184,7 +184,7 @@ export default function SubscriptionCheckoutPage({
         order_id: checkoutData.orderId,
         amount: checkoutData.amount,
         currency: checkoutData.currency,
-        name: checkoutData.name || "VivahGo",
+        name: checkoutData.name || "indian-matrimony-app.vercel.app",
         description: checkoutData.description || `${PLAN_LABELS[plan] || "Premium"} plan`,
         image: "/Thumbnail.png",
         prefill: checkoutData.prefill,
@@ -306,7 +306,7 @@ export default function SubscriptionCheckoutPage({
               <section className="marketing-checkout-document" aria-label="Generated bill">
                 <div className="marketing-checkout-document-header">
                   <div>
-                    <p className="marketing-checkout-document-kicker">VivahGo {generatedReceiptMeta.title}</p>
+                    <p className="marketing-checkout-document-kicker">indian-matrimony-app.vercel.app {generatedReceiptMeta.title}</p>
                     <h2>{generatedReceiptMeta.title} {generatedReceipt.receiptNumber}</h2>
                   </div>
                   <span className={`marketing-checkout-document-status ${generatedReceiptMeta.statusClassName}`}>

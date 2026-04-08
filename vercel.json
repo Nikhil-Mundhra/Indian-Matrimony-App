@@ -44,16 +44,11 @@
     { "source": "/api/subscription/confirm", "destination": "/api/subscription?op=confirm" },
     { "source": "/api/subscription/portal", "destination": "/api/subscription?op=portal" },
     { "source": "/api/subscription/webhook", "destination": "/api/subscription?op=webhook" },
-    {
-      "source": "/",
-      "has": [
-        { "type": "host", "value": "planner.vivahgo.com" }
-      ],
-      "destination": "/index.html"
-    },
     { "source": "/", "destination": "/api/page?route=home" },
     { "source": "/home", "destination": "/api/page?route=home" },
     { "source": "/pricing", "destination": "/api/page?route=pricing" },
+    { "source": "/planner", "destination": "/matrimony" },
+    { "source": "/matrimony", "destination": "/index.html" },
     { "source": "/guides", "destination": "/api/page?route=guides" },
     { "source": "/guides/:slug", "destination": "/api/page?route=guide&slug=:slug" },
     { "source": "/wedding-planner-app", "destination": "/api/page?route=query&slug=wedding-planner-app" },
@@ -68,7 +63,7 @@
     { "source": "/careers", "destination": "/api/page?route=careers" },
     { "source": "/wedding", "destination": "/api/page?route=wedding" },
     { "source": "/rsvp/:token", "destination": "/api/page?route=rsvp&token=:token" },
-    { "source": "/:slug((?!api|home|pricing|guides|wedding|vendor|admin|careers|rsvp|robots\\.txt|sitemap\\.xml|logo\\.svg|icons\\.svg|Thumbnail\\.png).+)", "destination": "/api/page?route=website&slug=:slug" },
+    { "source": "/:slug((?!api|home|matrimony|pricing|guides|wedding|vendor|admin|careers|rsvp|robots\\.txt|sitemap\\.xml|logo\\.svg|icons\\.svg|Thumbnail\\.png).+)", "destination": "/api/page?route=website&slug=:slug" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]
 }

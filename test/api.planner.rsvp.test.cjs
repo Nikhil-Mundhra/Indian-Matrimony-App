@@ -73,7 +73,7 @@ describe('api/planner.js -> rsvp routes', function () {
         method: 'POST',
         headers: {
           authorization: `Bearer ${authToken}`,
-          origin: 'https://www.vivahgo.com',
+          origin: 'https://www.indian-matrimony-app.vercel.app',
         },
         body: { planId: 'plan_1', guestId: 7, plannerOwnerId: 'owner-1' },
         query: {},

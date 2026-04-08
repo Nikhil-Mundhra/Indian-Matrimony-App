@@ -2,7 +2,7 @@
   Vendor Portal — Tailwind utilities only.
   Do NOT add @tailwind base or @tailwind components here:
   the preflight reset would conflict with the existing hand-written CSS
-  used by the rest of the VivahGo app.
+  used by the rest of the indian-matrimony-app.vercel.app app.
 */
 @tailwind utilities;
 

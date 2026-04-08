@@ -21,7 +21,7 @@ function createStorage(initial = {}) {
   };
 }
 
-describe('VivahGo/src/authStorage.js', function () {
+describe('indian-matrimony-app.vercel.app/src/authStorage.js', function () {
   it('persists auth session metadata without storing the bearer token and hydrates a cookie placeholder', async function () {
     const mod = await load();
     const localStorageRef = createStorage();

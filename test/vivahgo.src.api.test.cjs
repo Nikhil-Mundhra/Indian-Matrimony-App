@@ -10,7 +10,7 @@ async function loadRequestModule() {
   return import(`${toFileUrl(appPath('src/shared/api/request.js'))}?t=${Date.now()}`);
 }
 
-describe('VivahGo/src/api.js', function () {
+describe('indian-matrimony-app.vercel.app/src/api.js', function () {
   afterEach(async function () {
     const requestMod = await loadRequestModule();
     requestMod.resetRequestCache();

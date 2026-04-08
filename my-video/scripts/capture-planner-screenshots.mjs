@@ -201,7 +201,7 @@ const main = async () => {
         mode: 'demo',
         user: {
           id: 'demo-user',
-          name: 'VivahGo Demo',
+          name: 'indian-matrimony-app.vercel.app Demo',
           email: 'demo@vivahgo.local',
           picture: '',
         },

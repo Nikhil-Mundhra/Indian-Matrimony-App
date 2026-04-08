@@ -50,44 +50,44 @@ export default function App() {
   const queryPage = routeInfo.queryPageSlug ? QUERY_PAGE_BY_SLUG[routeInfo.queryPageSlug] : null;
   const fallbackSeo = routeInfo.isMarketingHomeRoute
     ? {
-      title: "VivahGo | Matrimony App for Profiles, Search, and Chat",
-      description: "VivahGo is a matrimony app for Indian families and individuals with profile management, verified discovery, shortlisting, and private chat.",
+      title: "indian-matrimony-app.vercel.app | Matrimony App for Profiles, Search, and Chat",
+      description: "indian-matrimony-app.vercel.app is a matrimony app for Indian families and individuals with profile management, verified discovery, shortlisting, and private chat.",
       canonicalUrl: getMarketingUrl("/"),
     }
     : routeInfo.isPricingRoute
       ? {
-        title: "VivahGo Pricing | Matrimony Plans",
-        description: "Compare VivahGo matrimony plans for individuals and families managing profile discovery, shortlisting, and conversations.",
+        title: "indian-matrimony-app.vercel.app Pricing | Matrimony Plans",
+        description: "Compare indian-matrimony-app.vercel.app matrimony plans for individuals and families managing profile discovery, shortlisting, and conversations.",
         canonicalUrl: getMarketingUrl("/pricing"),
       }
       : routeInfo.isTermsRoute
         ? {
-          title: "VivahGo Terms and Conditions",
-          description: "Read the terms and conditions for using VivahGo.",
+          title: "indian-matrimony-app.vercel.app Terms and Conditions",
+          description: "Read the terms and conditions for using indian-matrimony-app.vercel.app.",
           canonicalUrl: getMarketingUrl("/terms"),
         }
       : routeInfo.isPrivacyRoute
         ? {
-          title: "VivahGo Privacy Policy",
-          description: "Read how VivahGo collects, uses, and protects your information.",
+          title: "indian-matrimony-app.vercel.app Privacy Policy",
+          description: "Read how indian-matrimony-app.vercel.app collects, uses, and protects your information.",
           canonicalUrl: getMarketingUrl("/privacy-policy"),
         }
       : routeInfo.isDataDeletionRoute
         ? {
-          title: "VivahGo Data Deletion Instructions",
-          description: "Learn how to request deletion of your VivahGo account and associated personal data.",
+          title: "indian-matrimony-app.vercel.app Data Deletion Instructions",
+          description: "Learn how to request deletion of your indian-matrimony-app.vercel.app account and associated personal data.",
           canonicalUrl: getMarketingUrl("/data-deletion-instructions"),
         }
       : routeInfo.isGuidesRoute
         ? {
-          title: "VivahGo Guides | Indian Wedding Planning Resources",
+          title: "indian-matrimony-app.vercel.app Guides | Indian Wedding Planning Resources",
           description: "Browse Indian wedding planning guides for checklists, budgets, guest lists, vendor coordination, cultural wedding timelines, and destination weddings.",
           canonicalUrl: getMarketingUrl("/guides"),
         }
       : routeInfo.guideSlug
         ? {
-          title: "VivahGo Guide",
-          description: "An Indian wedding planning guide from VivahGo.",
+          title: "indian-matrimony-app.vercel.app Guide",
+          description: "An Indian wedding planning guide from indian-matrimony-app.vercel.app.",
           canonicalUrl: getMarketingUrl(`/guides/${routeInfo.guideSlug}`),
         }
       : queryPage
@@ -98,47 +98,47 @@ export default function App() {
         }
       : routeInfo.isCareersRoute
         ? {
-          title: "VivahGo Careers | Join the Team",
-          description: "Explore careers at VivahGo and help build better matrimony experiences for modern Indian families.",
+          title: "indian-matrimony-app.vercel.app Careers | Join the Team",
+          description: "Explore careers at indian-matrimony-app.vercel.app and help build better matrimony experiences for modern Indian families.",
           canonicalUrl: getMarketingUrl("/careers"),
         }
         : routeInfo.isWeddingWebsiteRoute
           ? {
-            title: "VivahGo Wedding Website | Beautiful Public Wedding Pages",
+            title: "indian-matrimony-app.vercel.app Wedding Website | Beautiful Public Wedding Pages",
             description: "Create a wedding website with event details, venue information, and a polished guest-facing experience.",
             path: "/wedding",
             noindex: true,
           }
           : routeInfo.rsvpToken
             ? {
-              title: "VivahGo RSVP | Confirm Your Invitation",
+              title: "indian-matrimony-app.vercel.app RSVP | Confirm Your Invitation",
               description: "Confirm your attendance, update guest counts, and respond to your invitation in a few clicks.",
               path: `/rsvp/${routeInfo.rsvpToken}`,
               noindex: true,
             }
             : routeInfo.isAdminRoute
                 ? {
-                  title: "VivahGo | Admin Portal",
-                  description: "VivahGo internal administration tools.",
+                  title: "indian-matrimony-app.vercel.app | Admin Portal",
+                  description: "indian-matrimony-app.vercel.app internal administration tools.",
                   path: "/admin",
                   noindex: true,
                 }
                 : routeInfo.isClerkSsoCallbackRoute
                   ? {
-                    title: "VivahGo | Completing Sign In",
+                    title: "indian-matrimony-app.vercel.app | Completing Sign In",
                     description: "Completing your sign-in.",
                     path: "/auth/sso-callback",
                     noindex: true,
                   }
                 : routeInfo.publicWeddingSlug
                   ? {
-                    title: "VivahGo Wedding Website",
-                    description: "A public wedding website powered by VivahGo.",
+                    title: "indian-matrimony-app.vercel.app Wedding Website",
+                    description: "A public wedding website powered by indian-matrimony-app.vercel.app.",
                     path: `/${routeInfo.publicWeddingSlug}`,
                     noindex: true,
                   }
                   : {
-                    title: "VivahGo Matrimony | Profile Discovery Workspace",
+                    title: "indian-matrimony-app.vercel.app Matrimony | Profile Discovery Workspace",
                     description: "Manage your profile, discover prospects, shortlist strong matches, and chat from one matrimony workspace.",
                     canonicalUrl: getPlannerUrl("/"),
                     noindex: true,

@@ -24,18 +24,18 @@ function LoginScreen({ authOptions, onDemoLogin, onGoToHome, isLoggingIn, errorM
           <div className="login-hero">
             <div className="login-header">
               <div className="login-logo">
-                <a className="login-logo-mark" href="/" aria-label="VivahGo home">
+                <a className="login-logo-mark" href="/" aria-label="indian-matrimony-app.vercel.app home">
                   <img
                     className="login-logo-image login-logo-image-desktop"
                     src="/header-logo.png"
-                    alt="VivahGo"
+                    alt="indian-matrimony-app.vercel.app"
                     decoding="async"
                     fetchPriority="high"
                   />
                   <img
                     className="login-logo-image login-logo-image-mobile"
                     src="/Thumbnail.png"
-                    alt="VivahGo"
+                    alt="indian-matrimony-app.vercel.app"
                     decoding="async"
                     fetchPriority="high"
                   />
@@ -50,7 +50,7 @@ function LoginScreen({ authOptions, onDemoLogin, onGoToHome, isLoggingIn, errorM
             <div className="login-panel-card">
               <div className="login-content">
                 <div className="login-panel-header">
-                  <p className="login-panel-kicker">Sign in to VivahGo</p>
+                  <p className="login-panel-kicker">Sign in to indian-matrimony-app.vercel.app</p>
                   <h2 className="login-panel-title">Continue to your planner</h2>
                   <p className="login-panel-subtitle">
                     Access your checklist, guest list, budget, and shared wedding plans.

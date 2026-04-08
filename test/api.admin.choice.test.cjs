@@ -20,7 +20,7 @@ describe('api/admin.js -> choice route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'admin@vivahgo.com', staffRole: 'viewer' },
+        user: { email: 'admin@indian-matrimony-app.vercel.app', staffRole: 'viewer' },
         access: { role: 'viewer', canViewAdmin: true, canManageVendors: false },
       }),
     };
@@ -45,7 +45,7 @@ describe('api/admin.js -> choice route', function () {
                     {
                       _id: 'vendor-media-1',
                       key: 'vendors/free-1/choice.jpg',
-                      url: 'https://media.vivahgo.com/portfolio/vendors/free-1/choice.jpg',
+                      url: 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/free-1/choice.jpg',
                       type: 'IMAGE',
                       filename: 'choice.jpg',
                       isVisible: true,
@@ -85,7 +85,7 @@ describe('api/admin.js -> choice route', function () {
     const photography = res.body.choiceProfiles.find(item => item.type === 'Photography');
     assert.ok(photography);
     assert.equal(photography.id, 'vca-photography');
-    assert.equal(photography.name, "VivahGo's Choice Photography");
+    assert.equal(photography.name, "indian-matrimony-app.vercel.app's Choice Photography");
     assert.equal(photography.tier, 'Plus');
     assert.equal(photography.isApproved, true);
     assert.equal(photography.sourceVendorCount, 1);
@@ -100,7 +100,7 @@ describe('api/admin.js -> choice route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'editor@vivahgo.com', staffRole: 'editor' },
+        user: { email: 'editor@indian-matrimony-app.vercel.app', staffRole: 'editor' },
         access: { role: 'editor', canViewAdmin: true, canManageVendors: true },
       }),
     };
@@ -126,7 +126,7 @@ describe('api/admin.js -> choice route', function () {
                     {
                       _id: 'vendor-media-1',
                       key: 'vendors/vendor-1/choice.jpg',
-                      url: 'https://media.vivahgo.com/portfolio/vendors/vendor-1/choice.jpg',
+                      url: 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/vendor-1/choice.jpg',
                       type: 'IMAGE',
                       filename: 'choice.jpg',
                       isVisible: true,
@@ -161,8 +161,8 @@ describe('api/admin.js -> choice route', function () {
       body: {
         id: 'vca-photography',
         type: 'Photography',
-        businessName: "VivahGo's Choice Photography",
-        name: "VivahGo's Choice Photography",
+        businessName: "indian-matrimony-app.vercel.app's Choice Photography",
+        name: "indian-matrimony-app.vercel.app's Choice Photography",
         description: 'Curated photographer shortlist',
         services: ['Candid Photography'],
         bundledServices: ['Wedding Videography'],
@@ -174,7 +174,7 @@ describe('api/admin.js -> choice route', function () {
         media: [
           {
             key: 'choice-media/vca-photography/upload.jpg',
-            url: 'https://media.vivahgo.com/portfolio/choice-media/vca-photography/upload.jpg',
+            url: 'https://media.indian-matrimony-app.vercel.app/portfolio/choice-media/vca-photography/upload.jpg',
             type: 'IMAGE',
             filename: 'upload.jpg',
             size: 123,

@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 
 const { appPath, toFileUrl } = require('./helpers/testUtils.cjs');
 
-describe('VivahGo/server/models/Planner.js', function () {
+describe('indian-matrimony-app.vercel.app/server/models/Planner.js', function () {
   it('exports a mongoose model with expected paths', async function () {
     const mod = await import(toFileUrl(appPath('server/models/Planner.js')));
     const Planner = mod.default;

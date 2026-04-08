@@ -23,7 +23,7 @@ describe('api/page.js', function () {
         canonicalPath: '/asha-rohan-1',
         robots: 'noindex, nofollow',
       },
-      { headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' } }
+      { headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' } }
     );
 
     assert.match(html, /Asha &amp; Rohan \| Wedding Website/);
@@ -42,19 +42,19 @@ describe('api/page.js', function () {
   });
 
   it('builds marketing metadata for home, pricing, guides, and careers pages', function () {
-    const req = { headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' } };
-    const plannerReq = { headers: { host: 'planner.vivahgo.com', 'x-forwarded-proto': 'https' } };
+    const req = { headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' } };
+    const plannerReq = { headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' } };
 
-    assert.equal(buildMarketingMetadata(req, 'home').canonicalUrl, 'https://vivahgo.com/');
-    assert.equal(buildMarketingMetadata(req, 'pricing').canonicalUrl, 'https://vivahgo.com/pricing');
-    assert.equal(buildMarketingMetadata(req, 'guides').canonicalUrl, 'https://vivahgo.com/guides');
-    assert.equal(buildMarketingMetadata(req, 'careers').canonicalUrl, 'https://vivahgo.com/careers');
-    assert.equal(buildMarketingMetadata(plannerReq, 'home').canonicalUrl, 'https://vivahgo.com/');
-    assert.equal(buildMarketingMetadata(plannerReq, 'pricing').canonicalUrl, 'https://vivahgo.com/pricing');
+    assert.equal(buildMarketingMetadata(req, 'home').canonicalUrl, 'https://indian-matrimony-app.vercel.app/');
+    assert.equal(buildMarketingMetadata(req, 'pricing').canonicalUrl, 'https://indian-matrimony-app.vercel.app/pricing');
+    assert.equal(buildMarketingMetadata(req, 'guides').canonicalUrl, 'https://indian-matrimony-app.vercel.app/guides');
+    assert.equal(buildMarketingMetadata(req, 'careers').canonicalUrl, 'https://indian-matrimony-app.vercel.app/careers');
+    assert.equal(buildMarketingMetadata(plannerReq, 'home').canonicalUrl, 'https://indian-matrimony-app.vercel.app/');
+    assert.equal(buildMarketingMetadata(plannerReq, 'pricing').canonicalUrl, 'https://indian-matrimony-app.vercel.app/pricing');
   });
 
   it('builds guide metadata for a valid guide slug and noindexes missing guides', function () {
-    const req = { headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' } };
+    const req = { headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' } };
     const guideMeta = buildGuideMetadata(req, 'wedding-budget-planner', {
       guide: {
         slug: 'wedding-budget-planner',
@@ -71,12 +71,12 @@ describe('api/page.js', function () {
   });
 
   it('builds query page metadata for a valid slug and noindexes missing pages', function () {
-    const req = { headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' } };
+    const req = { headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' } };
     const queryMeta = buildQueryPageMetadata(req, 'wedding-planner-app', {
       page: {
         slug: 'wedding-planner-app',
         title: 'Wedding Planner App',
-        seoTitle: 'VivahGo Wedding Planner App',
+        seoTitle: 'indian-matrimony-app.vercel.app Wedding Planner App',
         seoDescription: 'Query page description.',
         highlights: [{ title: 'One workspace' }],
         faqs: [{ question: 'Who is it for?', answer: 'Couples and planners.' }],
@@ -144,7 +144,7 @@ describe('api/page.js', function () {
   });
 
   it('builds wedding and rsvp metadata from planner payloads', function () {
-    const req = { headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' } };
+    const req = { headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' } };
     const websiteMeta = buildWebsiteMetadata(req, 'asha-rohan-1', {
       wedding: { bride: 'Asha', groom: 'Rohan', date: '12 Dec 2026', venue: 'Jaipur' },
       plan: { websiteSlug: 'asha-rohan-1' },
@@ -169,7 +169,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'pricing' },
     };
     const res = createRes();
@@ -188,7 +188,7 @@ describe('api/page.js', function () {
     assert.match(res.headers['Content-Security-Policy'], /connect-src 'self' https: http:\/\/localhost:\* http:\/\/127\.0\.0\.1:\* ws:\/\/localhost:\* ws:\/\/127\.0\.0\.1:\* https:\/\/www\.chatbase\.co/);
     assert.match(res.headers['Content-Security-Policy'], /frame-src 'self' https:\/\/www\.google\.com https:\/\/accounts\.google\.com https:\/\/www\.chatbase\.co/);
     assert.equal(res.headers['Strict-Transport-Security'], 'max-age=63072000; includeSubDomains; preload');
-    assert.match(res.body, /VivahGo Pricing/);
+    assert.match(res.body, /indian-matrimony-app.vercel.app Pricing/);
     assert.match(res.body, /<link rel="canonical" href="https:\/\/vivahgo\.com\/pricing"/);
     assert.match(res.body, /application\/ld\+json/);
     assert.match(res.body, /Wedding Planner App Pricing/);
@@ -202,7 +202,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'home' },
     };
     const res = createRes();
@@ -223,7 +223,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'guide', slug: 'wedding-budget-planner' },
     };
     const res = createRes();
@@ -243,7 +243,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'query', slug: 'wedding-planner-app' },
     };
     const res = createRes();
@@ -251,7 +251,7 @@ describe('api/page.js', function () {
     await handler(req, res);
 
     assert.equal(res.statusCode, 200);
-    assert.match(res.body, /VivahGo Wedding Planner App/);
+    assert.match(res.body, /indian-matrimony-app.vercel.app Wedding Planner App/);
     assert.match(res.body, /The wedding planner app that keeps your entire wedding organized in one place/);
     assert.match(res.body, /https:\/\/vivahgo\.com\/wedding-planner-app/);
   });
@@ -263,7 +263,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'query', slug: 'indian-wedding-budget-template' },
     };
     const res = createRes();
@@ -295,7 +295,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'query', slug: 'missing-page' },
     };
     const res = createRes();
@@ -318,7 +318,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'query', slug: 'free-wedding-budget-template' },
     };
     const res = createRes();
@@ -339,7 +339,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'guide', slug: 'missing-guide' },
     };
     const res = createRes();
@@ -366,7 +366,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'website', slug: 'asha-rohan-1' },
     };
     const res = createRes();
@@ -390,7 +390,7 @@ describe('api/page.js', function () {
     });
     const req = {
       method: 'GET',
-      headers: { host: 'vivahgo.com', 'x-forwarded-proto': 'https' },
+      headers: { host: 'indian-matrimony-app.vercel.app', 'x-forwarded-proto': 'https' },
       query: { route: 'rsvp', token: 'missing-token' },
     };
     const res = createRes();

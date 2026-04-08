@@ -55,9 +55,9 @@ export const plannerTutorialScenes: PlannerTutorialScene[] = [
     headline: "One place for your full shaadi plan.",
     subtitle: "Countdown, guests, budget, tasks.",
     voiceoverText:
-      "Wedding planning can get messy fast with spreadsheets and scattered WhatsApp chats. VivahGo brings your full wedding plan into one clean, phone first workspace.",
+      "Wedding planning can get messy fast with spreadsheets and scattered WhatsApp chats. indian-matrimony-app.vercel.app brings your full wedding plan into one clean, phone first workspace.",
     hindiVoiceoverText:
-      "शादी की प्लानिंग जब अलग-अलग जगह बिखर जाती है, तभी chaos शुरू होता है। VivahGo इसे एक ही phone-first workspace में समेट देता है।",
+      "शादी की प्लानिंग जब अलग-अलग जगह बिखर जाती है, तभी chaos शुरू होता है। indian-matrimony-app.vercel.app इसे एक ही phone-first workspace में समेट देता है।",
     screenshot: "tutorial/screens/dashboard.png",
     accent: "#f97316",
     fallbackDurationInFrames: 7 * PLANNER_TUTORIAL_FPS,
@@ -215,9 +215,9 @@ export const plannerTutorialScenes: PlannerTutorialScene[] = [
     headline: "Plan your wedding with less chaos.",
     subtitle: "Explore the demo and get started.",
     voiceoverText:
-      "If you want wedding planning to feel simple, shareable, and phone first, VivahGo is built for that. Open the planner, explore the demo, and start organizing with less chaos.",
+      "If you want wedding planning to feel simple, shareable, and phone first, indian-matrimony-app.vercel.app is built for that. Open the planner, explore the demo, and start organizing with less chaos.",
     hindiVoiceoverText:
-      "अगर आप wedding planning को simple और organized रखना चाहते हैं, तो VivahGo try कीजिए। Demo explore कीजिए और अपनी planning को कम chaos के साथ शुरू कीजिए।",
+      "अगर आप wedding planning को simple और organized रखना चाहते हैं, तो indian-matrimony-app.vercel.app try कीजिए। Demo explore कीजिए और अपनी planning को कम chaos के साथ शुरू कीजिए।",
     screenshot: "tutorial/screens/dashboard.png",
     accent: "#f97316",
     fallbackDurationInFrames: 7 * PLANNER_TUTORIAL_FPS,

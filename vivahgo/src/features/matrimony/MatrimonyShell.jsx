@@ -392,7 +392,7 @@ export default function MatrimonyShell() {
     <div className="matrimony-shell">
       <header className="matrimony-topbar">
         <div>
-          <p className="matrimony-eyebrow">VivahGo Rework</p>
+          <p className="matrimony-eyebrow">indian-matrimony-app.vercel.app Rework</p>
           <h1 className="matrimony-title">Matrimony workspace</h1>
           <p className="matrimony-summary">
             Manage your profile, search serious prospects, shortlist strong matches, and move respectful conversations into a focused inbox.
@@ -865,7 +865,7 @@ export default function MatrimonyShell() {
         </aside>
       </main>
 
-      <LegalFooter hasBottomNav={false} onOpenFeedback={() => setShowFeedbackModal(true)} aboutLabel="About VivahGo" />
+      <LegalFooter hasBottomNav={false} onOpenFeedback={() => setShowFeedbackModal(true)} aboutLabel="About indian-matrimony-app.vercel.app" />
       {showFeedbackModal && <FeedbackModal onClose={() => setShowFeedbackModal(false)} />}
     </div>
   );

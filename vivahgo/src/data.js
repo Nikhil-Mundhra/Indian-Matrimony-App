@@ -448,10 +448,10 @@ const DEFAULT_VENDOR_CATALOG = [
 
 export const DEFAULT_VENDORS = DEFAULT_VENDOR_CATALOG.map((vendor, index) => ({
   id: index + 1,
-  name: `VivahGo's Choice ${vendor.type}`,
+  name: `indian-matrimony-app.vercel.app's Choice ${vendor.type}`,
   booked: false,
   featured: true,
-  featuredLabel: "VivahGo's Choice",
+  featuredLabel: "indian-matrimony-app.vercel.app's Choice",
   reviewCount: vendor.testimonials.length + (vendor.rating >= 5 ? 18 : 11),
   ...vendor,
 }));

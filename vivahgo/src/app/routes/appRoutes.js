@@ -1,4 +1,4 @@
-import { isLocalHostname, isPlannerHostname, normalizeHostname, shouldRenderMarketingHomeAtRoot } from "../../siteUrls.js";
+import { isLocalHostname, isPlannerHostname, LOCAL_PLANNER_ROUTE, normalizeHostname, shouldRenderMarketingHomeAtRoot } from "../../siteUrls.js";
 
 export const QUERY_CAPTURE_PAGE_SLUGS = [
   "wedding-planner-app",
@@ -20,7 +20,7 @@ export function getRouteInfo(pathname = "/", options = {}) {
   const normalizedPathname = normalizePathname(pathname);
   const normalizedHostname = normalizeHostname(options.hostname || "");
   const isRootMarketingHomeRoute = normalizedPathname === "/" && shouldRenderMarketingHomeAtRoot(normalizedHostname);
-  const isLocalPlannerRoute = isLocalHostname(normalizedHostname) && normalizedPathname === "/planner";
+  const isLocalPlannerRoute = isLocalHostname(normalizedHostname) && (normalizedPathname === LOCAL_PLANNER_ROUTE || normalizedPathname === "/planner");
   const isMarketingHomeAliasRoute = normalizedPathname === "/home" && !isPlannerHostname(normalizedHostname);
   const isMarketingHomeRoute = isRootMarketingHomeRoute || isMarketingHomeAliasRoute;
   const isPricingRoute = normalizedPathname === "/pricing";
@@ -44,7 +44,7 @@ export function getRouteInfo(pathname = "/", options = {}) {
   const publicWeddingSlugMatch = normalizedPathname.match(/^\/([^/.][^/]*)$/);
   const publicWeddingSlug = publicWeddingSlugMatch
     && !queryPageSlug
-    && !["home", "planner", "pricing", "terms", "privacy-policy", "data-deletion-instructions", "guides", "rsvp", "vendor", "wedding", "admin", "careers"].includes(publicWeddingSlugMatch[1].toLowerCase())
+    && !["home", "matrimony", "planner", "pricing", "terms", "privacy-policy", "data-deletion-instructions", "guides", "rsvp", "vendor", "wedding", "admin", "careers"].includes(publicWeddingSlugMatch[1].toLowerCase())
     ? decodeURIComponent(publicWeddingSlugMatch[1])
     : "";
 

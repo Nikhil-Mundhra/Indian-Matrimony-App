@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 
 const { appPath, toFileUrl } = require('./helpers/testUtils.cjs');
 
-describe('VivahGo/eslint.config.js', function () {
+describe('indian-matrimony-app.vercel.app/eslint.config.js', function () {
   it('exports a flat config array with JS/JSX matcher', async function () {
     const mod = await import(toFileUrl(appPath('eslint.config.js')));
 

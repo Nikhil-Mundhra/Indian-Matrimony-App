@@ -21,7 +21,7 @@ function makePlanner(overrides = {}) {
   };
 }
 
-describe('VivahGo planner mutation manager', function () {
+describe('indian-matrimony-app.vercel.app planner mutation manager', function () {
   it('rolls back the latest failed mutation only', async function () {
     const mod = await load();
     const journal = mod.createPlannerMutationJournal(1);

@@ -43,7 +43,7 @@ describe('api/admin.js -> applications route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'admin@vivahgo.com', staffRole: 'viewer' },
+        user: { email: 'admin@indian-matrimony-app.vercel.app', staffRole: 'viewer' },
         access: { role: 'viewer', canViewAdmin: true },
       }),
     };
@@ -110,7 +110,7 @@ describe('api/admin.js -> applications route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'editor@vivahgo.com', staffRole: 'editor' },
+        user: { email: 'editor@indian-matrimony-app.vercel.app', staffRole: 'editor' },
         access: { role: 'editor', canViewAdmin: true },
       }),
     };
@@ -148,7 +148,7 @@ describe('api/admin.js -> applications route', function () {
     assert.equal(res.body.ok, true);
     assert.equal(savedTemplate.subject, 'Update for {{jobTitle}}');
     assert.equal(savedTemplate.body, 'Hi {{firstName}},\n\nThanks for applying.');
-    assert.equal(savedTemplate.updatedBy, 'editor@vivahgo.com');
+    assert.equal(savedTemplate.updatedBy, 'editor@indian-matrimony-app.vercel.app');
   });
 
   it('rejects an application, emails the applicant, and removes the stored resume', async function () {
@@ -176,7 +176,7 @@ describe('api/admin.js -> applications route', function () {
     require.cache[adminLibPath].exports = {
       ...originalAdminLib,
       requireAdminSession: async () => ({
-        user: { email: 'editor@vivahgo.com', googleId: 'gid-editor', staffRole: 'editor' },
+        user: { email: 'editor@indian-matrimony-app.vercel.app', googleId: 'gid-editor', staffRole: 'editor' },
         access: { role: 'editor', canViewAdmin: true },
       }),
     };
@@ -194,7 +194,7 @@ describe('api/admin.js -> applications route', function () {
       sendCareerRejectionEmail: async (payload) => {
         sentPayload = payload;
         return {
-          subject: 'Update on your VivahGo application for Full Stack Engineer',
+          subject: 'Update on your indian-matrimony-app.vercel.app application for Full Stack Engineer',
           body: 'Hi Aarav,\n\nThank you for applying.',
           sentAt: '2026-03-29T12:00:00.000Z',
         };
@@ -231,7 +231,7 @@ describe('api/admin.js -> applications route', function () {
       body: {
         action: 'reject-application',
         applicationId: 'app-1',
-        subject: 'Update on your VivahGo application for {{jobTitle}}',
+        subject: 'Update on your indian-matrimony-app.vercel.app application for {{jobTitle}}',
         body: 'Hi {{firstName}},\n\nThank you for your time.',
       },
     };
@@ -241,12 +241,12 @@ describe('api/admin.js -> applications route', function () {
 
     assert.equal(res.statusCode, 200);
     assert.equal(res.body.ok, true);
-    assert.equal(persistedTemplate.subject, 'Update on your VivahGo application for {{jobTitle}}');
+    assert.equal(persistedTemplate.subject, 'Update on your indian-matrimony-app.vercel.app application for {{jobTitle}}');
     assert.equal(sentPayload.toEmail, 'aarav@example.com');
     assert.equal(sentPayload.application.fullName, 'Aarav Sharma');
     assert.equal(deletedKey, 'careers/resumes/2026-03/file.pdf');
     assert.equal(updatePayload.status, 'rejected');
-    assert.equal(updatePayload.rejectedBy, 'editor@vivahgo.com');
+    assert.equal(updatePayload.rejectedBy, 'editor@indian-matrimony-app.vercel.app');
     assert.equal(updatePayload.resumeFileId, '');
     assert.equal(updatePayload.resumeFileName, '');
     assert.equal(updatePayload.resumeOriginalFileName, '');
@@ -254,7 +254,7 @@ describe('api/admin.js -> applications route', function () {
     assert.equal(updatePayload.resumeSize, 0);
     assert.equal(res.body.application.status, 'rejected');
     assert.equal(res.body.application.resumeFileId, '');
-    assert.equal(res.body.application.rejectionEmailSubject, 'Update on your VivahGo application for Full Stack Engineer');
+    assert.equal(res.body.application.rejectionEmailSubject, 'Update on your indian-matrimony-app.vercel.app application for Full Stack Engineer');
     assert.equal(res.body.application.resumeDeletedAt instanceof Date, true);
   });
 });

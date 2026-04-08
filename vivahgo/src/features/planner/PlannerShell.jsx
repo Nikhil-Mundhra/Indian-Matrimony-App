@@ -1216,7 +1216,7 @@ export default function PlannerShell() {
         return;
       }
 
-      const title = payload?.notification?.title || "VivahGo reminder";
+      const title = payload?.notification?.title || "indian-matrimony-app.vercel.app reminder";
       const body = payload?.notification?.body || "You have an upcoming planner reminder.";
       new Notification(title, { body });
     }).then((nextUnsubscribe) => {
@@ -1280,7 +1280,7 @@ export default function PlannerShell() {
   function handleDemoLogin() {
     const demoUser = {
       id: "demo-user",
-      name: "VivahGo Demo",
+      name: "indian-matrimony-app.vercel.app Demo",
       email: "demo@vivahgo.local",
       picture: "",
     };

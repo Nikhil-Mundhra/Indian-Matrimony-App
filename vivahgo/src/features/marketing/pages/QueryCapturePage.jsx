@@ -111,11 +111,11 @@ function buildStructuredData(page, relatedGuides, relatedPages) {
       dateModified: page.schemaDateModified,
       author: {
         "@type": "Organization",
-        name: "VivahGo",
+        name: "indian-matrimony-app.vercel.app",
       },
       publisher: {
         "@type": "Organization",
-        name: "VivahGo",
+        name: "indian-matrimony-app.vercel.app",
         logo: {
           "@type": "ImageObject",
           url: getMarketingUrl("/logo.svg"),
@@ -911,7 +911,7 @@ function BudgetTemplateLandingPage({
       {howItWorksSteps.length ? (
         <section className="marketing-budget-section" aria-labelledby="budget-steps-title">
           <div className="marketing-budget-section-heading">
-            <p className="marketing-section-kicker">Use It In VivahGo</p>
+            <p className="marketing-section-kicker">Use It In indian-matrimony-app.vercel.app</p>
             <h2 id="budget-steps-title">Start with a template. Move into a live budget system when more people need one current version.</h2>
           </div>
           <div className="marketing-budget-step-grid">
@@ -1052,8 +1052,8 @@ export default function QueryCapturePage({ pageSlug = "" }) {
         structuredData: buildStructuredData(page, relatedGuides, relatedPages),
       }
       : {
-        title: "VivahGo | Wedding Planner App for Indian Weddings",
-        description: "VivahGo is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.",
+        title: "indian-matrimony-app.vercel.app | Wedding Planner App for Indian Weddings",
+        description: "indian-matrimony-app.vercel.app is a wedding planner app for Indian weddings that helps couples, families, and planners manage checklists, budgets, guests, vendors, RSVPs, timelines, and wedding websites in one shared workspace.",
         canonicalUrl: MARKETING_HOME_URL,
       }
   );
@@ -1281,7 +1281,7 @@ export default function QueryCapturePage({ pageSlug = "" }) {
         <section className="marketing-section marketing-final-cta">
           <div className="marketing-section-heading">
             <h2 className="marketing-final-cta-title">{page.finalCtaTitle || "Turn this planning topic into a working wedding system."}</h2>
-            <p>{page.finalCtaBody || "Move from reading about the workflow to running it inside a shared VivahGo workspace."}</p>
+            <p>{page.finalCtaBody || "Move from reading about the workflow to running it inside a shared indian-matrimony-app.vercel.app workspace."}</p>
           </div>
           <div className="marketing-hero-actions marketing-final-actions">
             <a className="marketing-primary-action" href={finalPrimaryHref} download={finalPrimaryDownload || undefined}>

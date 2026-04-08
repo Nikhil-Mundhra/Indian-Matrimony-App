@@ -7,7 +7,7 @@ async function loadPublicAssetModule() {
   return import(`${toFileUrl(appPath('src/publicAssetUrls.js'))}?t=${Date.now()}`);
 }
 
-describe('VivahGo/src/publicAssetUrls.js', function () {
+describe('indian-matrimony-app.vercel.app/src/publicAssetUrls.js', function () {
   it('keeps guide images on local public paths even when a Blob mapping exists', async function () {
     const mod = await loadPublicAssetModule();
 

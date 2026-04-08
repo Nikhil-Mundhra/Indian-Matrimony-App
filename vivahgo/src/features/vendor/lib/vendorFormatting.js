@@ -1,4 +1,4 @@
-const PRIMARY_VENDOR_MEDIA_BASE = new URL("https://media.vivahgo.com/portfolio/");
+const PRIMARY_VENDOR_MEDIA_BASE = new URL("https://media.indian-matrimony-app.vercel.app/portfolio/");
 const FALLBACK_VENDOR_MEDIA_BASE = new URL("https://pub-47c8cf1fe5da4a1b89c93045916376d7.r2.dev/");
 
 export function formatVendorPriceTier(priceLevel = 1) {

@@ -228,7 +228,7 @@ describe('api/vendor.js -> media route', function () {
   });
 
   it('stores the exact media key and normalizes the public URL from it', async function () {
-    process.env.R2_PUBLIC_URL = 'https://media.vivahgo.com/portfolio';
+    process.env.R2_PUBLIC_URL = 'https://media.indian-matrimony-app.vercel.app/portfolio';
 
     const vendorDoc = makeVendorDoc();
 
@@ -258,11 +258,11 @@ describe('api/vendor.js -> media route', function () {
 
     assert.equal(res.statusCode, 201);
     assert.equal(res.body.vendor.media[0].key, 'vendors/vendor-123/Photo.JPG');
-    assert.equal(res.body.vendor.media[0].url, 'https://media.vivahgo.com/portfolio/vendors/vendor-123/Photo.JPG');
+    assert.equal(res.body.vendor.media[0].url, 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/vendor-123/Photo.JPG');
   });
 
   it('can recover the exact key from a matching public URL when key is omitted', async function () {
-    process.env.R2_PUBLIC_URL = 'https://media.vivahgo.com/portfolio';
+    process.env.R2_PUBLIC_URL = 'https://media.indian-matrimony-app.vercel.app/portfolio';
 
     const vendorDoc = makeVendorDoc();
 
@@ -279,7 +279,7 @@ describe('api/vendor.js -> media route', function () {
       method: 'POST',
       headers: { authorization: `Bearer ${makeToken()}` },
       body: {
-        url: 'https://media.vivahgo.com/portfolio/vendors/vendor-123/Photo.JPG',
+        url: 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/vendor-123/Photo.JPG',
         type: 'IMAGE',
         filename: 'Photo.JPG',
         size: 1024,
@@ -291,11 +291,11 @@ describe('api/vendor.js -> media route', function () {
 
     assert.equal(res.statusCode, 201);
     assert.equal(res.body.vendor.media[0].key, 'vendors/vendor-123/Photo.JPG');
-    assert.equal(res.body.vendor.media[0].url, 'https://media.vivahgo.com/portfolio/vendors/vendor-123/Photo.JPG');
+    assert.equal(res.body.vendor.media[0].url, 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/vendor-123/Photo.JPG');
   });
 
   it('can recover the exact key from the fallback public R2 URL when key is omitted', async function () {
-    process.env.R2_PUBLIC_URL = 'https://media.vivahgo.com/portfolio';
+    process.env.R2_PUBLIC_URL = 'https://media.indian-matrimony-app.vercel.app/portfolio';
 
     const vendorDoc = makeVendorDoc();
 
@@ -324,7 +324,7 @@ describe('api/vendor.js -> media route', function () {
 
     assert.equal(res.statusCode, 201);
     assert.equal(res.body.vendor.media[0].key, 'vendors/vendor-123/Photo.JPG');
-    assert.equal(res.body.vendor.media[0].url, 'https://media.vivahgo.com/portfolio/vendors/vendor-123/Photo.JPG');
+    assert.equal(res.body.vendor.media[0].url, 'https://media.indian-matrimony-app.vercel.app/portfolio/vendors/vendor-123/Photo.JPG');
   });
 
   it('rejects media keys that do not belong to the signed-in vendor', async function () {

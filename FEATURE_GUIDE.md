@@ -1,6 +1,6 @@
-# VivahGo Feature Guide
+# indian-matrimony-app.vercel.app Feature Guide
 
-This guide explains each feature in VivahGo and how to access it.
+This guide explains each feature in indian-matrimony-app.vercel.app and how to access it.
 
 ## Quick Navigation Map
 

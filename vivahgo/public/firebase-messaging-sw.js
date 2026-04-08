@@ -64,7 +64,7 @@ if (isFirebaseConfigured(firebaseConfig)) {
 
     const messaging = firebase.messaging();
     messaging.onBackgroundMessage((payload) => {
-      const title = payload?.notification?.title || 'VivahGo reminder';
+      const title = payload?.notification?.title || 'indian-matrimony-app.vercel.app reminder';
       const body = payload?.notification?.body || 'You have an upcoming planner reminder.';
 
       self.registration.showNotification(title, {
@@ -77,6 +77,6 @@ if (isFirebaseConfigured(firebaseConfig)) {
       });
     });
   } catch (error) {
-    console.error('VivahGo Firebase messaging service worker failed to initialize.', error);
+    console.error('indian-matrimony-app.vercel.app Firebase messaging service worker failed to initialize.', error);
   }
 }

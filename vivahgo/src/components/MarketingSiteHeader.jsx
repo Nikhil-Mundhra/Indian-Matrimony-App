@@ -6,8 +6,8 @@ export default function MarketingSiteHeader({
   activePage = "home",
   onContactUs,
   session = null,
-  primaryCtaLabel = "Start Planning Now",
-  mobileCtaLabel = "Plan Now",
+  primaryCtaLabel = "Matrimony",
+  mobileCtaLabel = "Matrimony",
 }) {
   const plannerUrl = getPlannerUrl("/");
   const [mobileNavOpen, setMobileNavOpen] = useState(false);

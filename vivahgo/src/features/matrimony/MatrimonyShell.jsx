@@ -3,14 +3,15 @@ import "../../styles.css";
 import "./matrimony.css";
 import FeedbackModal from "../../components/FeedbackModal.jsx";
 import LegalFooter from "../../components/LegalFooter.jsx";
+import NavIcon from "../../components/NavIcon.jsx";
 import { createInitialMatrimonyState, DEFAULT_DISCOVERY_FILTERS, MATRIMONY_PROFILES } from "./mockData.js";
 
 const STORAGE_KEY = "vivahgo.matrimony.workspace.v1";
 const APP_VIEWS = [
-  { id: "discover", label: "Discover", helper: "Search and filter profiles" },
-  { id: "matches", label: "Matches", helper: "Shortlists and smart suggestions" },
-  { id: "chat", label: "Chat", helper: "Private, respectful conversations" },
-  { id: "profile", label: "My Profile", helper: "Manage your profile and preferences" },
+  { id: "discover", label: "Discover", helper: "Search and filter profiles", icon: "discover" },
+  { id: "matches", label: "Matches", helper: "Shortlists and smart suggestions", icon: "matches" },
+  { id: "chat", label: "Chat", helper: "Private, respectful conversations", icon: "chat" },
+  { id: "profile", label: "Profile", helper: "Manage your profile and preferences", icon: "profile" },
 ];
 
 function normalizeText(value = "") {
@@ -389,28 +390,34 @@ export default function MatrimonyShell() {
   ];
 
   return (
-    <div className="matrimony-shell">
-      <header className="matrimony-topbar">
-        <div>
-          <p className="matrimony-eyebrow">indian-matrimony-app.vercel.app Rework</p>
-          <h1 className="matrimony-title">Matrimony workspace</h1>
-          <p className="matrimony-summary">
-            Manage your profile, search serious prospects, shortlist strong matches, and move respectful conversations into a focused inbox.
-          </p>
+    <div className="main-app matrimony-app-shell">
+      <header className="top-bar matrimony-top-shell">
+        <div className="top-bar-pattern">♥</div>
+        <div className="top-bar-greeting">indian-matrimony-app.vercel.app</div>
+        <div className="top-bar-names">Matrimony Workspace</div>
+        <div className="matrimony-top-summary">
+          Manage your profile, search serious prospects, shortlist strong matches, and move respectful conversations into a focused inbox.
         </div>
-
-        <div className="matrimony-topbar-actions">
-          <a className="matrimony-link-button" href="/home">
-            Public home
+        <div className="top-bar-meta matrimony-top-meta">
+          <div className="top-bar-chip">💍 {currentUser.fullName}</div>
+          <div className="top-bar-chip">✨ {profileCompletion}% complete</div>
+          <div className="top-bar-chip">💬 {chatThreads.length} open chats</div>
+          <a className="top-bar-chip top-bar-chip-button matrimony-top-link" href="/home">
+            Home
           </a>
-          <button type="button" className="matrimony-primary-button" onClick={() => setWorkspace((current) => ({ ...current, activeView: "discover" }))}>
+          <button
+            type="button"
+            className="top-bar-chip top-bar-chip-button matrimony-top-link"
+            onClick={() => setWorkspace((current) => ({ ...current, activeView: "discover" }))}
+          >
             Browse profiles
           </button>
         </div>
       </header>
 
-      <main className="matrimony-layout">
-        <aside className="matrimony-sidebar">
+      <div className="content-area matrimony-content-area">
+        <main className="matrimony-layout">
+          <aside className="matrimony-sidebar">
           <section className="matrimony-panel">
             <p className="matrimony-panel-label">Welcome back</p>
             <h2>{currentUser.fullName}</h2>
@@ -423,20 +430,6 @@ export default function MatrimonyShell() {
             <p className="matrimony-completion-label">{profileCompletion}% profile complete</p>
           </section>
 
-          <nav className="matrimony-nav" aria-label="Matrimony workspace navigation">
-            {APP_VIEWS.map((view) => (
-              <button
-                key={view.id}
-                type="button"
-                className={`matrimony-nav-item${workspace.activeView === view.id ? " is-active" : ""}`}
-                onClick={() => setWorkspace((current) => ({ ...current, activeView: view.id }))}
-              >
-                <span>{view.label}</span>
-                <small>{view.helper}</small>
-              </button>
-            ))}
-          </nav>
-
           <section className="matrimony-panel matrimony-metrics-panel">
             {metrics.map((metric) => (
               <div key={metric.label} className="matrimony-metric">
@@ -445,9 +438,9 @@ export default function MatrimonyShell() {
               </div>
             ))}
           </section>
-        </aside>
+          </aside>
 
-        <section className="matrimony-main">
+          <section className={`matrimony-main${workspace.activeView === "profile" ? " is-profile-view" : ""}`}>
           {workspace.activeView === "discover" && (
             <div className="matrimony-content-stack">
               <section className="matrimony-panel">
@@ -692,116 +685,9 @@ export default function MatrimonyShell() {
           )}
 
           {workspace.activeView === "profile" && (
-            <section className="matrimony-panel">
-              <div className="matrimony-section-header">
-                <div>
-                  <p className="matrimony-panel-label">Profile management</p>
-                  <h2>Keep your profile decision-ready</h2>
-                </div>
-              </div>
-
-              <div className="matrimony-profile-form">
-                <label>
-                  Full name
-                  <input type="text" value={currentUser.fullName} onChange={(event) => updateCurrentUser("fullName", event.target.value)} />
-                </label>
-                <label>
-                  Age
-                  <input type="number" min="18" max="60" value={currentUser.age} onChange={(event) => updateCurrentUser("age", Number(event.target.value))} />
-                </label>
-                <label>
-                  City
-                  <input type="text" value={currentUser.city} onChange={(event) => updateCurrentUser("city", event.target.value)} />
-                </label>
-                <label>
-                  Community
-                  <input type="text" value={currentUser.community} onChange={(event) => updateCurrentUser("community", event.target.value)} />
-                </label>
-                <label>
-                  Profession
-                  <input type="text" value={currentUser.profession} onChange={(event) => updateCurrentUser("profession", event.target.value)} />
-                </label>
-                <label>
-                  Education
-                  <input type="text" value={currentUser.education} onChange={(event) => updateCurrentUser("education", event.target.value)} />
-                </label>
-                <label className="is-wide">
-                  Bio
-                  <textarea value={currentUser.bio} onChange={(event) => updateCurrentUser("bio", event.target.value)} />
-                </label>
-                <label className="is-wide">
-                  Partner expectations
-                  <textarea value={currentUser.expectations} onChange={(event) => updateCurrentUser("expectations", event.target.value)} />
-                </label>
-                <label className="is-wide">
-                  Interests
-                  <input
-                    type="text"
-                    value={formatListInput(currentUser.interests)}
-                    onChange={(event) => updateCurrentUser("interests", parseCommaSeparatedList(event.target.value))}
-                    placeholder="Reading, Travel, Fitness"
-                  />
-                </label>
-                <label className="is-wide">
-                  Languages
-                  <input
-                    type="text"
-                    value={formatListInput(currentUser.languages)}
-                    onChange={(event) => updateCurrentUser("languages", parseCommaSeparatedList(event.target.value))}
-                    placeholder="English, Hindi"
-                  />
-                </label>
-                <label className="is-wide">
-                  Preferred cities
-                  <input
-                    type="text"
-                    value={formatListInput(currentUser.preferredCities)}
-                    onChange={(event) => updateCurrentUser("preferredCities", parseCommaSeparatedList(event.target.value))}
-                    placeholder="Bangalore, Mumbai, Delhi"
-                  />
-                </label>
-                <label className="is-wide">
-                  Preferred professions
-                  <input
-                    type="text"
-                    value={formatListInput(currentUser.preferredProfessions)}
-                    onChange={(event) => updateCurrentUser("preferredProfessions", parseCommaSeparatedList(event.target.value))}
-                    placeholder="Software Engineer, Entrepreneur"
-                  />
-                </label>
-                <label>
-                  Preferred min age
-                  <input
-                    type="number"
-                    min="18"
-                    max="60"
-                    value={currentUser.agePreference.min}
-                    onChange={(event) => updateCurrentUserPreference("min", event.target.value)}
-                  />
-                </label>
-                <label>
-                  Preferred max age
-                  <input
-                    type="number"
-                    min="18"
-                    max="60"
-                    value={currentUser.agePreference.max}
-                    onChange={(event) => updateCurrentUserPreference("max", event.target.value)}
-                  />
-                </label>
-              </div>
-            </section>
-          )}
-        </section>
-
-        <aside className="matrimony-inspector">
-          <section className="matrimony-panel">
-            <p className="matrimony-panel-label">
-              {workspace.activeView === "chat" ? "Conversation focus" : workspace.activeView === "profile" ? "Profile preview" : "Selected profile"}
-            </p>
-
-            {workspace.activeView === "profile" ? (
-              <>
+            <div className="matrimony-content-stack">
+              <section className="matrimony-panel">
+                <p className="matrimony-panel-label">Profile preview</p>
                 <h2>{currentUser.fullName}</h2>
                 <p className="matrimony-panel-copy">
                   {currentUser.age} yrs • {currentUser.city} • {currentUser.profession}
@@ -813,8 +699,119 @@ export default function MatrimonyShell() {
                 </div>
                 <p className="matrimony-profile-copy">{currentUser.bio}</p>
                 <p className="matrimony-inspector-note">{currentUser.expectations}</p>
-              </>
-            ) : selectedProfile ? (
+              </section>
+
+              <section className="matrimony-panel">
+                <div className="matrimony-section-header">
+                  <div>
+                    <p className="matrimony-panel-label">Profile management</p>
+                    <h2>Keep your profile decision-ready</h2>
+                  </div>
+                </div>
+
+                <div className="matrimony-profile-form">
+                  <label>
+                    Full name
+                    <input type="text" value={currentUser.fullName} onChange={(event) => updateCurrentUser("fullName", event.target.value)} />
+                  </label>
+                  <label>
+                    Age
+                    <input type="number" min="18" max="60" value={currentUser.age} onChange={(event) => updateCurrentUser("age", Number(event.target.value))} />
+                  </label>
+                  <label>
+                    City
+                    <input type="text" value={currentUser.city} onChange={(event) => updateCurrentUser("city", event.target.value)} />
+                  </label>
+                  <label>
+                    Community
+                    <input type="text" value={currentUser.community} onChange={(event) => updateCurrentUser("community", event.target.value)} />
+                  </label>
+                  <label>
+                    Profession
+                    <input type="text" value={currentUser.profession} onChange={(event) => updateCurrentUser("profession", event.target.value)} />
+                  </label>
+                  <label>
+                    Education
+                    <input type="text" value={currentUser.education} onChange={(event) => updateCurrentUser("education", event.target.value)} />
+                  </label>
+                  <label className="is-wide">
+                    Bio
+                    <textarea value={currentUser.bio} onChange={(event) => updateCurrentUser("bio", event.target.value)} />
+                  </label>
+                  <label className="is-wide">
+                    Partner expectations
+                    <textarea value={currentUser.expectations} onChange={(event) => updateCurrentUser("expectations", event.target.value)} />
+                  </label>
+                  <label className="is-wide">
+                    Interests
+                    <input
+                      type="text"
+                      value={formatListInput(currentUser.interests)}
+                      onChange={(event) => updateCurrentUser("interests", parseCommaSeparatedList(event.target.value))}
+                      placeholder="Reading, Travel, Fitness"
+                    />
+                  </label>
+                  <label className="is-wide">
+                    Languages
+                    <input
+                      type="text"
+                      value={formatListInput(currentUser.languages)}
+                      onChange={(event) => updateCurrentUser("languages", parseCommaSeparatedList(event.target.value))}
+                      placeholder="English, Hindi"
+                    />
+                  </label>
+                  <label className="is-wide">
+                    Preferred cities
+                    <input
+                      type="text"
+                      value={formatListInput(currentUser.preferredCities)}
+                      onChange={(event) => updateCurrentUser("preferredCities", parseCommaSeparatedList(event.target.value))}
+                      placeholder="Bangalore, Mumbai, Delhi"
+                    />
+                  </label>
+                  <label className="is-wide">
+                    Preferred professions
+                    <input
+                      type="text"
+                      value={formatListInput(currentUser.preferredProfessions)}
+                      onChange={(event) => updateCurrentUser("preferredProfessions", parseCommaSeparatedList(event.target.value))}
+                      placeholder="Software Engineer, Entrepreneur"
+                    />
+                  </label>
+                  <label>
+                    Preferred min age
+                    <input
+                      type="number"
+                      min="18"
+                      max="60"
+                      value={currentUser.agePreference.min}
+                      onChange={(event) => updateCurrentUserPreference("min", event.target.value)}
+                    />
+                  </label>
+                  <label>
+                    Preferred max age
+                    <input
+                      type="number"
+                      min="18"
+                      max="60"
+                      value={currentUser.agePreference.max}
+                      onChange={(event) => updateCurrentUserPreference("max", event.target.value)}
+                    />
+                  </label>
+                </div>
+              </section>
+            </div>
+          )}
+          </section>
+
+          {workspace.activeView !== "profile" && (
+          <aside className="matrimony-inspector">
+          <section className="matrimony-panel">
+            <p className="matrimony-panel-label">
+              {workspace.activeView === "chat" ? "Conversation focus" : "Selected profile"}
+            </p>
+
+            {selectedProfile ? (
               <>
                 <div className="matrimony-profile-topline">
                   <div>
@@ -862,10 +859,28 @@ export default function MatrimonyShell() {
               <p className="matrimony-empty-state">Select a profile to view details.</p>
             )}
           </section>
-        </aside>
-      </main>
+          </aside>
+          )}
+        </main>
+      </div>
 
-      <LegalFooter hasBottomNav={false} onOpenFeedback={() => setShowFeedbackModal(true)} aboutLabel="About indian-matrimony-app.vercel.app" />
+      <div className="bottom-nav" aria-label="Matrimony workspace navigation">
+        {APP_VIEWS.map((view) => (
+          <div
+            key={view.id}
+            className={`nav-item${workspace.activeView === view.id ? " active" : ""}`}
+            onClick={() => setWorkspace((current) => ({ ...current, activeView: view.id }))}
+          >
+            <div className="nav-icon">
+              <NavIcon name={view.icon} />
+            </div>
+            <div className="nav-label">{view.label}</div>
+            {workspace.activeView === view.id && <div className="nav-active-dot" />}
+          </div>
+        ))}
+      </div>
+
+      <LegalFooter hasBottomNav={true} onOpenFeedback={() => setShowFeedbackModal(true)} aboutLabel="About indian-matrimony-app.vercel.app" />
       {showFeedbackModal && <FeedbackModal onClose={() => setShowFeedbackModal(false)} />}
     </div>
   );

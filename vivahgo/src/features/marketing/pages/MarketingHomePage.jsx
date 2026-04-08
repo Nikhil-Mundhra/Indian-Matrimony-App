@@ -4,13 +4,11 @@ import "../../../marketing-home.css";
 import "../marketing-matrimony.css";
 import FeedbackModal from "../../../components/FeedbackModal.jsx";
 import LegalFooter from "../../../components/LegalFooter.jsx";
+import MarketingSiteHeader from "../../../components/MarketingSiteHeader.jsx";
 import { DEFAULT_SITE_URL, usePageSeo } from "../../../seo.js";
-import { getMarketingUrl, getPlannerUrl } from "../../../siteUrls.js";
+import { getMarketingUrl } from "../../../siteUrls.js";
 
 const PLATFORM_URL = getMarketingUrl("/");
-const APP_URL = getPlannerUrl("/");
-const HOME_PAGE_URL = "/home";
-const PRICING_PAGE_URL = "/pricing";
 
 const heroPoints = [
   "Detailed profile management for serious intent",
@@ -78,14 +76,14 @@ const pricingPlans = [
   },
   {
     name: "Plus",
-    price: "999",
+    price: "1999",
     description: "For active matchmaking and uninterrupted conversations.",
     features: ["Unlimited shortlist", "Priority discovery visibility", "Advanced compatibility filters", "Unlimited chats"],
     featured: true,
   },
   {
     name: "Family",
-    price: "2499",
+    price: "2999",
     description: "Built for family-supported matchmaking and premium assistance.",
     features: ["Everything in Plus", "Shared family access", "Managed introductions", "Concierge support"],
   },
@@ -144,7 +142,7 @@ function PricingCards() {
           <div className="matrimony-marketing-price">
             <span>INR</span>
             <strong>{plan.price}</strong>
-            <small>/ month</small>
+            <small>/ year</small>
           </div>
           <p>{plan.description}</p>
           <ul>
@@ -174,21 +172,12 @@ export default function MarketingHomePage({ page = "home" }) {
 
   return (
     <div className="matrimony-marketing-shell">
-      <header className="matrimony-marketing-header">
-        <a href={HOME_PAGE_URL} className="matrimony-marketing-brand">
-          <span>indian-matrimony-app.vercel.app</span>
-          <small>Matrimony</small>
-        </a>
-
-        <nav className="matrimony-marketing-nav" aria-label="Primary">
-          <a href={HOME_PAGE_URL}>Home</a>
-          <a href={PRICING_PAGE_URL}>Pricing</a>
-          <a href={APP_URL}>Open app</a>
-          <button type="button" onClick={() => setShowFeedbackModal(true)}>
-            Feedback
-          </button>
-        </nav>
-      </header>
+      <MarketingSiteHeader
+        activePage={isPricingPage ? "pricing" : "home"}
+        onContactUs={() => setShowFeedbackModal(true)}
+        primaryCtaLabel="Matrimony"
+        mobileCtaLabel="Matrimony"
+      />
 
       <main className="matrimony-marketing-main">
         {!isPricingPage && (

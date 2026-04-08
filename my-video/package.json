@@ -1,0 +1,55 @@
+{
+  "name": "my-video",
+  "version": "1.0.0",
+  "description": "Create AI videos using remotion",
+  "repository": {},
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@remotion/animation-utils": "^4.0.445",
+    "@remotion/cli": "^4.0.445",
+    "@remotion/google-fonts": "^4.0.445",
+    "@remotion/layout-utils": "^4.0.445",
+    "@remotion/media": "^4.0.445",
+    "@remotion/tailwind-v4": "^4.0.445",
+    "@remotion/zod-types": "^4.0.445",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.445",
+    "tailwindcss": "4.2.2",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.20.0",
+    "@remotion/eslint-config-flat": "^4.0.445",
+    "@types/prompts": "^2.4.9",
+    "@types/react": "19.2.7",
+    "@types/uuid": "^11.0.0",
+    "@types/web": "0.0.345",
+    "@types/yargs": "^17.0.33",
+    "chalk": "^5.6.2",
+    "dotenv": "17.3.1",
+    "eslint": "^9.39.4",
+    "ora": "^9.0.0",
+    "prettier": "3.8.1",
+    "prompts": "^2.4.2",
+    "tsx": "^4.20.6",
+    "typescript": "6.0.2",
+    "uuid": "^13.0.0",
+    "yargs": "^18.0.0"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "gen": "bun cli/cli.ts",
+    "gen:planner-tutorial-audio": "tsx scripts/generate-planner-tutorial-audio.ts",
+    "capture:planner-screens": "node scripts/capture-planner-screenshots.mjs",
+    "gen:vendor-tutorial-audio": "tsx scripts/generate-vendor-tutorial-audio.ts",
+    "capture:vendor-screens": "node scripts/capture-vendor-screenshots.mjs"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}

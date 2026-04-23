@@ -15,7 +15,7 @@
     "@remotion/zod-types": "^4.0.445",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "remotion": "^4.0.445",
+    "remotion": "^4.0.446",
     "tailwindcss": "4.2.2",
     "zod": "4.3.6"
   },
